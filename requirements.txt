@@ -1,0 +1,3 @@
+numpy>=2.0
+zstandard>=0.22
+pcodec>=1.0  # optional: TCZ uses it as one more backend and for the baseline; files that chose it need it to decode

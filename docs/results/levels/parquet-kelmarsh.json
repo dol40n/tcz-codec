@@ -1,0 +1,49 @@
+{
+ "input": "levels01/work/kelmarsh.tczd",
+ "rows": 50512,
+ "columns": 263,
+ "pyarrow": "23.0.0",
+ "variants": {
+  "dict_zstd": {
+   "bytes": 57392202,
+   "exact": true,
+   "write_cpu_s": 6.47,
+   "write_wall_s": 6.54,
+   "read_cpu_s": 0.26,
+   "dictionary_columns": 263
+  },
+  "dict_none": {
+   "bytes": 75112921,
+   "exact": true,
+   "write_cpu_s": 0.46,
+   "write_wall_s": 0.459,
+   "read_cpu_s": 0.07,
+   "dictionary_columns": 263
+  },
+  "plain_zstd": {
+   "bytes": 55761010,
+   "exact": true,
+   "write_cpu_s": 9.58,
+   "write_wall_s": 9.578,
+   "read_cpu_s": 0.26,
+   "dictionary_columns": 0
+  },
+  "plain_none": {
+   "bytes": 108389431,
+   "exact": true,
+   "write_cpu_s": 0.12,
+   "write_wall_s": 0.123,
+   "read_cpu_s": 0.05,
+   "dictionary_columns": 0
+  },
+  "percol_min_zstd": {
+   "bytes": 51997966,
+   "note": "post hoc per-column minimum of dictionary and plain chunks, metadata not re-measured"
+  },
+  "percol_min_none": {
+   "bytes": 68069146,
+   "note": "post hoc per-column minimum of dictionary and plain chunks, metadata not re-measured"
+  }
+ },
+ "peak_rss_kib": 664208
+}

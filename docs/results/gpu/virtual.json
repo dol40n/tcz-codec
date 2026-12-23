@@ -1,0 +1,249 @@
+{
+ "H100_llm": {
+  "original": {
+   "train_sha256": "7270e1cc9bfa53b98b5984be38a11d142434c66f8d1677c89745a00308fd6bf7",
+   "test_sha256": "1d36b5bc2c592aa50e3b88f3959bc56b20aa283bed2cb1cbd27c3b7dddf12e07",
+   "exact": false,
+   "train": {
+    "wall_s": 3.971674,
+    "cpu_s": 4.750225
+   },
+   "encode": {
+    "wall_s": 4.681007,
+    "cpu_s": 4.455474
+   },
+   "bytes": 2229490,
+   "archive_sha256": "436ddb30113217e4c9317d85f8043c0441d74ad8c4fb44a3deb94cf77b6dd71f",
+   "read": {
+    "wall_s": 0.035346,
+    "cpu_s": 0.027229
+   },
+   "rows": 42952,
+   "channels": 60,
+   "bits_per_value": 6.920872912398337,
+   "name_changes": {
+    "gpu1_Power_TDP": "(round(((0.1429 * gpu1_power_W) + 0.009), 15) + gpu1_Power_TDP_offset)"
+   },
+   "bit_errors": {},
+   "error": "ValueError: schema or value mismatch; see name_changes and bit_errors",
+   "peak_rss_bytes": 517799936
+  },
+  "reduced": {
+   "train_sha256": "6811405f32cfe97be4d5b694225da8e0c6c88414d944ce9f592b75f389c43bca",
+   "test_sha256": "28d3f821f090b30a55d5a38e0bf213baf286a6b3ed5baaa660ce159c0f290446",
+   "exact": true,
+   "train": {
+    "wall_s": 1.519452,
+    "cpu_s": 1.728914
+   },
+   "encode": {
+    "wall_s": 3.029184,
+    "cpu_s": 2.848409
+   },
+   "bytes": 1321818,
+   "archive_sha256": "fd4670c988fd6862be3278f9052bb5ba808f48beeeb55645a421e47939477f5b",
+   "read": {
+    "wall_s": 0.0153,
+    "cpu_s": 0.014583
+   },
+   "rows": 42952,
+   "channels": 42,
+   "bits_per_value": 5.861772609956629,
+   "name_changes": {},
+   "bit_errors": {},
+   "peak_rss_bytes": 441532416
+  }
+ },
+ "H100_diffusion": {
+  "original": {
+   "train_sha256": "720deae7b2c0031f09cb056559968c3452d1cf0257ab2f534bc8a7060021fba7",
+   "test_sha256": "564360e16016952335ed19ab9a608751f6ac8f25062fb7d12355ab197b24a8bb",
+   "exact": false,
+   "train": {
+    "wall_s": 4.481381,
+    "cpu_s": 5.188568
+   },
+   "encode": {
+    "wall_s": 3.926644,
+    "cpu_s": 3.880065
+   },
+   "bytes": 1334905,
+   "archive_sha256": "760633921c1d320d1bab522dc7c2cce6949000cace2b50276ce6f733a076498e",
+   "read": {
+    "wall_s": 0.026786,
+    "cpu_s": 0.02665
+   },
+   "rows": 42952,
+   "channels": 60,
+   "bits_per_value": 4.143866020984665,
+   "name_changes": {
+    "gpu1_power_W": "(round((7 * gpu1_Power_TDP), 3) + gpu1_power_W_offset)",
+    "gpu2_power_W": "(round(((7 * gpu2_Power_TDP) + -0.0017), 3) + gpu2_power_W_offset)",
+    "gpu3_power_W": "(round((7 * gpu3_Power_TDP), 3) + gpu3_power_W_offset)",
+    "gpu4_power_W": "(round(((6.9991 * gpu4_Power_TDP) + 0.0179), 3) + gpu4_power_W_offset)",
+    "gpu5_power_W": "(round((7 * gpu5_Power_TDP), 3) + gpu5_power_W_offset)",
+    "gpu6_power_W": "(round(((6.9998 * gpu6_Power_TDP) + 0.0034), 3) + gpu6_power_W_offset)",
+    "gpu7_power_W": "(round((7 * gpu7_Power_TDP), 3) + gpu7_power_W_offset)"
+   },
+   "bit_errors": {
+    "gpu1_power_W": "bit mismatch column 0, row 10245, changed: 7",
+    "gpu2_power_W": "bit mismatch column 0, row 0, changed: 11989",
+    "gpu3_power_W": "bit mismatch column 0, row 1779, changed: 10",
+    "gpu4_power_W": "bit mismatch column 0, row 4, changed: 12262",
+    "gpu5_power_W": "bit mismatch column 0, row 1089, changed: 5",
+    "gpu6_power_W": "bit mismatch column 0, row 325, changed: 5147",
+    "gpu7_power_W": "bit mismatch column 0, row 14502, changed: 3"
+   },
+   "error": "ValueError: schema or value mismatch; see name_changes and bit_errors",
+   "peak_rss_bytes": 573095936
+  },
+  "reduced": {
+   "train_sha256": "765f2570becab8d7a402a66cbdc583743fd6ae88e146a40200febd60ce683abd",
+   "test_sha256": "b5c0550aac74d1e9f9e287e7fd90f698f347e8168282541d107412a8e200fca0",
+   "exact": true,
+   "train": {
+    "wall_s": 2.104377,
+    "cpu_s": 2.372852
+   },
+   "encode": {
+    "wall_s": 2.758142,
+    "cpu_s": 2.731713
+   },
+   "bytes": 1125972,
+   "archive_sha256": "c75c9c63be9031611555d2addbaea479364df27797f99e5548bc5b8770e1a072",
+   "read": {
+    "wall_s": 0.011896,
+    "cpu_s": 0.01195
+   },
+   "rows": 42952,
+   "channels": 42,
+   "bits_per_value": 4.993268232977677,
+   "name_changes": {},
+   "bit_errors": {},
+   "peak_rss_bytes": 392527872
+  }
+ },
+ "B200_llm": {
+  "original": {
+   "train_sha256": "9b841c69d6a95bf3a2865a56c85ead743d3f87b0beb81b64cfeff4ab331ee9c3",
+   "test_sha256": "effc893227b3fb4bb6fb6a27a342ccb3626b118479daabfd9e341d84db95c417",
+   "exact": false,
+   "train": {
+    "wall_s": 5.93927,
+    "cpu_s": 7.079085
+   },
+   "encode": {
+    "wall_s": 3.536034,
+    "cpu_s": 3.51404
+   },
+   "bytes": 1526849,
+   "archive_sha256": "d3b22a893c556003d12082177e63cde672ab84c5cde61c54faafd242c0e457c9",
+   "read": {
+    "wall_s": 0.023555,
+    "cpu_s": 0.023603
+   },
+   "rows": 42952,
+   "channels": 60,
+   "bits_per_value": 4.739706338858881,
+   "name_changes": {
+    "gpu0_Power_TDP": "(round(((0.1 * gpu0_power_W) + -0.0043), 15) + gpu0_Power_TDP_offset)",
+    "gpu1_Power_TDP": "(round(((0.1 * gpu1_power_W) + 0.0081), 15) + gpu1_Power_TDP_offset)",
+    "gpu2_Power_TDP": "(round((0.1 * gpu2_power_W), 15) + gpu2_Power_TDP_offset)",
+    "gpu3_Power_TDP": "(round(((0.1 * gpu3_power_W) + -0.0113), 15) + gpu3_Power_TDP_offset)",
+    "gpu4_Power_TDP": "(round(((0.1 * gpu4_power_W) + -0.0014), 15) + gpu4_Power_TDP_offset)",
+    "gpu6_Power_TDP": "(round(((0.1 * gpu6_power_W) + 0.0014), 15) + gpu6_Power_TDP_offset)",
+    "gpu7_Power_TDP": "(round(((0.1 * gpu7_power_W) + -0.0002), 15) + gpu7_Power_TDP_offset)"
+   },
+   "bit_errors": {},
+   "error": "ValueError: schema or value mismatch; see name_changes and bit_errors",
+   "peak_rss_bytes": 620118016
+  },
+  "reduced": {
+   "train_sha256": "caf373c0836bb28410c2dcc6554b90d5bf6a3342d52eb0e77c3cd615ccfbd2f1",
+   "test_sha256": "3e63d3ba82d9aeb2b635088f4f14d9d9d441e3f58b26e35b1c7e651bc109ebc5",
+   "exact": true,
+   "train": {
+    "wall_s": 2.835744,
+    "cpu_s": 3.258829
+   },
+   "encode": {
+    "wall_s": 2.374232,
+    "cpu_s": 2.372478
+   },
+   "bytes": 1332685,
+   "archive_sha256": "98e1b260e672a546a7287b4c375d2d0348c10cd5b25dc6db5b865fbc387337d9",
+   "read": {
+    "wall_s": 0.014256,
+    "cpu_s": 0.014294
+   },
+   "rows": 42952,
+   "channels": 42,
+   "bits_per_value": 5.909963724733701,
+   "name_changes": {},
+   "bit_errors": {},
+   "peak_rss_bytes": 461635584
+  }
+ },
+ "B200_diffusion": {
+  "original": {
+   "train_sha256": "2594b2438b0e7491fff06c70f074a20bd0c74d8ed795604eaf7d62b924f4ca9a",
+   "test_sha256": "1b9cec1c29fac0d795249568aa26a37d1e918e58f9dccebc56bf09fb1c1ec792",
+   "exact": false,
+   "train": {
+    "wall_s": 3.346694,
+    "cpu_s": 3.894397
+   },
+   "encode": {
+    "wall_s": 3.664046,
+    "cpu_s": 3.665786
+   },
+   "bytes": 1229242,
+   "archive_sha256": "b55bd07131400dd7a56626382c2ec068bbe28f57b0b19f65049ffb5952cb8464",
+   "read": {
+    "wall_s": 0.023572,
+    "cpu_s": 0.023379
+   },
+   "rows": 42952,
+   "channels": 60,
+   "bits_per_value": 3.815862668405041,
+   "name_changes": {
+    "gpu0_Power_TDP": "(round(((0.1 * gpu0_power_W) + -0.0002), 15) + gpu0_Power_TDP_offset)",
+    "gpu1_Power_TDP": "(round((0.1 * gpu1_power_W), 15) + gpu1_Power_TDP_offset)",
+    "gpu2_Power_TDP": "(round((0.1 * gpu2_power_W), 15) + gpu2_Power_TDP_offset)",
+    "gpu3_Power_TDP": "(round((0.1 * gpu3_power_W), 15) + gpu3_Power_TDP_offset)",
+    "gpu4_Power_TDP": "(round(((0.1 * gpu4_power_W) + -0.0013), 15) + gpu4_Power_TDP_offset)",
+    "gpu5_Power_TDP": "(round((0.1 * gpu5_power_W), 15) + gpu5_Power_TDP_offset)",
+    "gpu6_Power_TDP": "(round(((0.1 * gpu6_power_W) + -0.0001), 15) + gpu6_Power_TDP_offset)",
+    "gpu7_Power_TDP": "(round((0.1 * gpu7_power_W), 15) + gpu7_Power_TDP_offset)"
+   },
+   "bit_errors": {},
+   "error": "ValueError: schema or value mismatch; see name_changes and bit_errors",
+   "peak_rss_bytes": 633503744
+  },
+  "reduced": {
+   "train_sha256": "8035dbb7ecb78fe0582c63ea75d38d9acfb4a111d4e3b13c99810594adbf99d7",
+   "test_sha256": "cc8ab52f090079c0001f0d046a04f20e9d01eae701f0e14ac4de88bca2a20db4",
+   "exact": true,
+   "train": {
+    "wall_s": 1.484106,
+    "cpu_s": 1.673016
+   },
+   "encode": {
+    "wall_s": 2.477899,
+    "cpu_s": 2.481823
+   },
+   "bytes": 1130101,
+   "archive_sha256": "b3ab296a66e3ef4735cf3a69a2791fce89e144160c1903b28cbd904559fd2f1e",
+   "read": {
+    "wall_s": 0.012002,
+    "cpu_s": 0.011911
+   },
+   "rows": 42952,
+   "channels": 42,
+   "bits_per_value": 5.011578816663563,
+   "name_changes": {},
+   "bit_errors": {},
+   "peak_rss_bytes": 483557376
+  }
+ }
+}

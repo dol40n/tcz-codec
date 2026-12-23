@@ -1,0 +1,8 @@
+{"set": "B200_llm", "block": 256, "tcz2": 561164, "tczp": 447631, "change": -20.23, "encode_cpu_ratio": 1.29, "pooled_blocks": 168, "blocks": 168}
+{"set": "B200_llm", "block": 4096, "tcz2": 340803, "tczp": 329232, "change": -3.4, "encode_cpu_ratio": 1.37, "pooled_blocks": 11, "blocks": 11}
+{"set": "H100_diffusion", "block": 256, "tcz2": 438854, "tczp": 358158, "change": -18.39, "encode_cpu_ratio": 1.24, "pooled_blocks": 168, "blocks": 168}
+{"set": "H100_diffusion", "block": 4096, "tcz2": 262420, "tczp": 254317, "change": -3.09, "encode_cpu_ratio": 1.44, "pooled_blocks": 11, "blocks": 11}
+{"set": "H100_llm", "block": 256, "tcz2": 536226, "tczp": 434709, "change": -18.93, "encode_cpu_ratio": 1.31, "pooled_blocks": 168, "blocks": 168}
+{"set": "H100_llm", "block": 4096, "tcz2": 319825, "tczp": 310474, "change": -2.92, "encode_cpu_ratio": 1.36, "pooled_blocks": 11, "blocks": 11}
+{"set": "B200_diffusion", "block": 256, "tcz2": 489219, "tczp": 406003, "change": -17.01, "encode_cpu_ratio": 1.31, "pooled_blocks": 168, "blocks": 168}
+{"set": "B200_diffusion", "block": 4096, "tcz2": 294675, "tczp": 277106, "change": -5.96, "encode_cpu_ratio": 1.39, "pooled_blocks": 11, "blocks": 11}

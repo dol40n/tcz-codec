@@ -1,0 +1,179 @@
+{
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "numpy": "2.3.4",
+ "pcodec": "1.1.0",
+ "keep38": [
+  2,
+  10,
+  11,
+  37,
+  55,
+  60,
+  68,
+  69,
+  74,
+  78,
+  98,
+  111,
+  128,
+  129,
+  133,
+  134,
+  147,
+  150,
+  152,
+  157,
+  159,
+  167,
+  183,
+  185,
+  197,
+  228,
+  231,
+  237,
+  245,
+  249,
+  263,
+  279,
+  295,
+  302,
+  311,
+  313,
+  315,
+  334
+ ],
+ "keep38_sha256": "1a9e0a60e163a6d95c25ed555a33abb7ea52ccceee972b51a2e012d3a2b3de4b",
+ "decode_c256": {
+  "stdout": "",
+  "cpu_s": 0.646
+ },
+ "others": {
+  "count": 297,
+  "int64": 1,
+  "float64": 296
+ },
+ "pcodec_pass": {
+  "calls_compress": 85760,
+  "calls_decode": 85760,
+  "cpu_s": 4.739,
+  "payload_sum": 43311575,
+  "payload_time": 14080,
+  "payload_floats": 43297495,
+  "p_lt_128": 1207,
+  "p_max": 1542,
+  "p_min": 28,
+  "mac_guarantee_256": 2220,
+  "within_guarantee": true,
+  "uvlen_counts": {
+   "1": 1207,
+   "2": 84553,
+   "3": 0
+  },
+  "n2_cost_json_payload": 43311575
+ },
+ "identity": {
+  "common_297_records_equal_to_all_direct": 76032,
+  "keep38_records_equal_to_c256": 19456
+ },
+ "result": {
+  "all_direct": {
+   "file": "ALL-DIRECT.tcz",
+   "bytes": 43570281,
+   "sha256": "8261395eec6cf32dfc70223f138dc591ecc30fca730fa731ac784c3ff2624d4a",
+   "header_bytes": 1353,
+   "block_framing": 768,
+   "block_bodies": 43568160,
+   "rust_decode_sha256": "62c426081b1d4552a394322509f29803000bdce3c5cdb13192ef6b611a13aad7",
+   "rust_roundtrip": true,
+   "python_roundtrip": true,
+   "binary_sha256": "34b83cdbbd8407349d0cf9049f0499a9387ed89b9115e229ad6c299c474632dc",
+   "source_c256": "203b2303b193046026ec27f36b23e6da589ac6ecaa866918c8214c8e5bc65ccd",
+   "keep38_sha256": "1a9e0a60e163a6d95c25ed555a33abb7ea52ccceee972b51a2e012d3a2b3de4b",
+   "layout": "diagnostic layout, not an encode"
+  },
+  "mix38": {
+   "file": "MIX38.tcz",
+   "bytes": 42964882,
+   "sha256": "52e210ecb525ccee8621a748ab30da90c32bbba2f4bef4711742a1e21ddb23a8",
+   "header_bytes": 1511,
+   "block_framing": 768,
+   "block_bodies": 42962603,
+   "rust_decode_sha256": "62c426081b1d4552a394322509f29803000bdce3c5cdb13192ef6b611a13aad7",
+   "rust_roundtrip": true,
+   "python_roundtrip": true,
+   "binary_sha256": "34b83cdbbd8407349d0cf9049f0499a9387ed89b9115e229ad6c299c474632dc",
+   "source_c256": "203b2303b193046026ec27f36b23e6da589ac6ecaa866918c8214c8e5bc65ccd",
+   "keep38_sha256": "1a9e0a60e163a6d95c25ed555a33abb7ea52ccceee972b51a2e012d3a2b3de4b",
+   "layout": "diagnostic layout, not an encode"
+  },
+  "c256": 51306381,
+  "pco_u32_this_run": 43654615,
+  "pco_u16_this_run": 43483095,
+  "pco_u32_n2": 43654615,
+  "mix_minus_all_direct": -605399,
+  "mix_minus_c256": -8341499,
+  "mix_minus_pco_u32": -689733,
+  "mix_minus_pco_u16": -518213,
+  "all_direct_minus_pco_u32": -84334,
+  "all_direct_minus_pco_u16": 87186,
+  "gains_sum": 605399,
+  "gains_positive": 26,
+  "gains_positive_bytes": 781218,
+  "gains_negative_bytes": -175819,
+  "top5": [
+   {
+    "column": 185,
+    "all_direct": 296324,
+    "mix38": 218351,
+    "gain": 77973,
+    "pco_payload": 295552
+   },
+   {
+    "column": 78,
+    "all_direct": 147734,
+    "mix38": 74371,
+    "gain": 73363,
+    "pco_payload": 146962
+   },
+   {
+    "column": 311,
+    "all_direct": 257457,
+    "mix38": 195075,
+    "gain": 62382,
+    "pco_payload": 256685
+   },
+   {
+    "column": 98,
+    "all_direct": 288850,
+    "mix38": 227298,
+    "gain": 61552,
+    "pco_payload": 288078
+   },
+   {
+    "column": 313,
+    "all_direct": 305508,
+    "mix38": 246003,
+    "gain": 59505,
+    "pco_payload": 304736
+   }
+  ],
+  "top5_sum": 334775,
+  "review_bounds": {
+   "all_direct_upper": 43571488,
+   "all_direct_lower": 43485472,
+   "mix_upper": 42966071,
+   "mix_lower": 42889783
+  }
+ },
+ "ok": true,
+ "stage_cpu_s": {
+  "0 inputs and C256": 1.215,
+  "1 Pcodec pass": 4.742,
+  "2 build, headers, balance, identity": 2.861,
+  "3 decoders": 3.573,
+  "4 gains": 0.007
+ },
+ "cpu_s": 12.48,
+ "wall_s": 12.44,
+ "peak_rss_self_bytes": 1436835840
+}

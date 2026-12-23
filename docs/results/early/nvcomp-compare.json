@@ -1,0 +1,630 @@
+{
+ "machine": "i7-12700KF + RTX 4060 Ti 16 GB, WSL2 Ubuntu 26.04, nvCOMP 6.1.0, driver 621.47",
+ "note": "GPU throughput: data already on the GPU, one nvCOMP call per column from Python, median of 5",
+ "results": {
+  "uci": {
+   "gpu": "NVIDIA GeForce RTX 4060 Ti",
+   "rows": 524288,
+   "channels": 8,
+   "raw_bytes": 33554432,
+   "host_to_gpu_gb_s": 1.8,
+   "tcz_native": {
+    "bytes": 1437329,
+    "compress_gb_s_cpu_1_thread": 0.011,
+    "decompress_gb_s_cpu_4_threads": 1.61
+   },
+   "Cascaded_raw_chunk64k": {
+    "bytes": 12349152,
+    "compress_gb_s": 3.61,
+    "decompress_gb_s": 3.52,
+    "lossless": true
+   },
+   "Cascaded_normalised_chunk64k": {
+    "bytes": 2871568,
+    "compress_gb_s": 3.62,
+    "decompress_gb_s": 3.44,
+    "lossless": true
+   },
+   "Cascaded_raw_chunk1024k": {
+    "bytes": 12337632,
+    "compress_gb_s": 0.81,
+    "decompress_gb_s": 2.6,
+    "lossless": true
+   },
+   "Cascaded_normalised_chunk1024k": {
+    "bytes": 2860048,
+    "compress_gb_s": 1.02,
+    "decompress_gb_s": 3.14,
+    "lossless": true
+   },
+   "Bitcomp_raw_chunk64k": {
+    "bytes": 15663468,
+    "compress_gb_s": 4.61,
+    "decompress_gb_s": 3.73,
+    "lossless": true
+   },
+   "Bitcomp_normalised_chunk64k": {
+    "bytes": 3216340,
+    "compress_gb_s": 4.79,
+    "decompress_gb_s": 3.94,
+    "lossless": true
+   },
+   "Bitcomp_raw_chunk1024k": {
+    "bytes": 15639512,
+    "compress_gb_s": 3.56,
+    "decompress_gb_s": 2.89,
+    "lossless": true
+   },
+   "Bitcomp_normalised_chunk1024k": {
+    "bytes": 3192300,
+    "compress_gb_s": 3.57,
+    "decompress_gb_s": 3.5,
+    "lossless": true
+   },
+   "ANS_raw_chunk64k": {
+    "bytes": 16134882,
+    "compress_gb_s": 3.54,
+    "decompress_gb_s": 4.04,
+    "lossless": true
+   },
+   "ANS_normalised_chunk64k": {
+    "bytes": 7726484,
+    "compress_gb_s": 3.5,
+    "decompress_gb_s": 4.51,
+    "lossless": true
+   },
+   "ANS_raw_chunk1024k": {
+    "bytes": 15359092,
+    "compress_gb_s": 3.46,
+    "decompress_gb_s": 3.44,
+    "lossless": true
+   },
+   "ANS_normalised_chunk1024k": {
+    "bytes": 6999264,
+    "compress_gb_s": 3.62,
+    "decompress_gb_s": 3.39,
+    "lossless": true
+   },
+   "LZ4_raw_chunk64k": {
+    "bytes": 11014567,
+    "compress_gb_s": 0.72,
+    "decompress_gb_s": 2.19,
+    "lossless": true
+   },
+   "LZ4_normalised_chunk64k": {
+    "bytes": 9849142,
+    "compress_gb_s": 0.77,
+    "decompress_gb_s": 2.38,
+    "lossless": true
+   },
+   "LZ4_raw_chunk1024k": {
+    "bytes": 10804932,
+    "compress_gb_s": 0.06,
+    "decompress_gb_s": 0.25,
+    "lossless": true
+   },
+   "LZ4_normalised_chunk1024k": {
+    "bytes": 9695503,
+    "compress_gb_s": 0.07,
+    "decompress_gb_s": 0.29,
+    "lossless": true
+   },
+   "Zstd_raw_chunk64k": {
+    "bytes": 5377489,
+    "compress_gb_s": 0.65,
+    "decompress_gb_s": 1.91,
+    "lossless": true
+   },
+   "Zstd_normalised_chunk64k": {
+    "bytes": 3880276,
+    "compress_gb_s": 0.65,
+    "decompress_gb_s": 1.65,
+    "lossless": true
+   },
+   "Zstd_raw_chunk1024k": {
+    "bytes": 5284318,
+    "compress_gb_s": 0.12,
+    "decompress_gb_s": 0.24,
+    "lossless": true
+   },
+   "Zstd_normalised_chunk1024k": {
+    "bytes": 3871521,
+    "compress_gb_s": 0.12,
+    "decompress_gb_s": 0.24,
+    "lossless": true
+   },
+   "GDeflate_raw_chunk64k": {
+    "bytes": 4831796,
+    "compress_gb_s": 0.03,
+    "decompress_gb_s": 2.79,
+    "lossless": true
+   },
+   "GDeflate_normalised_chunk64k": {
+    "bytes": 4320128,
+    "compress_gb_s": 0.03,
+    "decompress_gb_s": 2.61,
+    "lossless": true
+   },
+   "GDeflate_raw_chunk1024k": {
+    "bytes": 4539268,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.34,
+    "lossless": true
+   },
+   "GDeflate_normalised_chunk1024k": {
+    "bytes": 4161392,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.36,
+    "lossless": true
+   }
+  },
+  "ampds_whe": {
+   "gpu": "NVIDIA GeForce RTX 4060 Ti",
+   "rows": 524288,
+   "channels": 12,
+   "raw_bytes": 50331648,
+   "host_to_gpu_gb_s": 1.44,
+   "tcz_native": {
+    "bytes": 2509487,
+    "compress_gb_s_cpu_1_thread": 0.009,
+    "decompress_gb_s_cpu_4_threads": 1.62
+   },
+   "Cascaded_raw_chunk64k": {
+    "bytes": 23552376,
+    "compress_gb_s": 1.69,
+    "decompress_gb_s": 2.95,
+    "lossless": true
+   },
+   "Cascaded_normalised_chunk64k": {
+    "bytes": 4992840,
+    "compress_gb_s": 3.59,
+    "decompress_gb_s": 3.28,
+    "lossless": true
+   },
+   "Cascaded_raw_chunk1024k": {
+    "bytes": 23535096,
+    "compress_gb_s": 0.72,
+    "decompress_gb_s": 2.02,
+    "lossless": true
+   },
+   "Cascaded_normalised_chunk1024k": {
+    "bytes": 4975560,
+    "compress_gb_s": 0.95,
+    "decompress_gb_s": 3.21,
+    "lossless": true
+   },
+   "Bitcomp_raw_chunk64k": {
+    "bytes": 15932912,
+    "compress_gb_s": 3.9,
+    "decompress_gb_s": 3.89,
+    "lossless": true
+   },
+   "Bitcomp_normalised_chunk64k": {
+    "bytes": 6158748,
+    "compress_gb_s": 4.53,
+    "decompress_gb_s": 3.79,
+    "lossless": true
+   },
+   "Bitcomp_raw_chunk1024k": {
+    "bytes": 15896980,
+    "compress_gb_s": 3.56,
+    "decompress_gb_s": 2.97,
+    "lossless": true
+   },
+   "Bitcomp_normalised_chunk1024k": {
+    "bytes": 6122936,
+    "compress_gb_s": 3.64,
+    "decompress_gb_s": 3.24,
+    "lossless": true
+   },
+   "ANS_raw_chunk64k": {
+    "bytes": 22816152,
+    "compress_gb_s": 3.56,
+    "decompress_gb_s": 5.41,
+    "lossless": true
+   },
+   "ANS_normalised_chunk64k": {
+    "bytes": 16086224,
+    "compress_gb_s": 3.61,
+    "decompress_gb_s": 5.17,
+    "lossless": true
+   },
+   "ANS_raw_chunk1024k": {
+    "bytes": 22139820,
+    "compress_gb_s": 3.63,
+    "decompress_gb_s": 3.53,
+    "lossless": true
+   },
+   "ANS_normalised_chunk1024k": {
+    "bytes": 15427400,
+    "compress_gb_s": 3.63,
+    "decompress_gb_s": 3.54,
+    "lossless": true
+   },
+   "LZ4_raw_chunk64k": {
+    "bytes": 19586961,
+    "compress_gb_s": 0.66,
+    "decompress_gb_s": 1.9,
+    "lossless": true
+   },
+   "LZ4_normalised_chunk64k": {
+    "bytes": 18572009,
+    "compress_gb_s": 0.77,
+    "decompress_gb_s": 2.39,
+    "lossless": true
+   },
+   "LZ4_raw_chunk1024k": {
+    "bytes": 19459530,
+    "compress_gb_s": 0.05,
+    "decompress_gb_s": 0.21,
+    "lossless": true
+   },
+   "LZ4_normalised_chunk1024k": {
+    "bytes": 18526796,
+    "compress_gb_s": 0.06,
+    "decompress_gb_s": 0.22,
+    "lossless": true
+   },
+   "Zstd_raw_chunk64k": {
+    "bytes": 8648154,
+    "compress_gb_s": 0.53,
+    "decompress_gb_s": 1.45,
+    "lossless": true
+   },
+   "Zstd_normalised_chunk64k": {
+    "bytes": 6986824,
+    "compress_gb_s": 0.55,
+    "decompress_gb_s": 1.65,
+    "lossless": true
+   },
+   "Zstd_raw_chunk1024k": {
+    "bytes": 8630072,
+    "compress_gb_s": 0.1,
+    "decompress_gb_s": 0.17,
+    "lossless": true
+   },
+   "Zstd_normalised_chunk1024k": {
+    "bytes": 6968589,
+    "compress_gb_s": 0.1,
+    "decompress_gb_s": 0.17,
+    "lossless": true
+   },
+   "GDeflate_raw_chunk64k": {
+    "bytes": 8493516,
+    "compress_gb_s": 0.04,
+    "decompress_gb_s": 2.06,
+    "lossless": true
+   },
+   "GDeflate_normalised_chunk64k": {
+    "bytes": 7994800,
+    "compress_gb_s": 0.04,
+    "decompress_gb_s": 2.1,
+    "lossless": true
+   },
+   "GDeflate_raw_chunk1024k": {
+    "bytes": 8194920,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.21,
+    "lossless": true
+   },
+   "GDeflate_normalised_chunk1024k": {
+    "bytes": 7731480,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.22,
+    "lossless": true
+   }
+  },
+  "dc_frontier": {
+   "gpu": "NVIDIA GeForce RTX 4060 Ti",
+   "rows": 49747,
+   "channels": 18,
+   "raw_bytes": 7163568,
+   "host_to_gpu_gb_s": 1.81,
+   "tcz_native": {
+    "bytes": 1453729,
+    "compress_gb_s_cpu_1_thread": 0.003,
+    "decompress_gb_s_cpu_4_threads": 0.67
+   },
+   "Cascaded_raw_chunk64k": {
+    "bytes": 5159528,
+    "compress_gb_s": 0.25,
+    "decompress_gb_s": 0.29,
+    "lossless": true
+   },
+   "Cascaded_normalised_chunk64k": {
+    "bytes": 3070944,
+    "compress_gb_s": 0.29,
+    "decompress_gb_s": 0.29,
+    "lossless": true
+   },
+   "Cascaded_raw_chunk1024k": {
+    "bytes": 5156936,
+    "compress_gb_s": 0.16,
+    "decompress_gb_s": 0.34,
+    "lossless": true
+   },
+   "Cascaded_normalised_chunk1024k": {
+    "bytes": 3065904,
+    "compress_gb_s": 0.19,
+    "decompress_gb_s": 0.33,
+    "lossless": true
+   },
+   "Bitcomp_raw_chunk64k": {
+    "bytes": 5764504,
+    "compress_gb_s": 0.38,
+    "decompress_gb_s": 0.34,
+    "lossless": true
+   },
+   "Bitcomp_normalised_chunk64k": {
+    "bytes": 3204468,
+    "compress_gb_s": 0.41,
+    "decompress_gb_s": 0.35,
+    "lossless": true
+   },
+   "Bitcomp_raw_chunk1024k": {
+    "bytes": 5759092,
+    "compress_gb_s": 0.36,
+    "decompress_gb_s": 0.34,
+    "lossless": true
+   },
+   "Bitcomp_normalised_chunk1024k": {
+    "bytes": 3193988,
+    "compress_gb_s": 0.35,
+    "decompress_gb_s": 0.34,
+    "lossless": true
+   },
+   "ANS_raw_chunk64k": {
+    "bytes": 5652616,
+    "compress_gb_s": 0.4,
+    "decompress_gb_s": 0.4,
+    "lossless": true
+   },
+   "ANS_normalised_chunk64k": {
+    "bytes": 4825136,
+    "compress_gb_s": 0.37,
+    "decompress_gb_s": 0.55,
+    "lossless": true
+   },
+   "ANS_raw_chunk1024k": {
+    "bytes": 5512730,
+    "compress_gb_s": 0.35,
+    "decompress_gb_s": 0.34,
+    "lossless": true
+   },
+   "ANS_normalised_chunk1024k": {
+    "bytes": 4508262,
+    "compress_gb_s": 0.35,
+    "decompress_gb_s": 0.33,
+    "lossless": true
+   },
+   "LZ4_raw_chunk64k": {
+    "bytes": 4526681,
+    "compress_gb_s": 0.07,
+    "decompress_gb_s": 0.21,
+    "lossless": true
+   },
+   "LZ4_normalised_chunk64k": {
+    "bytes": 5277259,
+    "compress_gb_s": 0.08,
+    "decompress_gb_s": 0.24,
+    "lossless": true
+   },
+   "LZ4_raw_chunk1024k": {
+    "bytes": 4469237,
+    "compress_gb_s": 0.01,
+    "decompress_gb_s": 0.06,
+    "lossless": true
+   },
+   "LZ4_normalised_chunk1024k": {
+    "bytes": 5201924,
+    "compress_gb_s": 0.01,
+    "decompress_gb_s": 0.06,
+    "lossless": true
+   },
+   "Zstd_raw_chunk64k": {
+    "bytes": 3544168,
+    "compress_gb_s": 0.05,
+    "decompress_gb_s": 0.14,
+    "lossless": true
+   },
+   "Zstd_normalised_chunk64k": {
+    "bytes": 3147307,
+    "compress_gb_s": 0.05,
+    "decompress_gb_s": 0.16,
+    "lossless": true
+   },
+   "Zstd_raw_chunk1024k": {
+    "bytes": 3453385,
+    "compress_gb_s": 0.01,
+    "decompress_gb_s": 0.05,
+    "lossless": true
+   },
+   "Zstd_normalised_chunk1024k": {
+    "bytes": 3125339,
+    "compress_gb_s": 0.01,
+    "decompress_gb_s": 0.04,
+    "lossless": true
+   },
+   "GDeflate_raw_chunk64k": {
+    "bytes": 3283952,
+    "compress_gb_s": 0.01,
+    "decompress_gb_s": 0.2,
+    "lossless": true
+   },
+   "GDeflate_normalised_chunk64k": {
+    "bytes": 3230612,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.24,
+    "lossless": true
+   },
+   "GDeflate_raw_chunk1024k": {
+    "bytes": 3185308,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.05,
+    "lossless": true
+   },
+   "GDeflate_normalised_chunk1024k": {
+    "bytes": 3151396,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.06,
+    "lossless": true
+   }
+  },
+  "gpu_h100_llm": {
+   "gpu": "NVIDIA GeForce RTX 4060 Ti",
+   "rows": 45000,
+   "channels": 59,
+   "raw_bytes": 21240000,
+   "host_to_gpu_gb_s": 5.32,
+   "tcz_native": {
+    "bytes": 370755,
+    "compress_gb_s_cpu_1_thread": 0.007,
+    "decompress_gb_s_cpu_4_threads": 1.73
+   },
+   "Cascaded_raw_chunk64k": {
+    "bytes": 2073216,
+    "compress_gb_s": 0.26,
+    "decompress_gb_s": 0.31,
+    "lossless": true
+   },
+   "Cascaded_normalised_chunk64k": {
+    "bytes": 826400,
+    "compress_gb_s": 0.32,
+    "decompress_gb_s": 0.3,
+    "lossless": true
+   },
+   "Cascaded_raw_chunk1024k": {
+    "bytes": 2066136,
+    "compress_gb_s": 0.16,
+    "decompress_gb_s": 0.31,
+    "lossless": true
+   },
+   "Cascaded_normalised_chunk1024k": {
+    "bytes": 818360,
+    "compress_gb_s": 0.28,
+    "decompress_gb_s": 0.3,
+    "lossless": true
+   },
+   "Bitcomp_raw_chunk64k": {
+    "bytes": 5162496,
+    "compress_gb_s": 0.36,
+    "decompress_gb_s": 0.33,
+    "lossless": true
+   },
+   "Bitcomp_normalised_chunk64k": {
+    "bytes": 2048812,
+    "compress_gb_s": 0.33,
+    "decompress_gb_s": 0.32,
+    "lossless": true
+   },
+   "Bitcomp_raw_chunk1024k": {
+    "bytes": 5147844,
+    "compress_gb_s": 0.32,
+    "decompress_gb_s": 0.3,
+    "lossless": true
+   },
+   "Bitcomp_normalised_chunk1024k": {
+    "bytes": 2032236,
+    "compress_gb_s": 0.32,
+    "decompress_gb_s": 0.3,
+    "lossless": true
+   },
+   "ANS_raw_chunk64k": {
+    "bytes": 9351346,
+    "compress_gb_s": 0.32,
+    "decompress_gb_s": 0.29,
+    "lossless": true
+   },
+   "ANS_normalised_chunk64k": {
+    "bytes": 5748340,
+    "compress_gb_s": 0.32,
+    "decompress_gb_s": 0.3,
+    "lossless": true
+   },
+   "ANS_raw_chunk1024k": {
+    "bytes": 8784410,
+    "compress_gb_s": 0.31,
+    "decompress_gb_s": 0.26,
+    "lossless": true
+   },
+   "ANS_normalised_chunk1024k": {
+    "bytes": 5177754,
+    "compress_gb_s": 0.28,
+    "decompress_gb_s": 0.26,
+    "lossless": true
+   },
+   "LZ4_raw_chunk64k": {
+    "bytes": 2735257,
+    "compress_gb_s": 0.15,
+    "decompress_gb_s": 0.24,
+    "lossless": true
+   },
+   "LZ4_normalised_chunk64k": {
+    "bytes": 2463268,
+    "compress_gb_s": 0.15,
+    "decompress_gb_s": 0.26,
+    "lossless": true
+   },
+   "LZ4_raw_chunk1024k": {
+    "bytes": 2665958,
+    "compress_gb_s": 0.04,
+    "decompress_gb_s": 0.09,
+    "lossless": true
+   },
+   "LZ4_normalised_chunk1024k": {
+    "bytes": 2367859,
+    "compress_gb_s": 0.04,
+    "decompress_gb_s": 0.1,
+    "lossless": true
+   },
+   "Zstd_raw_chunk64k": {
+    "bytes": 1131754,
+    "compress_gb_s": 0.12,
+    "decompress_gb_s": 0.23,
+    "lossless": true
+   },
+   "Zstd_normalised_chunk64k": {
+    "bytes": 661478,
+    "compress_gb_s": 0.13,
+    "decompress_gb_s": 0.29,
+    "lossless": true
+   },
+   "Zstd_raw_chunk1024k": {
+    "bytes": 1074270,
+    "compress_gb_s": 0.03,
+    "decompress_gb_s": 0.09,
+    "lossless": true
+   },
+   "Zstd_normalised_chunk1024k": {
+    "bytes": 661978,
+    "compress_gb_s": 0.03,
+    "decompress_gb_s": 0.1,
+    "lossless": true
+   },
+   "GDeflate_raw_chunk64k": {
+    "bytes": 1226988,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.29,
+    "lossless": true
+   },
+   "GDeflate_normalised_chunk64k": {
+    "bytes": 948748,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.29,
+    "lossless": true
+   },
+   "GDeflate_raw_chunk1024k": {
+    "bytes": 1107640,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.1,
+    "lossless": true
+   },
+   "GDeflate_normalised_chunk1024k": {
+    "bytes": 854840,
+    "compress_gb_s": 0.0,
+    "decompress_gb_s": 0.11,
+    "lossless": true
+   }
+  }
+ }
+}

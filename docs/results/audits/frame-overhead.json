@@ -1,0 +1,399 @@
+{
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "numpy": "2.3.4",
+ "pcodec": "1.1.0",
+ "result": {
+  "ALL-DIRECT": {
+   "by_role": {
+    "time": {
+     "records": 256,
+     "backends": {
+      "PCODEC": 256
+     },
+     "pcodec": 256,
+     "removed_fields": 3840,
+     "payload": 14080,
+     "wrapped": 10240,
+     "uvlen_change": 0,
+     "hist": {
+      "lt128": 256,
+      "p128_142": 0,
+      "ge143": 0
+     },
+     "default_grid": 256,
+     "local_grid_bytes": 0
+    },
+    "view297": {
+     "records": 75776,
+     "backends": {
+      "PCODEC": 75776
+     },
+     "pcodec": 75776,
+     "removed_fields": 1136640,
+     "payload": 37503724,
+     "wrapped": 36367084,
+     "uvlen_change": -134,
+     "hist": {
+      "lt128": 933,
+      "p128_142": 134,
+      "ge143": 74709
+     },
+     "default_grid": 75776,
+     "local_grid_bytes": 0
+    },
+    "view38": {
+     "records": 9728,
+     "backends": {
+      "PCODEC": 9728
+     },
+     "pcodec": 9728,
+     "removed_fields": 145920,
+     "payload": 5793771,
+     "wrapped": 5647851,
+     "uvlen_change": -23,
+     "hist": {
+      "lt128": 18,
+      "p128_142": 23,
+      "ge143": 9687
+     },
+     "default_grid": 9728,
+     "local_grid_bytes": 0
+    }
+   },
+   "seen": {
+    "uniform": {
+     "0": 85760
+    },
+    "version": {
+     "0401": 85760
+    },
+    "removed": {
+     "15": 85760
+    },
+    "meta_page": 85760
+   },
+   "channels": 335,
+   "channels_constant_flag": 335,
+   "main_columns_constant_flag": 335,
+   "records": 85760,
+   "default_grid_records": 85760,
+   "all_blocks_full": true,
+   "direct_records": 85760,
+   "direct_derivable_from_profile": true,
+   "old": {
+    "total": 43570281,
+    "header": 1353,
+    "block_framing": 768,
+    "bodies": 43568160,
+    "min_body": 167501,
+    "max_body": 174571
+   },
+   "w1_direct": {
+    "total": 42283726,
+    "header": 1353,
+    "block_framing": 768,
+    "bodies": 42281603,
+    "min_body": 162476,
+    "max_body": 169545
+   },
+   "w1_all": {
+    "total": 42283726,
+    "header": 1353,
+    "block_framing": 768,
+    "bodies": 42281603,
+    "min_body": 162476,
+    "max_body": 169545
+   },
+   "model_a": {
+    "total": 43484211,
+    "header": 348,
+    "block_framing": 768,
+    "bodies": 43483095,
+    "min_body": 167170,
+    "max_body": 174238
+   },
+   "model_b": {
+    "total": 42197813,
+    "header": 348,
+    "block_framing": 768,
+    "bodies": 42196695,
+    "min_body": 162145,
+    "max_body": 169213
+   },
+   "model_c": {
+    "total": 42197813,
+    "header": 348,
+    "block_framing": 768,
+    "bodies": 42196695,
+    "min_body": 162145,
+    "max_body": 169213
+   },
+   "directory_payload": {
+    "max_len": 1542,
+    "max_first7_of_group8": 5304,
+    "max_any7": 5579,
+    "max_tail": 4640,
+    "tail_records": 7,
+    "groups8": 41,
+    "fits_14bit_offsets": true,
+    "fits_u16_tail": true
+   },
+   "directory_wrapped": {
+    "max_len": 1527,
+    "max_first7_of_group8": 5199,
+    "max_any7": 5474,
+    "max_tail": 4535,
+    "tail_records": 7,
+    "groups8": 41,
+    "fits_14bit_offsets": true,
+    "fits_u16_tail": true
+   },
+   "cpu_s": 1.33
+  },
+  "controls": {
+   "n": 85760,
+   "payload": 43311575,
+   "wrapped": 42025175,
+   "u32": 43654615,
+   "u16": 43483095,
+   "u32_w1": 42368217,
+   "u16_w1": 42196697,
+   "same_access_bytes": 1116,
+   "u16_same_access": 43484211,
+   "u16_w1_same_access": 42197813
+  },
+  "MIX38": {
+   "by_role": {
+    "K": {
+     "records": 9728,
+     "backends": {
+      "PCODEC": 4571,
+      "RICE": 1890,
+      "ZSTD": 3267
+     },
+     "pcodec": 4571,
+     "removed_fields": 68565,
+     "payload": 2339082,
+     "wrapped": 2270517,
+     "uvlen_change": -27,
+     "hist": {
+      "lt128": 19,
+      "p128_142": 27,
+      "ge143": 4525
+     },
+     "default_grid": 9310,
+     "local_grid_bytes": 1401
+    },
+    "R": {
+     "records": 9728,
+     "backends": {
+      "CONST": 5824,
+      "ZSTD": 3203,
+      "PCODEC": 166,
+      "RICE": 535
+     },
+     "pcodec": 166,
+     "removed_fields": 2490,
+     "payload": 53160,
+     "wrapped": 50670,
+     "uvlen_change": 0,
+     "hist": {
+      "lt128": 0,
+      "p128_142": 0,
+      "ge143": 166
+     },
+     "default_grid": 9185,
+     "local_grid_bytes": 1126
+    },
+    "time": {
+     "records": 256,
+     "backends": {
+      "PCODEC": 256
+     },
+     "pcodec": 256,
+     "removed_fields": 3840,
+     "payload": 14080,
+     "wrapped": 10240,
+     "uvlen_change": 0,
+     "hist": {
+      "lt128": 256,
+      "p128_142": 0,
+      "ge143": 0
+     },
+     "default_grid": 256,
+     "local_grid_bytes": 0
+    },
+    "view297": {
+     "records": 75776,
+     "backends": {
+      "PCODEC": 75776
+     },
+     "pcodec": 75776,
+     "removed_fields": 1136640,
+     "payload": 37503724,
+     "wrapped": 36367084,
+     "uvlen_change": -134,
+     "hist": {
+      "lt128": 933,
+      "p128_142": 134,
+      "ge143": 74709
+     },
+     "default_grid": 75776,
+     "local_grid_bytes": 0
+    }
+   },
+   "seen": {
+    "uniform": {
+     "0": 80769
+    },
+    "version": {
+     "0401": 80769
+    },
+    "removed": {
+     "15": 80769
+    },
+    "meta_page": 80769
+   },
+   "channels": 373,
+   "channels_constant_flag": 310,
+   "main_columns_constant_flag": 307,
+   "records": 95488,
+   "default_grid_records": 94527,
+   "all_blocks_full": true,
+   "direct_records": 76032,
+   "direct_derivable_from_profile": true,
+   "old": {
+    "total": 42964882,
+    "header": 1511,
+    "block_framing": 768,
+    "bodies": 42962603,
+    "min_body": 165087,
+    "max_body": 172093
+   },
+   "w1_direct": {
+    "total": 41824270,
+    "header": 1511,
+    "block_framing": 768,
+    "bodies": 41821989,
+    "min_body": 160632,
+    "max_body": 167638
+   },
+   "w1_all": {
+    "total": 41753188,
+    "header": 1511,
+    "block_framing": 768,
+    "bodies": 41750907,
+    "min_body": 160332,
+    "max_body": 167443
+   },
+   "model_a": {
+    "total": 42888636,
+    "header": 620,
+    "block_framing": 768,
+    "bodies": 42887248,
+    "min_body": 164795,
+    "max_body": 171798
+   },
+   "model_b": {
+    "total": 41748158,
+    "header": 620,
+    "block_framing": 768,
+    "bodies": 41746768,
+    "min_body": 160340,
+    "max_body": 167343
+   },
+   "model_c": {
+    "total": 41677076,
+    "header": 620,
+    "block_framing": 768,
+    "bodies": 41675686,
+    "min_body": 160040,
+    "max_body": 167148
+   },
+   "directory_payload": {
+    "max_len": 1529,
+    "max_first7_of_group8": 5236,
+    "max_any7": 5579,
+    "max_tail": 1524,
+    "tail_records": 1,
+    "groups8": 37,
+    "fits_14bit_offsets": true,
+    "fits_u16_tail": true
+   },
+   "directory_wrapped": {
+    "max_len": 1514,
+    "max_first7_of_group8": 5131,
+    "max_any7": 5474,
+    "max_tail": 1509,
+    "tail_records": 1,
+    "groups8": 37,
+    "fits_14bit_offsets": true,
+    "fits_u16_tail": true
+   },
+   "cpu_s": 1.27
+  },
+  "common_records_checked": 76032,
+  "mix_minus_all_direct": {
+   "old": -605399,
+   "w1_direct": -459456,
+   "w1_all": -530538,
+   "model_a": -595575,
+   "model_b": -449655,
+   "model_c": -520737
+  },
+  "mix_minus_controls": {
+   "old": {
+    "u16": -518213,
+    "u32": -689733,
+    "u16_w1": 768185,
+    "u32_w1": 596665,
+    "u16_same_access": -519329,
+    "u16_w1_same_access": 767069
+   },
+   "w1_direct": {
+    "u16": -1658825,
+    "u32": -1830345,
+    "u16_w1": -372427,
+    "u32_w1": -543947,
+    "u16_same_access": -1659941,
+    "u16_w1_same_access": -373543
+   },
+   "w1_all": {
+    "u16": -1729907,
+    "u32": -1901427,
+    "u16_w1": -443509,
+    "u32_w1": -615029,
+    "u16_same_access": -1731023,
+    "u16_w1_same_access": -444625
+   },
+   "model_a": {
+    "u16": -594459,
+    "u32": -765979,
+    "u16_w1": 691939,
+    "u32_w1": 520419,
+    "u16_same_access": -595575,
+    "u16_w1_same_access": 690823
+   },
+   "model_b": {
+    "u16": -1734937,
+    "u32": -1906457,
+    "u16_w1": -448539,
+    "u32_w1": -620059,
+    "u16_same_access": -1736053,
+    "u16_w1_same_access": -449655
+   },
+   "model_c": {
+    "u16": -1806019,
+    "u32": -1977539,
+    "u16_w1": -519621,
+    "u32_w1": -691141,
+    "u16_same_access": -1807135,
+    "u16_w1_same_access": -520737
+   }
+  }
+ },
+ "ok": true,
+ "cpu_s": 2.82,
+ "wall_s": 2.76,
+ "peak_rss_self_bytes": 285130752
+}

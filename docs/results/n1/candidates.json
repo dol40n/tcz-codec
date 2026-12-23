@@ -1,0 +1,52 @@
+{
+  "ett": {
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTh1.csv",
+    "bytes": 2589657,
+    "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066"
+  },
+  "uci374": {
+    "url": "https://archive.ics.uci.edu/static/public/374/appliances+energy+prediction.zip",
+    "bytes": 11979507,
+    "sha256": "2fccf354445d886e7917620b0195db1f3e3e34d5a067a93b844694a4c561255a"
+  },
+  "opsd": {
+    "url": "https://data.open-power-system-data.org/household_data/2020-04-15/household_data_15min_singleindex.csv",
+    "bytes": 60485116,
+    "sha256": "eca7dee5ac6e53373cd0209bc05ba3383cd860bfa5d5e995f74fa78db8857c58"
+  },
+  "uci551": {
+    "url": "https://archive.ics.uci.edu/static/public/551/gas+turbine+co+and+nox+emission+data+set.zip",
+    "bytes": 1090294,
+    "sha256": "55fdb1acc25f05bd9c77aac285c424e9154ffb0dbf1bbadb56b69a1142231295"
+  },
+  "uci447": {
+    "url": "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip",
+    "bytes": 76601704,
+    "sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2"
+  },
+  "uci791": {
+    "url": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip",
+    "bytes": 218381995,
+    "sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a"
+  },
+  "smd": {
+    "url": "https://raw.githubusercontent.com/NetManAIOps/OmniAnomaly/7fb0e0acf89ea49908896bcc9f9e80fcfff6baf4/ServerMachineDataset/train/machine-1-1.txt",
+    "bytes": 9739818,
+    "sha256": "ecebd2933ccdc1126e2abbfb538762dbde16410cebc77257a7b96e1e1fbcf753"
+  },
+  "psm": {
+    "url": "https://raw.githubusercontent.com/eBay/RANSynCoders/948e61eb579815ff2a6bce721332d8220d59ca47/data/train.csv",
+    "bytes": 63628087,
+    "sha256": "816e0e2a5356b3b09d356925cd9a0fe1d327e3b350e9336d26ee3e650c72e112"
+  },
+  "uci360": {
+    "url": "https://archive.ics.uci.edu/static/public/360/air+quality.zip",
+    "bytes": 1543989,
+    "sha256": "d4a64013fb385288a8a48d9d193ca7079b2e1bbddf6f8d458feb8c08ab2b8a2a"
+  },
+  "uci501": {
+    "url": "https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip",
+    "bytes": 8192212,
+    "sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4"
+  }
+}

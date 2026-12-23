@@ -1,0 +1,728 @@
+{
+ "date": "2026-12-14/15",
+ "machines": {
+  "pc": "i7-12700KF, WSL2 Ubuntu 26.04 (all systems except where noted)",
+  "mac": "Apple M3, macOS (Prometheus for uci and ampds_whe)"
+ },
+ "versions": {
+  "victoria": "1.158",
+  "prometheus": "3.17.0",
+  "clickhouse": "26.12",
+  "influx2": "2.10.3",
+  "influx3": "3.12.3 Core"
+ },
+ "notes": [
+  "TCZ files include the timestamp column; tcz_native = Rust encoder with plan from the first 4096 rows",
+  "victoria rounds to ~12 significant digits: see loss on dc_frontier and gpu_h100_llm",
+  "prometheus ingest times come from promtool backfill (2-hour blocks), not representative of live scraping; size after server compaction",
+  "influx3 Core keeps one Parquet file per 10 minutes of data time (no compaction in Core); scan needs --query-file-limit",
+  "pc influx2/influx3/victoria come from the reruns with read and lossless checks"
+ ],
+ "pc": {
+  "uci": {
+   "tcz": {
+    "bytes": 1437329,
+    "ingest": {
+     "wall_s": 7.63,
+     "cpu_s": 7.62
+    },
+    "scan": {
+     "wall_s": 0.506,
+     "cpu_s": 0.504
+    },
+    "lossless": true
+   },
+   "tcz_native": {
+    "bytes": 1437329,
+    "plan_learning": {
+     "wall_s": 0.32,
+     "cpu_s": 0.32
+    },
+    "ingest": {
+     "wall_s": 3.056,
+     "cpu_s": 3.05
+    },
+    "scan_threads_1": {
+     "wall_s": 0.03387,
+     "cpu_s": 0.03387
+    },
+    "scan_threads_4": {
+     "wall_s": 0.0194,
+     "cpu_s": 0.03174
+    },
+    "lossless": true
+   },
+   "tcz_native_fast": {
+    "bytes": 1497571,
+    "plan_learning": {
+     "wall_s": 0.33,
+     "cpu_s": 0.33
+    },
+    "ingest": {
+     "wall_s": 0.788,
+     "cpu_s": 0.788
+    },
+    "scan_threads_1": {
+     "wall_s": 0.04175,
+     "cpu_s": 0.04175
+    },
+    "scan_threads_4": {
+     "wall_s": 0.02532,
+     "cpu_s": 0.03707
+    },
+    "lossless": true
+   },
+   "victoria": {
+    "bytes": 1701470,
+    "ingest": {
+     "wall_s": 133.0,
+     "cpu_s": 3.55
+    },
+    "scan": {
+     "wall_s": 0.052,
+     "cpu_s": 0.35
+    },
+    "export": {
+     "wall_s": 0.197,
+     "cpu_s": 1.03
+    },
+    "lossless": true
+   },
+   "clickhouse": {
+    "bytes": 9122585,
+    "ingest": {
+     "wall_s": 0.45,
+     "cpu_s": 0.35
+    },
+    "scan": {
+     "wall_s": 0.002,
+     "cpu_s": 0.046
+    },
+    "lossless": true
+   },
+   "clickhouse_tuned": {
+    "bytes": 3265443,
+    "ingest": {
+     "wall_s": 0.25,
+     "cpu_s": 0.33
+    },
+    "codecs": {
+     "ts": "Delta, ZSTD(3)",
+     "c000_Global_active_power": "Delta, ZSTD(3)",
+     "c001_Global_reactive_power": "ZSTD(3)",
+     "c002_Voltage": "Delta, ZSTD(3)",
+     "c003_Global_intensity": "ZSTD(3)",
+     "c004_Sub_metering_1": "ZSTD(3)",
+     "c005_Sub_metering_2": "Gorilla, ZSTD(3)",
+     "c006_Sub_metering_3": "ZSTD(3)"
+    },
+    "scan": {
+     "wall_s": 0.01,
+     "cpu_s": 0.042
+    },
+    "lossless": true
+   },
+   "influx3": {
+    "bytes": 268035723,
+    "bytes_with_wal": 268035931,
+    "parquet_files": 52439,
+    "ingest": {
+     "wall_s": 67.06,
+     "cpu_s": 104.02
+    },
+    "scan": {
+     "wall_s": 1.75,
+     "cpu_s": 17.57
+    },
+    "lossless": true
+   },
+   "influx2": {
+    "bytes": 11489121,
+    "bytes_allocated_with_index": 13836288,
+    "ingest": {
+     "wall_s": 103.92,
+     "cpu_s": 4.71
+    },
+    "scan": {
+     "wall_s": 0.021,
+     "cpu_s": 0.02
+    },
+    "lossless": true
+   },
+   "rows": 524288,
+   "channels": 7,
+   "samples": 3670016,
+   "raw_float64_with_ts_bytes": 33554432,
+   "csv_bytes": 101555777
+  },
+  "ampds_whe": {
+   "tcz": {
+    "bytes": 2509487,
+    "ingest": {
+     "wall_s": 14.63,
+     "cpu_s": 14.63
+    },
+    "scan": {
+     "wall_s": 0.637,
+     "cpu_s": 0.637
+    },
+    "lossless": true
+   },
+   "tcz_native": {
+    "bytes": 2509487,
+    "plan_learning": {
+     "wall_s": 0.61,
+     "cpu_s": 0.6
+    },
+    "ingest": {
+     "wall_s": 5.489,
+     "cpu_s": 5.486
+    },
+    "scan_threads_1": {
+     "wall_s": 0.05247,
+     "cpu_s": 0.05247
+    },
+    "scan_threads_4": {
+     "wall_s": 0.02923,
+     "cpu_s": 0.04646
+    },
+    "lossless": true
+   },
+   "tcz_native_fast": {
+    "bytes": 2553576,
+    "plan_learning": {
+     "wall_s": 0.6,
+     "cpu_s": 0.6
+    },
+    "ingest": {
+     "wall_s": 1.686,
+     "cpu_s": 1.684
+    },
+    "scan_threads_1": {
+     "wall_s": 0.06242,
+     "cpu_s": 0.06241
+    },
+    "scan_threads_4": {
+     "wall_s": 0.03213,
+     "cpu_s": 0.05556
+    },
+    "lossless": true
+   },
+   "victoria": {
+    "bytes": 2936494,
+    "ingest": {
+     "wall_s": 133.19,
+     "cpu_s": 4.51
+    },
+    "scan": {
+     "wall_s": 0.049,
+     "cpu_s": 0.42
+    },
+    "export": {
+     "wall_s": 0.218,
+     "cpu_s": 1.31
+    },
+    "lossless": true
+   },
+   "clickhouse": {
+    "bytes": 19003707,
+    "ingest": {
+     "wall_s": 0.54,
+     "cpu_s": 0.48
+    },
+    "scan": {
+     "wall_s": 0.01,
+     "cpu_s": 0.072
+    },
+    "lossless": true
+   },
+   "clickhouse_tuned": {
+    "bytes": 5498545,
+    "ingest": {
+     "wall_s": 0.35,
+     "cpu_s": 0.46
+    },
+    "codecs": {
+     "ts": "Delta, ZSTD(3)",
+     "c000_V": "Delta, ZSTD(3)",
+     "c001_I": "ZSTD(3)",
+     "c002_f": "FPC, ZSTD(3)",
+     "c003_DPF": "ZSTD(3)",
+     "c004_APF": "ZSTD(3)",
+     "c005_P": "Gorilla, ZSTD(3)",
+     "c006_Pt": "Delta, ZSTD(3)",
+     "c007_Q": "Gorilla, ZSTD(3)",
+     "c008_Qt": "Delta, ZSTD(3)",
+     "c009_S": "Gorilla, ZSTD(3)",
+     "c010_St": "Delta, ZSTD(3)"
+    },
+    "scan": {
+     "wall_s": 0.012,
+     "cpu_s": 0.072
+    },
+    "lossless": true
+   },
+   "influx3": {
+    "bytes": 351787217,
+    "bytes_with_wal": 351787425,
+    "parquet_files": 52431,
+    "ingest": {
+     "wall_s": 64.96,
+     "cpu_s": 120.73
+    },
+    "scan": {
+     "wall_s": 2.366,
+     "cpu_s": 25.91
+    },
+    "lossless": true
+   },
+   "influx2": {
+    "bytes": 14215765,
+    "bytes_allocated_with_index": 16519168,
+    "ingest": {
+     "wall_s": 104.54,
+     "cpu_s": 5.22
+    },
+    "scan": {
+     "wall_s": 0.038,
+     "cpu_s": 0.05
+    },
+    "lossless": true
+   },
+   "rows": 524288,
+   "channels": 11,
+   "samples": 5767168,
+   "raw_float64_with_ts_bytes": 50331648,
+   "csv_bytes": 93393190
+  },
+  "dc_frontier": {
+   "tcz": {
+    "bytes": 1502312,
+    "ingest": {
+     "wall_s": 5.3,
+     "cpu_s": 5.28
+    },
+    "scan": {
+     "wall_s": 0.082,
+     "cpu_s": 0.081
+    },
+    "lossless": true
+   },
+   "tcz_native": {
+    "bytes": 1453729,
+    "plan_learning": {
+     "wall_s": 1.88,
+     "cpu_s": 1.88
+    },
+    "ingest": {
+     "wall_s": 1.922,
+     "cpu_s": 1.918
+    },
+    "scan_threads_1": {
+     "wall_s": 0.01118,
+     "cpu_s": 0.01118
+    },
+    "scan_threads_4": {
+     "wall_s": 0.00797,
+     "cpu_s": 0.01098
+    },
+    "lossless": true
+   },
+   "tcz_native_fast": {
+    "bytes": 1454897,
+    "plan_learning": {
+     "wall_s": 1.86,
+     "cpu_s": 1.86
+    },
+    "ingest": {
+     "wall_s": 1.022,
+     "cpu_s": 1.021
+    },
+    "scan_threads_1": {
+     "wall_s": 0.0111,
+     "cpu_s": 0.01111
+    },
+    "scan_threads_4": {
+     "wall_s": 0.00778,
+     "cpu_s": 0.00446
+    },
+    "lossless": true
+   },
+   "victoria": {
+    "bytes": 2984689,
+    "ingest": {
+     "wall_s": 132.61,
+     "cpu_s": 2.08
+    },
+    "scan": {
+     "wall_s": 0.018,
+     "cpu_s": 0.14
+    },
+    "export": {
+     "wall_s": 0.045,
+     "cpu_s": 0.39
+    },
+    "lossless": false,
+    "loss": {
+     "changed_values": 521681,
+     "changed_share": 0.616864,
+     "max_relative_error": 1.000054237152282e-12,
+     "max_ulps": 8967.0
+    }
+   },
+   "clickhouse": {
+    "bytes": 4527735,
+    "ingest": {
+     "wall_s": 0.14,
+     "cpu_s": 0.13
+    },
+    "scan": {
+     "wall_s": 0.007,
+     "cpu_s": 0.01
+    },
+    "lossless": true
+   },
+   "clickhouse_tuned": {
+    "bytes": 3521756,
+    "ingest": {
+     "wall_s": 0.16,
+     "cpu_s": 0.15
+    },
+    "codecs": {
+     "ts": "Delta, ZSTD(3)",
+     "c000_SubLoop1_Coolant_Return_Temp": "Delta, ZSTD(3)",
+     "c001_SubLoop1_Coolant_FLow": "Delta, ZSTD(3)",
+     "c002_SubLoop2_Coolant_Return_Temp": "Delta, ZSTD(3)",
+     "c003_SubLoop2_Coolant_FLow": "Delta, ZSTD(3)",
+     "c004_SubLoop3_Coolant_Return_Temp": "Delta, ZSTD(3)",
+     "c005_SubLoop3_Coolant_FLow": "Delta, ZSTD(3)",
+     "c006_Overall_average_Coolant_Return_Temp": "Delta, ZSTD(3)",
+     "c007_Overall_Coolant_Supply_Temp": "Delta, ZSTD(3)",
+     "c008_Overall_Coolant_FLow": "Delta, ZSTD(3)",
+     "c009_SubLoop1_WasteHeat": "Delta, ZSTD(3)",
+     "c010_SubLoop2_WasteHeat": "Delta, ZSTD(3)",
+     "c011_SubLoop3_WasteHeat": "Delta, ZSTD(3)",
+     "c012_Overall_WasteHeat": "Delta, ZSTD(3)",
+     "c013_Frontier_Compute_Power": "Delta, ZSTD(3)",
+     "c014_Frontier_Facility_accessory_Power": "Delta, ZSTD(3)",
+     "c015_Frontier_Total_Power": "Delta, ZSTD(3)",
+     "c016_Power_Usage_Effectiveness": "Delta, ZSTD(3)"
+    },
+    "scan": {
+     "wall_s": 0.01,
+     "cpu_s": 0.012
+    },
+    "lossless": true
+   },
+   "influx3": {
+    "bytes": 495656077,
+    "bytes_with_wal": 495656285,
+    "parquet_files": 49681,
+    "ingest": {
+     "wall_s": 53.75,
+     "cpu_s": 130.58
+    },
+    "scan": {
+     "wall_s": 2.92,
+     "cpu_s": 35.84
+    },
+    "lossless": true
+   },
+   "influx2": {
+    "bytes": 5768272,
+    "bytes_allocated_with_index": 8093696,
+    "ingest": {
+     "wall_s": 101.85,
+     "cpu_s": 2.39
+    },
+    "scan": {
+     "wall_s": 0.014,
+     "cpu_s": 0.02
+    },
+    "lossless": true
+   },
+   "rows": 49747,
+   "channels": 17,
+   "samples": 845699,
+   "raw_float64_with_ts_bytes": 7163568,
+   "csv_bytes": 12638365,
+   "prometheus": {
+    "bytes_backfilled_2h_blocks": 20027874,
+    "ingest": {
+     "wall_s": 1423.37,
+     "cpu_s": 1342.85
+    },
+    "compaction_cpu_s": 157.56,
+    "bytes": 7606033,
+    "blocks": 27,
+    "scan": {
+     "wall_s": 0.065,
+     "cpu_s": 0.08
+    },
+    "export": {
+     "wall_s": 0.137,
+     "cpu_s": 0.15
+    },
+    "lossless": true
+   }
+  },
+  "gpu_h100_llm": {
+   "tcz": {
+    "bytes": 370755,
+    "ingest": {
+     "wall_s": 9.85,
+     "cpu_s": 9.82
+    },
+    "scan": {
+     "wall_s": 0.424,
+     "cpu_s": 0.424
+    },
+    "lossless": true
+   },
+   "tcz_native": {
+    "bytes": 370755,
+    "plan_learning": {
+     "wall_s": 4.03,
+     "cpu_s": 4.02
+    },
+    "ingest": {
+     "wall_s": 2.861,
+     "cpu_s": 2.861
+    },
+    "scan_threads_1": {
+     "wall_s": 0.01956,
+     "cpu_s": 0.01956
+    },
+    "scan_threads_4": {
+     "wall_s": 0.01174,
+     "cpu_s": 0.01502
+    },
+    "lossless": true
+   },
+   "tcz_native_fast": {
+    "bytes": 388801,
+    "plan_learning": {
+     "wall_s": 4.01,
+     "cpu_s": 4.01
+    },
+    "ingest": {
+     "wall_s": 0.597,
+     "cpu_s": 0.597
+    },
+    "scan_threads_1": {
+     "wall_s": 0.02029,
+     "cpu_s": 0.02029
+    },
+    "scan_threads_4": {
+     "wall_s": 0.01204,
+     "cpu_s": 0.01409
+    },
+    "lossless": true
+   },
+   "victoria": {
+    "bytes": 1060710,
+    "ingest": {
+     "wall_s": 132.43,
+     "cpu_s": 1.9
+    },
+    "scan": {
+     "wall_s": 0.007,
+     "cpu_s": 0.05
+    },
+    "export": {
+     "wall_s": 0.068,
+     "cpu_s": 0.59
+    },
+    "lossless": false,
+    "loss": {
+     "changed_values": 318867,
+     "changed_share": 0.122171,
+     "max_relative_error": 1.0000744355456922e-12,
+     "max_ulps": 8043.0
+    }
+   },
+   "clickhouse": {
+    "bytes": 2228307,
+    "ingest": {
+     "wall_s": 0.43,
+     "cpu_s": 0.25
+    },
+    "scan": {
+     "wall_s": 0.015,
+     "cpu_s": 0.03
+    },
+    "lossless": true
+   },
+   "clickhouse_tuned": {
+    "bytes": 1145858,
+    "ingest": {
+     "wall_s": 0.21,
+     "cpu_s": 0.2
+    },
+    "codecs": {
+     "ts": "Delta, ZSTD(3)",
+     "c000_cpu_utilization_percent": "ZSTD(3)",
+     "c001_cpu_freq_MHz": "ZSTD(3)",
+     "c002_gpu0_utilization_percent": "Gorilla, ZSTD(3)",
+     "c003_gpu0_mem_utilization": "Gorilla, ZSTD(3)",
+     "c004_gpu0_Power_TDP": "ZSTD(3)",
+     "c005_gpu0_mem_used_MB": "ZSTD(3)",
+     "c006_gpu0_mem_total_MB": "ZSTD(3)",
+     "c007_gpu0_power_W": "ZSTD(3)",
+     "c008_gpu0_temp_C": "Gorilla, ZSTD(3)",
+     "c009_gpu1_utilization_percent": "Gorilla, ZSTD(3)",
+     "c010_gpu1_mem_utilization": "Gorilla, ZSTD(3)",
+     "c011_gpu1_Power_TDP": "ZSTD(3)",
+     "c012_gpu1_mem_used_MB": "ZSTD(3)",
+     "c013_gpu1_mem_total_MB": "ZSTD(3)",
+     "c014_gpu1_power_W": "ZSTD(3)",
+     "c015_gpu1_temp_C": "Gorilla, ZSTD(3)",
+     "c016_gpu2_utilization_percent": "Gorilla, ZSTD(3)",
+     "c017_gpu2_mem_utilization": "Gorilla, ZSTD(3)",
+     "c018_gpu2_Power_TDP": "ZSTD(3)",
+     "c019_gpu2_mem_used_MB": "ZSTD(3)",
+     "c020_gpu2_mem_total_MB": "ZSTD(3)",
+     "c021_gpu2_power_W": "ZSTD(3)",
+     "c022_gpu2_temp_C": "Gorilla, ZSTD(3)",
+     "c023_gpu3_utilization_percent": "Gorilla, ZSTD(3)",
+     "c024_gpu3_mem_utilization": "Gorilla, ZSTD(3)",
+     "c025_gpu3_Power_TDP": "ZSTD(3)",
+     "c026_gpu3_mem_used_MB": "ZSTD(3)",
+     "c027_gpu3_mem_total_MB": "ZSTD(3)",
+     "c028_gpu3_power_W": "ZSTD(3)",
+     "c029_gpu3_temp_C": "Gorilla, ZSTD(3)",
+     "c030_gpu4_utilization_percent": "Gorilla, ZSTD(3)",
+     "c031_gpu4_mem_utilization": "Gorilla, ZSTD(3)",
+     "c032_gpu4_Power_TDP": "ZSTD(3)",
+     "c033_gpu4_mem_used_MB": "ZSTD(3)",
+     "c034_gpu4_mem_total_MB": "ZSTD(3)",
+     "c035_gpu4_power_W": "ZSTD(3)",
+     "c036_gpu4_temp_C": "Gorilla, ZSTD(3)",
+     "c037_gpu5_utilization_percent": "Gorilla, ZSTD(3)",
+     "c038_gpu5_mem_utilization": "Gorilla, ZSTD(3)",
+     "c039_gpu5_Power_TDP": "ZSTD(3)",
+     "c040_gpu5_mem_used_MB": "ZSTD(3)",
+     "c041_gpu5_mem_total_MB": "ZSTD(3)",
+     "c042_gpu5_power_W": "ZSTD(3)",
+     "c043_gpu5_temp_C": "Gorilla, ZSTD(3)",
+     "c044_gpu6_utilization_percent": "Gorilla, ZSTD(3)",
+     "c045_gpu6_mem_utilization": "Gorilla, ZSTD(3)",
+     "c046_gpu6_Power_TDP": "ZSTD(3)",
+     "c047_gpu6_mem_used_MB": "ZSTD(3)",
+     "c048_gpu6_mem_total_MB": "ZSTD(3)",
+     "c049_gpu6_power_W": "ZSTD(3)",
+     "c050_gpu6_temp_C": "Gorilla, ZSTD(3)",
+     "c051_gpu7_utilization_percent": "Gorilla, ZSTD(3)",
+     "c052_gpu7_mem_utilization": "Gorilla, ZSTD(3)",
+     "c053_gpu7_Power_TDP": "ZSTD(3)",
+     "c054_gpu7_mem_used_MB": "ZSTD(3)",
+     "c055_gpu7_mem_total_MB": "ZSTD(3)",
+     "c056_gpu7_power_W": "ZSTD(3)",
+     "c057_gpu7_temp_C": "Gorilla, ZSTD(3)"
+    },
+    "scan": {
+     "wall_s": 0.009,
+     "cpu_s": 0.021
+    },
+    "lossless": true
+   },
+   "influx3": {
+    "bytes": 2573256,
+    "bytes_with_wal": 2573560,
+    "parquet_files": 10,
+    "ingest": {
+     "wall_s": 60.04,
+     "cpu_s": 1.12
+    },
+    "scan": {
+     "wall_s": 0.014,
+     "cpu_s": 0.05
+    },
+    "lossless": true
+   },
+   "influx2": {
+    "bytes": 3593297,
+    "bytes_allocated_with_index": 3670016,
+    "ingest": {
+     "wall_s": 102.04,
+     "cpu_s": 2.21
+    },
+    "scan": {
+     "wall_s": 0.014,
+     "cpu_s": 0.01
+    },
+    "lossless": true
+   },
+   "rows": 45000,
+   "channels": 58,
+   "samples": 2610000,
+   "raw_float64_with_ts_bytes": 21240000,
+   "csv_bytes": 21387188,
+   "prometheus": {
+    "bytes_backfilled_2h_blocks": 2946248,
+    "ingest": {
+     "wall_s": 2.99,
+     "cpu_s": 3.16
+    },
+    "compaction_cpu_s": 0.51,
+    "bytes": 2946248,
+    "blocks": 1,
+    "scan": {
+     "wall_s": 0.07,
+     "cpu_s": 0.08
+    },
+    "export": {
+     "wall_s": 0.307,
+     "cpu_s": 0.31
+    },
+    "lossless": true
+   }
+  }
+ },
+ "mac_prometheus": {
+  "uci": {
+   "prometheus": {
+    "bytes_backfilled_2h_blocks": 18200017,
+    "ingest": {
+     "wall_s": 5336.02,
+     "cpu_s": 3903.79
+    },
+    "compaction_cpu_s": 430.84,
+    "bytes": 12331730,
+    "blocks": 25,
+    "scan": {
+     "wall_s": 0.121,
+     "cpu_s": 0.142
+    },
+    "export": {
+     "wall_s": 0.272,
+     "cpu_s": 0.293
+    },
+    "lossless": true
+   }
+  },
+  "ampds_whe": {
+   "prometheus": {
+    "bytes_backfilled_2h_blocks": 22362781,
+    "ingest": {
+     "wall_s": 9146.55,
+     "cpu_s": 6071.41
+    },
+    "compaction_cpu_s": 444.02,
+    "bytes": 15367792,
+    "blocks": 21,
+    "scan": {
+     "wall_s": 0.282,
+     "cpu_s": 0.293
+    },
+    "export": {
+     "wall_s": 1.437,
+     "cpu_s": 0.725
+    },
+    "lossless": true,
+    "bytes_at_30min_timeout_discarded": 552599705,
+    "compaction_finished": true
+   }
+  }
+ }
+}

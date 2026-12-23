@@ -1,0 +1,78 @@
+{
+ "columns": [
+  "Global_active_power",
+  "Global_reactive_power",
+  "Voltage",
+  "Global_intensity",
+  "Sub_metering_1",
+  "Sub_metering_2",
+  "Sub_metering_3"
+ ],
+ "results": [
+  {
+   "rows": 131072,
+   "block_rows": 64,
+   "channels": 7,
+   "raw_float64_bytes": 7340032,
+   "tcz_encode_s": 4.27,
+   "tcz_decode_s": 0.92,
+   "tcz": 526673,
+   "tcz_no_prediction": 560864,
+   "zstd19_delta_varint": 907990,
+   "pcodec": 1098858,
+   "tcz_saving_vs_best_baseline_pct": 42.0
+  },
+  {
+   "rows": 131072,
+   "block_rows": 256,
+   "channels": 7,
+   "raw_float64_bytes": 7340032,
+   "tcz_encode_s": 2.19,
+   "tcz_decode_s": 0.27,
+   "tcz": 452281,
+   "tcz_no_prediction": 480258,
+   "zstd19_delta_varint": 656382,
+   "pcodec": 679845,
+   "tcz_saving_vs_best_baseline_pct": 31.09
+  },
+  {
+   "rows": 131072,
+   "block_rows": 1024,
+   "channels": 7,
+   "raw_float64_bytes": 7340032,
+   "tcz_encode_s": 1.74,
+   "tcz_decode_s": 0.14,
+   "tcz": 406284,
+   "tcz_no_prediction": 432474,
+   "zstd19_delta_varint": 546408,
+   "pcodec": 532025,
+   "tcz_saving_vs_best_baseline_pct": 23.63
+  },
+  {
+   "rows": 131072,
+   "block_rows": 4096,
+   "channels": 7,
+   "raw_float64_bytes": 7340032,
+   "tcz_encode_s": 1.61,
+   "tcz_decode_s": 0.11,
+   "tcz": 381745,
+   "tcz_no_prediction": 406959,
+   "zstd19_delta_varint": 499928,
+   "pcodec": 484312,
+   "tcz_saving_vs_best_baseline_pct": 21.18
+  },
+  {
+   "rows": 131072,
+   "block_rows": 65536,
+   "channels": 7,
+   "raw_float64_bytes": 7340032,
+   "tcz_encode_s": 1.68,
+   "tcz_decode_s": 0.08,
+   "tcz": 365851,
+   "tcz_no_prediction": 390890,
+   "zstd19_delta_varint": 461624,
+   "pcodec": 422107,
+   "tcz_saving_vs_best_baseline_pct": 13.33
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[package]
+name = "ts1"
+version = "0.0.1"
+edition = "2021"
+description = "Candidate TS1 of the TCZ2 encoder: one rule for applying a training template, shared with Python"
+publish = false
+
+[dependencies]
+tcz = { path = "../../../rust" }
+tczp = { path = "../../tczp/rust" }
+pco = "=1.1.0"
+zstd = "0.13"
+crc32fast = "1.5"
+libc = "0.2"
+
+[profile.release]
+lto = true
+codegen-units = 1

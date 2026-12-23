@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Rust
+target/
+
+# Data, archives and local outputs
+/inputs*/
+/out/
+*.dat
+*.tcz
+*.tczd
+*.tczp
+*.lv
+*.npz
+*.parquet
+*.zip
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editors, tools, system
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
+.claude/
+.claude-flow/
+.codex/
+.agents/
+.swarm/
+CLAUDE.md
+AGENTS.md

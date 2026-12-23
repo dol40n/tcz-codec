@@ -1,0 +1,76 @@
+{
+ "columns": [
+  "volt_A",
+  "volt_B",
+  "volt_C",
+  "I_A",
+  "I_B",
+  "I_C",
+  "P_A",
+  "P_B",
+  "P_C",
+  "P_T",
+  "Q_A",
+  "Q_B",
+  "Q_C",
+  "Q_T",
+  "FP_A",
+  "FP_B",
+  "FP_C",
+  "FP_T"
+ ],
+ "results": [
+  {
+   "rows": 33338,
+   "block_rows": 64,
+   "channels": 18,
+   "raw_float64_bytes": 4800672,
+   "tcz_encode_s": 5.12,
+   "tcz_decode_s": 0.58,
+   "tcz": 467377,
+   "tcz_no_prediction": 551482,
+   "zstd19_delta_varint": 671746,
+   "pcodec": 1110653,
+   "tcz_saving_vs_best_baseline_pct": 30.42
+  },
+  {
+   "rows": 33338,
+   "block_rows": 256,
+   "channels": 18,
+   "raw_float64_bytes": 4800672,
+   "tcz_encode_s": 2.97,
+   "tcz_decode_s": 0.15,
+   "tcz": 400186,
+   "tcz_no_prediction": 457235,
+   "zstd19_delta_varint": 521227,
+   "pcodec": 703961,
+   "tcz_saving_vs_best_baseline_pct": 23.22
+  },
+  {
+   "rows": 33338,
+   "block_rows": 4096,
+   "channels": 18,
+   "raw_float64_bytes": 4800672,
+   "tcz_encode_s": 2.13,
+   "tcz_decode_s": 0.06,
+   "tcz": 345697,
+   "tcz_no_prediction": 384897,
+   "zstd19_delta_varint": 420935,
+   "pcodec": 452824,
+   "tcz_saving_vs_best_baseline_pct": 17.87
+  },
+  {
+   "rows": 33338,
+   "block_rows": 65536,
+   "channels": 18,
+   "raw_float64_bytes": 4800672,
+   "tcz_encode_s": 2.07,
+   "tcz_decode_s": 0.06,
+   "tcz": 347664,
+   "tcz_no_prediction": 383497,
+   "zstd19_delta_varint": 409362,
+   "pcodec": 437219,
+   "tcz_saving_vs_best_baseline_pct": 15.07
+  }
+ ]
+}

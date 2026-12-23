@@ -1,0 +1,32 @@
+{
+ "c256_sha256": "203b2303b193046026ec27f36b23e6da589ac6ecaa866918c8214c8e5bc65ccd",
+ "groups": {
+  "lo_gt_0": 1096237,
+  "lite_k_below_window": 43615,
+  "lite_k_not_worse_in_group": 43595
+ },
+ "streams": {
+  "evaluated": 299106,
+  "L_shorter_than_old": 43437,
+  "old_minus_L_bytes": 1859525
+ },
+ "records_where_lite_shortens_best_rice": {
+  "Zstd": 822,
+  "FLOAT_VIEW": 20507,
+  "Pcodec": 499
+ },
+ "miss_to_winner_after_lite": {
+  "count": 21828,
+  "min": 26,
+  "quantiles": [
+   26.0,
+   1110.0,
+   1172.0,
+   1286.0
+  ],
+  "within_8B": 0,
+  "within_64B": 278
+ },
+ "rice_shortening_bytes_on_those_records": 898287,
+ "cpu_s": 15.79
+}

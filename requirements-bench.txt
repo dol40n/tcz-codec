@@ -1,0 +1,7 @@
+et_xmlfile==2.0.0
+numpy==2.3.4
+openpyxl==3.1.5
+openzl==0.3.0
+pcodec==1.1.0
+pyarrow==23.0.0
+zstandard==0.25.0

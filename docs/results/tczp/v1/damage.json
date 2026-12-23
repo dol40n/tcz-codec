@@ -1,0 +1,13 @@
+{
+ "file_bytes": 43207,
+ "cases": 2052,
+ "outcomes": {
+  "truncated: rust error; python ValueError": 1052,
+  "flipped: rust decoded, different; python different": 752,
+  "flipped: rust error; python ValueError": 162,
+  "flipped: rust error; python RuntimeError": 68,
+  "flipped: rust error; python ZstdError": 15,
+  "flipped: rust decoded, exact; python exact": 2,
+  "flipped: rust error; python different": 1
+ }
+}

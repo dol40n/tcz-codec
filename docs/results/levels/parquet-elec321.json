@@ -1,0 +1,49 @@
+{
+ "input": "levels01/work/elec321.tczd",
+ "rows": 65536,
+ "columns": 335,
+ "pyarrow": "23.0.0",
+ "variants": {
+  "dict_zstd": {
+   "bytes": 27230165,
+   "exact": true,
+   "write_cpu_s": 1.72,
+   "write_wall_s": 1.756,
+   "read_cpu_s": 0.32,
+   "dictionary_columns": 335
+  },
+  "dict_none": {
+   "bytes": 27667411,
+   "exact": true,
+   "write_cpu_s": 0.28,
+   "write_wall_s": 0.28,
+   "read_cpu_s": 0.13,
+   "dictionary_columns": 335
+  },
+  "plain_zstd": {
+   "bytes": 76301009,
+   "exact": true,
+   "write_cpu_s": 18.07,
+   "write_wall_s": 18.077,
+   "read_cpu_s": 0.37,
+   "dictionary_columns": 0
+  },
+  "plain_none": {
+   "bytes": 179125880,
+   "exact": true,
+   "write_cpu_s": 0.26,
+   "write_wall_s": 0.265,
+   "read_cpu_s": 0.08,
+   "dictionary_columns": 0
+  },
+  "percol_min_zstd": {
+   "bytes": 27139522,
+   "note": "post hoc per-column minimum of dictionary and plain chunks, metadata not re-measured"
+  },
+  "percol_min_none": {
+   "bytes": 27543967,
+   "note": "post hoc per-column minimum of dictionary and plain chunks, metadata not re-measured"
+  }
+ },
+ "peak_rss_kib": 1006712
+}

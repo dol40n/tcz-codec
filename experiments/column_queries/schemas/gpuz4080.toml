@@ -1,0 +1,126 @@
+# GPU-Z sensor log, RTX 4080 (public data package, Zenodo record 23474994, raw_logs/4080/4080slog.txt).
+[csv]
+encoding = "gb18030"
+delimiter = ","
+skip_lines = 0
+trim = true
+trailing_delimiter = true
+
+[time]
+format = "%Y-%m-%d %H:%M:%S"
+
+[missing]
+tokens = ["-"]
+
+[[columns]]
+name = "Date"
+type = "timestamp"
+
+[[columns]]
+name = "GPU Clock [MHz]"
+type = "float64"
+
+[[columns]]
+name = "Memory Clock [MHz]"
+type = "float64"
+
+[[columns]]
+name = "GPU Temperature [癈]"
+type = "float64"
+
+[[columns]]
+name = "Hot Spot [癈]"
+type = "float64"
+
+[[columns]]
+name = "Memory Temperature [癈]"
+type = "float64"
+
+[[columns]]
+name = "Fan 1 Speed (%) [%]"
+type = "int64"
+
+[[columns]]
+name = "Fan 1 Speed (RPM) [RPM]"
+type = "int64"
+
+[[columns]]
+name = "Fan 2 Speed (%) [%]"
+type = "int64"
+
+[[columns]]
+name = "Fan 2 Speed (RPM) [RPM]"
+type = "int64"
+
+[[columns]]
+name = "Memory Used [MB]"
+type = "int64"
+
+[[columns]]
+name = "GPU Load [%]"
+type = "int64"
+
+[[columns]]
+name = "Memory Controller Load [%]"
+type = "int64"
+
+[[columns]]
+name = "Video Engine Load [%]"
+type = "int64"
+
+[[columns]]
+name = "Bus Interface Load [%]"
+type = "int64"
+
+[[columns]]
+name = "Board Power Draw [W]"
+type = "float64"
+
+[[columns]]
+name = "GPU Chip Power Draw [W]"
+type = "float64"
+
+[[columns]]
+name = "PWR_SRC Power Draw [W]"
+type = "float64"
+
+[[columns]]
+name = "PWR_SRC Voltage [V]"
+type = "float64"
+
+[[columns]]
+name = "PCIe Slot Power [W]"
+type = "float64"
+
+[[columns]]
+name = "PCIe Slot Voltage [V]"
+type = "float64"
+
+[[columns]]
+name = "16-Pin Power [W]"
+type = "float64"
+
+[[columns]]
+name = "16-Pin Voltage [V]"
+type = "float64"
+
+[[columns]]
+name = "Power Consumption (%) [% TDP]"
+type = "float64"
+
+[[columns]]
+name = "PerfCap Reason []"
+type = "int64"
+
+[[columns]]
+name = "GPU Voltage [V]"
+type = "float64"
+
+[[columns]]
+name = "CPU Temperature [癈]"
+type = "float64"
+
+[[columns]]
+name = "System Memory Used [MB]"
+type = "int64"
+

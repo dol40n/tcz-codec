@@ -1,0 +1,4101 @@
+{
+ "case": "elec321",
+ "block": 256,
+ "rows": 65536,
+ "columns": 335,
+ "internal_channels": 545,
+ "plan_predictors": 0,
+ "tcz2_bytes": 51322100,
+ "tczp_bytes": 49686662,
+ "pco_bytes": 43654615,
+ "tcz2": {
+  "header": 2213,
+  "block_length": 768,
+  "block_rows": 512,
+  "time_meta": 512,
+  "time_payload": 5888,
+  "main_meta": 277517,
+  "main_payload": 49351856,
+  "correction_meta": 117714,
+  "correction_payload": 1565120
+ },
+ "tczp": {
+  "header": 2219,
+  "class_table": 546,
+  "block_length": 768,
+  "block_rows": 512,
+  "time_flags_grid": 256,
+  "main_flags_grid": 108685,
+  "correction_flags_grid": 60566,
+  "pool_flag": 256,
+  "pool_tags": 3617,
+  "main_length": 75245,
+  "main_payload": 19191621,
+  "correction_length": 45479,
+  "correction_payload": 563643,
+  "pool_length": 5223,
+  "pool_payload_correction+main+time": 526644,
+  "pool_payload_correction+main": 8107540,
+  "pool_payload_main": 20865169,
+  "pool_payload_correction": 127905,
+  "time_length": 32,
+  "time_payload": 736
+ },
+ "pco": {
+  "frame": 343040,
+  "time_payload": 14080,
+  "main_payload": 43297495
+ },
+ "by_kind": {
+  "time": {
+   "columns": 1,
+   "tcz_meta": 512,
+   "tcz_payload": 5888,
+   "pco_float": 14080,
+   "pco_ints": 14080
+  },
+  "float_dec": {
+   "columns": 39,
+   "tcz_meta": 32230,
+   "tcz_payload": 4558996,
+   "pco_float": 3818594,
+   "pco_ints": 5258547
+  },
+  "float_scaled+corr": {
+   "columns": 210,
+   "tcz_meta": 298085,
+   "tcz_payload": 36630081,
+   "pco_float": 29692720,
+   "pco_ints": 40926184
+  },
+  "float_bits": {
+   "columns": 85,
+   "tcz_meta": 64916,
+   "tcz_payload": 9727899,
+   "pco_float": 9786181,
+   "pco_ints": 21494125
+  }
+ },
+ "columns_detail": {
+  "0": {
+   "tcz_meta": 512,
+   "tcz_payload": 5888,
+   "pco_float": 14080,
+   "pco_ints": 14080,
+   "kind": [
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  "1": {
+   "tcz_meta": 785,
+   "tcz_payload": 49934,
+   "pco_float": 59157,
+   "pco_ints": 50671,
+   "kind": [
+    1,
+    14,
+    1,
+    0
+   ]
+  },
+  "2": {
+   "tcz_meta": 1296,
+   "tcz_payload": 82395,
+   "pco_float": 88619,
+   "pco_ints": 89870,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "3": {
+   "tcz_meta": 1675,
+   "tcz_payload": 31461,
+   "pco_float": 25754,
+   "pco_ints": 41042,
+   "kind": [
+    4,
+    0,
+    8,
+    2
+   ]
+  },
+  "4": {
+   "tcz_meta": 768,
+   "tcz_payload": 139740,
+   "pco_float": 105313,
+   "pco_ints": 156847,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "5": {
+   "tcz_meta": 1282,
+   "tcz_payload": 104444,
+   "pco_float": 90773,
+   "pco_ints": 115530,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "6": {
+   "tcz_meta": 768,
+   "tcz_payload": 109529,
+   "pco_float": 109529,
+   "pco_ints": 173976,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "7": {
+   "tcz_meta": 820,
+   "tcz_payload": 61706,
+   "pco_float": 80281,
+   "pco_ints": 62994,
+   "kind": [
+    1,
+    14,
+    1,
+    0
+   ]
+  },
+  "8": {
+   "tcz_meta": 1280,
+   "tcz_payload": 129458,
+   "pco_float": 105343,
+   "pco_ints": 146541,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "9": {
+   "tcz_meta": 768,
+   "tcz_payload": 106885,
+   "pco_float": 93138,
+   "pco_ints": 112675,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "10": {
+   "tcz_meta": 1298,
+   "tcz_payload": 115201,
+   "pco_float": 95111,
+   "pco_ints": 134678,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "11": {
+   "tcz_meta": 1282,
+   "tcz_payload": 91111,
+   "pco_float": 84658,
+   "pco_ints": 103825,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "12": {
+   "tcz_meta": 768,
+   "tcz_payload": 172747,
+   "pco_float": 116434,
+   "pco_ints": 215806,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "13": {
+   "tcz_meta": 1285,
+   "tcz_payload": 119968,
+   "pco_float": 97773,
+   "pco_ints": 136594,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "14": {
+   "tcz_meta": 1284,
+   "tcz_payload": 121260,
+   "pco_float": 99489,
+   "pco_ints": 138093,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "15": {
+   "tcz_meta": 768,
+   "tcz_payload": 109765,
+   "pco_float": 93091,
+   "pco_ints": 116755,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "16": {
+   "tcz_meta": 1336,
+   "tcz_payload": 134862,
+   "pco_float": 107664,
+   "pco_ints": 158373,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "17": {
+   "tcz_meta": 768,
+   "tcz_payload": 94726,
+   "pco_float": 107875,
+   "pco_ints": 96620,
+   "kind": [
+    1,
+    14,
+    1,
+    0
+   ]
+  },
+  "18": {
+   "tcz_meta": 768,
+   "tcz_payload": 116989,
+   "pco_float": 93994,
+   "pco_ints": 124134,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "19": {
+   "tcz_meta": 1594,
+   "tcz_payload": 127902,
+   "pco_float": 105335,
+   "pco_ints": 143762,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "20": {
+   "tcz_meta": 768,
+   "tcz_payload": 102644,
+   "pco_float": 102709,
+   "pco_ints": 175518,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "21": {
+   "tcz_meta": 768,
+   "tcz_payload": 99099,
+   "pco_float": 93509,
+   "pco_ints": 103099,
+   "kind": [
+    1,
+    14,
+    1,
+    0
+   ]
+  },
+  "22": {
+   "tcz_meta": 1292,
+   "tcz_payload": 124732,
+   "pco_float": 101529,
+   "pco_ints": 141128,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "23": {
+   "tcz_meta": 1370,
+   "tcz_payload": 124860,
+   "pco_float": 105295,
+   "pco_ints": 139360,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "24": {
+   "tcz_meta": 1518,
+   "tcz_payload": 104385,
+   "pco_float": 100694,
+   "pco_ints": 112617,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "25": {
+   "tcz_meta": 1358,
+   "tcz_payload": 115138,
+   "pco_float": 103214,
+   "pco_ints": 126662,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "26": {
+   "tcz_meta": 768,
+   "tcz_payload": 97313,
+   "pco_float": 97343,
+   "pco_ints": 170821,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "27": {
+   "tcz_meta": 1285,
+   "tcz_payload": 138170,
+   "pco_float": 107982,
+   "pco_ints": 166624,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "28": {
+   "tcz_meta": 768,
+   "tcz_payload": 133492,
+   "pco_float": 101140,
+   "pco_ints": 146372,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "29": {
+   "tcz_meta": 1310,
+   "tcz_payload": 98350,
+   "pco_float": 90720,
+   "pco_ints": 106312,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "30": {
+   "tcz_meta": 820,
+   "tcz_payload": 78485,
+   "pco_float": 91660,
+   "pco_ints": 81713,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "31": {
+   "tcz_meta": 2049,
+   "tcz_payload": 118378,
+   "pco_float": 95417,
+   "pco_ints": 146592,
+   "kind": [
+    4,
+    1,
+    60,
+    2
+   ]
+  },
+  "32": {
+   "tcz_meta": 3072,
+   "tcz_payload": 115451,
+   "pco_float": 113321,
+   "pco_ints": 141754,
+   "kind": [
+    4,
+    10,
+    1,
+    2
+   ]
+  },
+  "33": {
+   "tcz_meta": 768,
+   "tcz_payload": 98115,
+   "pco_float": 98234,
+   "pco_ints": 137090,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "34": {
+   "tcz_meta": 1296,
+   "tcz_payload": 131750,
+   "pco_float": 103497,
+   "pco_ints": 156492,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "35": {
+   "tcz_meta": 768,
+   "tcz_payload": 148732,
+   "pco_float": 112968,
+   "pco_ints": 172639,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "36": {
+   "tcz_meta": 768,
+   "tcz_payload": 96102,
+   "pco_float": 96180,
+   "pco_ints": 133276,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "37": {
+   "tcz_meta": 3218,
+   "tcz_payload": 74186,
+   "pco_float": 92241,
+   "pco_ints": 101719,
+   "kind": [
+    4,
+    11,
+    9,
+    2
+   ]
+  },
+  "38": {
+   "tcz_meta": 1536,
+   "tcz_payload": 168832,
+   "pco_float": 104971,
+   "pco_ints": 184694,
+   "kind": [
+    4,
+    0,
+    1,
+    2
+   ]
+  },
+  "39": {
+   "tcz_meta": 1286,
+   "tcz_payload": 114059,
+   "pco_float": 98138,
+   "pco_ints": 125346,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "40": {
+   "tcz_meta": 788,
+   "tcz_payload": 130968,
+   "pco_float": 107975,
+   "pco_ints": 148393,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "41": {
+   "tcz_meta": 776,
+   "tcz_payload": 85076,
+   "pco_float": 75841,
+   "pco_ints": 87097,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "42": {
+   "tcz_meta": 1302,
+   "tcz_payload": 125706,
+   "pco_float": 101999,
+   "pco_ints": 146331,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "43": {
+   "tcz_meta": 768,
+   "tcz_payload": 105230,
+   "pco_float": 105280,
+   "pco_ints": 132735,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "44": {
+   "tcz_meta": 1432,
+   "tcz_payload": 167045,
+   "pco_float": 105030,
+   "pco_ints": 200745,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "45": {
+   "tcz_meta": 1316,
+   "tcz_payload": 118553,
+   "pco_float": 101703,
+   "pco_ints": 138519,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "46": {
+   "tcz_meta": 768,
+   "tcz_payload": 90160,
+   "pco_float": 90169,
+   "pco_ints": 130421,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "47": {
+   "tcz_meta": 768,
+   "tcz_payload": 97969,
+   "pco_float": 97981,
+   "pco_ints": 144487,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "48": {
+   "tcz_meta": 1284,
+   "tcz_payload": 139508,
+   "pco_float": 103289,
+   "pco_ints": 176686,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "49": {
+   "tcz_meta": 768,
+   "tcz_payload": 101891,
+   "pco_float": 101891,
+   "pco_ints": 205593,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "50": {
+   "tcz_meta": 2838,
+   "tcz_payload": 102369,
+   "pco_float": 97728,
+   "pco_ints": 131297,
+   "kind": [
+    4,
+    10,
+    3,
+    2
+   ]
+  },
+  "51": {
+   "tcz_meta": 1282,
+   "tcz_payload": 118405,
+   "pco_float": 100070,
+   "pco_ints": 139858,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "52": {
+   "tcz_meta": 768,
+   "tcz_payload": 107064,
+   "pco_float": 107091,
+   "pco_ints": 167022,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "53": {
+   "tcz_meta": 768,
+   "tcz_payload": 135775,
+   "pco_float": 102224,
+   "pco_ints": 155740,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "54": {
+   "tcz_meta": 768,
+   "tcz_payload": 183216,
+   "pco_float": 122000,
+   "pco_ints": 213619,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "55": {
+   "tcz_meta": 1280,
+   "tcz_payload": 119526,
+   "pco_float": 139260,
+   "pco_ints": 132855,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "56": {
+   "tcz_meta": 768,
+   "tcz_payload": 104000,
+   "pco_float": 104000,
+   "pco_ints": 193784,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "57": {
+   "tcz_meta": 768,
+   "tcz_payload": 97013,
+   "pco_float": 93025,
+   "pco_ints": 105822,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "58": {
+   "tcz_meta": 1616,
+   "tcz_payload": 107526,
+   "pco_float": 100049,
+   "pco_ints": 116265,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "59": {
+   "tcz_meta": 1320,
+   "tcz_payload": 135766,
+   "pco_float": 106800,
+   "pco_ints": 158681,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "60": {
+   "tcz_meta": 2006,
+   "tcz_payload": 69887,
+   "pco_float": 93237,
+   "pco_ints": 102782,
+   "kind": [
+    4,
+    1,
+    7,
+    2
+   ]
+  },
+  "61": {
+   "tcz_meta": 2200,
+   "tcz_payload": 84307,
+   "pco_float": 66224,
+   "pco_ints": 104360,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "62": {
+   "tcz_meta": 1977,
+   "tcz_payload": 127897,
+   "pco_float": 106540,
+   "pco_ints": 145057,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "63": {
+   "tcz_meta": 1288,
+   "tcz_payload": 134420,
+   "pco_float": 105273,
+   "pco_ints": 158441,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "64": {
+   "tcz_meta": 1484,
+   "tcz_payload": 130809,
+   "pco_float": 107012,
+   "pco_ints": 155838,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "65": {
+   "tcz_meta": 1284,
+   "tcz_payload": 117911,
+   "pco_float": 96481,
+   "pco_ints": 128339,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "66": {
+   "tcz_meta": 768,
+   "tcz_payload": 100000,
+   "pco_float": 100000,
+   "pco_ints": 197661,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "67": {
+   "tcz_meta": 768,
+   "tcz_payload": 105312,
+   "pco_float": 105359,
+   "pco_ints": 175088,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "68": {
+   "tcz_meta": 1282,
+   "tcz_payload": 157804,
+   "pco_float": 211497,
+   "pco_ints": 205487,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "69": {
+   "tcz_meta": 1609,
+   "tcz_payload": 89088,
+   "pco_float": 101118,
+   "pco_ints": 106967,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "70": {
+   "tcz_meta": 768,
+   "tcz_payload": 105966,
+   "pco_float": 89850,
+   "pco_ints": 110785,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "71": {
+   "tcz_meta": 768,
+   "tcz_payload": 96692,
+   "pco_float": 96692,
+   "pco_ints": 163043,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "72": {
+   "tcz_meta": 1284,
+   "tcz_payload": 126327,
+   "pco_float": 100854,
+   "pco_ints": 149619,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "73": {
+   "tcz_meta": 1282,
+   "tcz_payload": 121030,
+   "pco_float": 98762,
+   "pco_ints": 138036,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "74": {
+   "tcz_meta": 1336,
+   "tcz_payload": 118657,
+   "pco_float": 99222,
+   "pco_ints": 132083,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "75": {
+   "tcz_meta": 1298,
+   "tcz_payload": 120082,
+   "pco_float": 101969,
+   "pco_ints": 133866,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "76": {
+   "tcz_meta": 1282,
+   "tcz_payload": 144269,
+   "pco_float": 108451,
+   "pco_ints": 178735,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "77": {
+   "tcz_meta": 1280,
+   "tcz_payload": 121983,
+   "pco_float": 96619,
+   "pco_ints": 135461,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "78": {
+   "tcz_meta": 1594,
+   "tcz_payload": 72769,
+   "pco_float": 146962,
+   "pco_ints": 88395,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "79": {
+   "tcz_meta": 1386,
+   "tcz_payload": 140061,
+   "pco_float": 109462,
+   "pco_ints": 164947,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "80": {
+   "tcz_meta": 1290,
+   "tcz_payload": 163049,
+   "pco_float": 116043,
+   "pco_ints": 195751,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "81": {
+   "tcz_meta": 1285,
+   "tcz_payload": 116495,
+   "pco_float": 95599,
+   "pco_ints": 130922,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "82": {
+   "tcz_meta": 776,
+   "tcz_payload": 132977,
+   "pco_float": 105233,
+   "pco_ints": 148025,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "83": {
+   "tcz_meta": 1280,
+   "tcz_payload": 124543,
+   "pco_float": 103857,
+   "pco_ints": 130302,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "84": {
+   "tcz_meta": 1498,
+   "tcz_payload": 136079,
+   "pco_float": 111137,
+   "pco_ints": 161549,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "85": {
+   "tcz_meta": 768,
+   "tcz_payload": 115115,
+   "pco_float": 115557,
+   "pco_ints": 210680,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "86": {
+   "tcz_meta": 768,
+   "tcz_payload": 123856,
+   "pco_float": 123856,
+   "pco_ints": 264408,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "87": {
+   "tcz_meta": 767,
+   "tcz_payload": 85997,
+   "pco_float": 86353,
+   "pco_ints": 143136,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "88": {
+   "tcz_meta": 768,
+   "tcz_payload": 116117,
+   "pco_float": 116212,
+   "pco_ints": 186061,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "89": {
+   "tcz_meta": 768,
+   "tcz_payload": 102009,
+   "pco_float": 102113,
+   "pco_ints": 145925,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "90": {
+   "tcz_meta": 768,
+   "tcz_payload": 122385,
+   "pco_float": 103626,
+   "pco_ints": 124067,
+   "kind": [
+    1,
+    14,
+    1,
+    0
+   ]
+  },
+  "91": {
+   "tcz_meta": 1727,
+   "tcz_payload": 145645,
+   "pco_float": 110732,
+   "pco_ints": 175676,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "92": {
+   "tcz_meta": 768,
+   "tcz_payload": 127182,
+   "pco_float": 127751,
+   "pco_ints": 317806,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "93": {
+   "tcz_meta": 768,
+   "tcz_payload": 59006,
+   "pco_float": 79206,
+   "pco_ints": 81512,
+   "kind": [
+    1,
+    5,
+    1,
+    0
+   ]
+  },
+  "94": {
+   "tcz_meta": 768,
+   "tcz_payload": 113189,
+   "pco_float": 113189,
+   "pco_ints": 218945,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "95": {
+   "tcz_meta": 768,
+   "tcz_payload": 124529,
+   "pco_float": 124529,
+   "pco_ints": 309804,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "96": {
+   "tcz_meta": 768,
+   "tcz_payload": 133663,
+   "pco_float": 133663,
+   "pco_ints": 361544,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "97": {
+   "tcz_meta": 768,
+   "tcz_payload": 128950,
+   "pco_float": 129932,
+   "pco_ints": 331102,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "98": {
+   "tcz_meta": 1412,
+   "tcz_payload": 225878,
+   "pco_float": 288078,
+   "pco_ints": 281895,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "99": {
+   "tcz_meta": 768,
+   "tcz_payload": 122085,
+   "pco_float": 122350,
+   "pco_ints": 301024,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "100": {
+   "tcz_meta": 1283,
+   "tcz_payload": 126461,
+   "pco_float": 103612,
+   "pco_ints": 148972,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "101": {
+   "tcz_meta": 768,
+   "tcz_payload": 120143,
+   "pco_float": 120218,
+   "pco_ints": 248711,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "102": {
+   "tcz_meta": 768,
+   "tcz_payload": 163211,
+   "pco_float": 110293,
+   "pco_ints": 201530,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "103": {
+   "tcz_meta": 768,
+   "tcz_payload": 118152,
+   "pco_float": 95033,
+   "pco_ints": 127429,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "104": {
+   "tcz_meta": 1494,
+   "tcz_payload": 162633,
+   "pco_float": 114581,
+   "pco_ints": 201864,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "105": {
+   "tcz_meta": 768,
+   "tcz_payload": 109414,
+   "pco_float": 109424,
+   "pco_ints": 202246,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "106": {
+   "tcz_meta": 1282,
+   "tcz_payload": 148745,
+   "pco_float": 103394,
+   "pco_ints": 174537,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "107": {
+   "tcz_meta": 745,
+   "tcz_payload": 95459,
+   "pco_float": 99686,
+   "pco_ints": 142637,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "108": {
+   "tcz_meta": 768,
+   "tcz_payload": 131915,
+   "pco_float": 131915,
+   "pco_ints": 349672,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "109": {
+   "tcz_meta": 1402,
+   "tcz_payload": 170039,
+   "pco_float": 158994,
+   "pco_ints": 180468,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "110": {
+   "tcz_meta": 635,
+   "tcz_payload": 32566,
+   "pco_float": 37337,
+   "pco_ints": 37214,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "111": {
+   "tcz_meta": 1549,
+   "tcz_payload": 41523,
+   "pco_float": 76125,
+   "pco_ints": 78114,
+   "kind": [
+    4,
+    0,
+    12,
+    2
+   ]
+  },
+  "112": {
+   "tcz_meta": 735,
+   "tcz_payload": 39959,
+   "pco_float": 51433,
+   "pco_ints": 48708,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "113": {
+   "tcz_meta": 2846,
+   "tcz_payload": 77686,
+   "pco_float": 72740,
+   "pco_ints": 100711,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "114": {
+   "tcz_meta": 1322,
+   "tcz_payload": 129156,
+   "pco_float": 106118,
+   "pco_ints": 149595,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "115": {
+   "tcz_meta": 768,
+   "tcz_payload": 164556,
+   "pco_float": 115630,
+   "pco_ints": 179998,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "116": {
+   "tcz_meta": 768,
+   "tcz_payload": 172359,
+   "pco_float": 115173,
+   "pco_ints": 173567,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "117": {
+   "tcz_meta": 1332,
+   "tcz_payload": 180502,
+   "pco_float": 120655,
+   "pco_ints": 216874,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "118": {
+   "tcz_meta": 768,
+   "tcz_payload": 206541,
+   "pco_float": 124217,
+   "pco_ints": 268502,
+   "kind": [
+    1,
+    12,
+    1,
+    0
+   ]
+  },
+  "119": {
+   "tcz_meta": 762,
+   "tcz_payload": 57485,
+   "pco_float": 65285,
+   "pco_ints": 64422,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "120": {
+   "tcz_meta": 595,
+   "tcz_payload": 26430,
+   "pco_float": 33074,
+   "pco_ints": 27540,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "121": {
+   "tcz_meta": 767,
+   "tcz_payload": 80780,
+   "pco_float": 89694,
+   "pco_ints": 118727,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "122": {
+   "tcz_meta": 1710,
+   "tcz_payload": 207375,
+   "pco_float": 121957,
+   "pco_ints": 235977,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "123": {
+   "tcz_meta": 1789,
+   "tcz_payload": 144693,
+   "pco_float": 107026,
+   "pco_ints": 158966,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "124": {
+   "tcz_meta": 1282,
+   "tcz_payload": 107306,
+   "pco_float": 80293,
+   "pco_ints": 115963,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "125": {
+   "tcz_meta": 1285,
+   "tcz_payload": 99939,
+   "pco_float": 78895,
+   "pco_ints": 108193,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "126": {
+   "tcz_meta": 1284,
+   "tcz_payload": 147896,
+   "pco_float": 105583,
+   "pco_ints": 168072,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "127": {
+   "tcz_meta": 1283,
+   "tcz_payload": 160336,
+   "pco_float": 107324,
+   "pco_ints": 188866,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "128": {
+   "tcz_meta": 1284,
+   "tcz_payload": 77157,
+   "pco_float": 87637,
+   "pco_ints": 84398,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "129": {
+   "tcz_meta": 1365,
+   "tcz_payload": 48485,
+   "pco_float": 64659,
+   "pco_ints": 57134,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "130": {
+   "tcz_meta": 1282,
+   "tcz_payload": 145548,
+   "pco_float": 108378,
+   "pco_ints": 178606,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "131": {
+   "tcz_meta": 768,
+   "tcz_payload": 128996,
+   "pco_float": 128996,
+   "pco_ints": 294927,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "132": {
+   "tcz_meta": 1589,
+   "tcz_payload": 140073,
+   "pco_float": 108652,
+   "pco_ints": 166843,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "133": {
+   "tcz_meta": 1292,
+   "tcz_payload": 56071,
+   "pco_float": 68678,
+   "pco_ints": 63460,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "134": {
+   "tcz_meta": 2009,
+   "tcz_payload": 77863,
+   "pco_float": 107550,
+   "pco_ints": 115928,
+   "kind": [
+    4,
+    0,
+    9,
+    2
+   ]
+  },
+  "135": {
+   "tcz_meta": 1290,
+   "tcz_payload": 231203,
+   "pco_float": 172040,
+   "pco_ints": 243330,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "136": {
+   "tcz_meta": 1300,
+   "tcz_payload": 277144,
+   "pco_float": 134995,
+   "pco_ints": 343182,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "137": {
+   "tcz_meta": 1351,
+   "tcz_payload": 158856,
+   "pco_float": 139948,
+   "pco_ints": 172938,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "138": {
+   "tcz_meta": 1345,
+   "tcz_payload": 141469,
+   "pco_float": 134286,
+   "pco_ints": 159989,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "139": {
+   "tcz_meta": 768,
+   "tcz_payload": 124234,
+   "pco_float": 124234,
+   "pco_ints": 286841,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "140": {
+   "tcz_meta": 768,
+   "tcz_payload": 125684,
+   "pco_float": 125752,
+   "pco_ints": 321988,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "141": {
+   "tcz_meta": 768,
+   "tcz_payload": 134923,
+   "pco_float": 135237,
+   "pco_ints": 355518,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "142": {
+   "tcz_meta": 768,
+   "tcz_payload": 117133,
+   "pco_float": 117133,
+   "pco_ints": 258719,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "143": {
+   "tcz_meta": 1293,
+   "tcz_payload": 196587,
+   "pco_float": 167521,
+   "pco_ints": 210750,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "144": {
+   "tcz_meta": 1286,
+   "tcz_payload": 176690,
+   "pco_float": 155623,
+   "pco_ints": 191394,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "145": {
+   "tcz_meta": 1302,
+   "tcz_payload": 227456,
+   "pco_float": 172521,
+   "pco_ints": 241832,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "146": {
+   "tcz_meta": 1286,
+   "tcz_payload": 154398,
+   "pco_float": 147590,
+   "pco_ints": 161551,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "147": {
+   "tcz_meta": 1293,
+   "tcz_payload": 148032,
+   "pco_float": 150907,
+   "pco_ints": 155263,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "148": {
+   "tcz_meta": 1290,
+   "tcz_payload": 206359,
+   "pco_float": 169312,
+   "pco_ints": 213646,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "149": {
+   "tcz_meta": 1291,
+   "tcz_payload": 205180,
+   "pco_float": 160188,
+   "pco_ints": 215132,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "150": {
+   "tcz_meta": 1330,
+   "tcz_payload": 187787,
+   "pco_float": 164654,
+   "pco_ints": 207959,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "151": {
+   "tcz_meta": 1290,
+   "tcz_payload": 211558,
+   "pco_float": 170730,
+   "pco_ints": 218971,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "152": {
+   "tcz_meta": 1286,
+   "tcz_payload": 174905,
+   "pco_float": 191484,
+   "pco_ints": 182125,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "153": {
+   "tcz_meta": 1398,
+   "tcz_payload": 198066,
+   "pco_float": 165376,
+   "pco_ints": 207498,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "154": {
+   "tcz_meta": 1318,
+   "tcz_payload": 182781,
+   "pco_float": 160152,
+   "pco_ints": 196038,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "155": {
+   "tcz_meta": 1289,
+   "tcz_payload": 163151,
+   "pco_float": 151304,
+   "pco_ints": 170409,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "156": {
+   "tcz_meta": 1289,
+   "tcz_payload": 208632,
+   "pco_float": 164767,
+   "pco_ints": 216021,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "157": {
+   "tcz_meta": 1286,
+   "tcz_payload": 177403,
+   "pco_float": 164082,
+   "pco_ints": 184741,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "158": {
+   "tcz_meta": 1282,
+   "tcz_payload": 164401,
+   "pco_float": 114579,
+   "pco_ints": 199470,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "159": {
+   "tcz_meta": 1296,
+   "tcz_payload": 146730,
+   "pco_float": 144831,
+   "pco_ints": 153874,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "160": {
+   "tcz_meta": 768,
+   "tcz_payload": 123261,
+   "pco_float": 123917,
+   "pco_ints": 342576,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "161": {
+   "tcz_meta": 768,
+   "tcz_payload": 125084,
+   "pco_float": 125848,
+   "pco_ints": 338576,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "162": {
+   "tcz_meta": 970,
+   "tcz_payload": 199260,
+   "pco_float": 122314,
+   "pco_ints": 258381,
+   "kind": [
+    1,
+    12,
+    1,
+    0
+   ]
+  },
+  "163": {
+   "tcz_meta": 768,
+   "tcz_payload": 119003,
+   "pco_float": 119132,
+   "pco_ints": 338513,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "164": {
+   "tcz_meta": 1318,
+   "tcz_payload": 190232,
+   "pco_float": 118278,
+   "pco_ints": 256121,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "165": {
+   "tcz_meta": 1317,
+   "tcz_payload": 219906,
+   "pco_float": 127886,
+   "pco_ints": 300066,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "166": {
+   "tcz_meta": 1292,
+   "tcz_payload": 201146,
+   "pco_float": 118519,
+   "pco_ints": 260338,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "167": {
+   "tcz_meta": 1792,
+   "tcz_payload": 86815,
+   "pco_float": 121184,
+   "pco_ints": 123729,
+   "kind": [
+    4,
+    0,
+    3,
+    2
+   ]
+  },
+  "168": {
+   "tcz_meta": 1330,
+   "tcz_payload": 208381,
+   "pco_float": 124879,
+   "pco_ints": 276451,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "169": {
+   "tcz_meta": 768,
+   "tcz_payload": 125617,
+   "pco_float": 125939,
+   "pco_ints": 311291,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "170": {
+   "tcz_meta": 768,
+   "tcz_payload": 124674,
+   "pco_float": 125587,
+   "pco_ints": 355778,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "171": {
+   "tcz_meta": 768,
+   "tcz_payload": 127305,
+   "pco_float": 127598,
+   "pco_ints": 369153,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "172": {
+   "tcz_meta": 1308,
+   "tcz_payload": 106849,
+   "pco_float": 98273,
+   "pco_ints": 116164,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "173": {
+   "tcz_meta": 768,
+   "tcz_payload": 125307,
+   "pco_float": 125597,
+   "pco_ints": 324859,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "174": {
+   "tcz_meta": 768,
+   "tcz_payload": 120941,
+   "pco_float": 121652,
+   "pco_ints": 357217,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "175": {
+   "tcz_meta": 768,
+   "tcz_payload": 124221,
+   "pco_float": 124719,
+   "pco_ints": 322629,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "176": {
+   "tcz_meta": 1284,
+   "tcz_payload": 193655,
+   "pco_float": 112118,
+   "pco_ints": 249671,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "177": {
+   "tcz_meta": 1303,
+   "tcz_payload": 215383,
+   "pco_float": 126210,
+   "pco_ints": 296067,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "178": {
+   "tcz_meta": 768,
+   "tcz_payload": 129406,
+   "pco_float": 130578,
+   "pco_ints": 348021,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "179": {
+   "tcz_meta": 768,
+   "tcz_payload": 119119,
+   "pco_float": 119654,
+   "pco_ints": 345182,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "180": {
+   "tcz_meta": 741,
+   "tcz_payload": 34158,
+   "pco_float": 52841,
+   "pco_ints": 54792,
+   "kind": [
+    1,
+    4,
+    1,
+    0
+   ]
+  },
+  "181": {
+   "tcz_meta": 1282,
+   "tcz_payload": 195311,
+   "pco_float": 111938,
+   "pco_ints": 250725,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "182": {
+   "tcz_meta": 768,
+   "tcz_payload": 54981,
+   "pco_float": 77654,
+   "pco_ints": 77326,
+   "kind": [
+    1,
+    1,
+    1,
+    0
+   ]
+  },
+  "183": {
+   "tcz_meta": 1280,
+   "tcz_payload": 94937,
+   "pco_float": 92708,
+   "pco_ints": 102608,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "184": {
+   "tcz_meta": 768,
+   "tcz_payload": 127444,
+   "pco_float": 127901,
+   "pco_ints": 323606,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "185": {
+   "tcz_meta": 1283,
+   "tcz_payload": 217060,
+   "pco_float": 295552,
+   "pco_ints": 289733,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "186": {
+   "tcz_meta": 768,
+   "tcz_payload": 118674,
+   "pco_float": 119326,
+   "pco_ints": 300641,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "187": {
+   "tcz_meta": 1518,
+   "tcz_payload": 219745,
+   "pco_float": 125986,
+   "pco_ints": 294374,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "188": {
+   "tcz_meta": 1406,
+   "tcz_payload": 200934,
+   "pco_float": 123563,
+   "pco_ints": 265378,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "189": {
+   "tcz_meta": 768,
+   "tcz_payload": 239354,
+   "pco_float": 132787,
+   "pco_ints": 321916,
+   "kind": [
+    1,
+    12,
+    1,
+    0
+   ]
+  },
+  "190": {
+   "tcz_meta": 768,
+   "tcz_payload": 113444,
+   "pco_float": 113444,
+   "pco_ints": 287093,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "191": {
+   "tcz_meta": 1336,
+   "tcz_payload": 194076,
+   "pco_float": 121385,
+   "pco_ints": 258379,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "192": {
+   "tcz_meta": 768,
+   "tcz_payload": 128254,
+   "pco_float": 128547,
+   "pco_ints": 300249,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "193": {
+   "tcz_meta": 768,
+   "tcz_payload": 122952,
+   "pco_float": 124519,
+   "pco_ints": 356120,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "194": {
+   "tcz_meta": 1299,
+   "tcz_payload": 267212,
+   "pco_float": 175108,
+   "pco_ints": 280032,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "195": {
+   "tcz_meta": 768,
+   "tcz_payload": 120656,
+   "pco_float": 120991,
+   "pco_ints": 338120,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "196": {
+   "tcz_meta": 1430,
+   "tcz_payload": 187546,
+   "pco_float": 122824,
+   "pco_ints": 256794,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "197": {
+   "tcz_meta": 1282,
+   "tcz_payload": 112993,
+   "pco_float": 127471,
+   "pco_ints": 121041,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "198": {
+   "tcz_meta": 1309,
+   "tcz_payload": 226940,
+   "pco_float": 130757,
+   "pco_ints": 309932,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "199": {
+   "tcz_meta": 1282,
+   "tcz_payload": 186447,
+   "pco_float": 119888,
+   "pco_ints": 221928,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "200": {
+   "tcz_meta": 1293,
+   "tcz_payload": 217106,
+   "pco_float": 167945,
+   "pco_ints": 224288,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "201": {
+   "tcz_meta": 1286,
+   "tcz_payload": 221092,
+   "pco_float": 170293,
+   "pco_ints": 229564,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "202": {
+   "tcz_meta": 1302,
+   "tcz_payload": 247386,
+   "pco_float": 174378,
+   "pco_ints": 254988,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "203": {
+   "tcz_meta": 1320,
+   "tcz_payload": 235068,
+   "pco_float": 171620,
+   "pco_ints": 246357,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "204": {
+   "tcz_meta": 768,
+   "tcz_payload": 165045,
+   "pco_float": 165250,
+   "pco_ints": 232835,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "205": {
+   "tcz_meta": 1418,
+   "tcz_payload": 239475,
+   "pco_float": 175081,
+   "pco_ints": 254648,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "206": {
+   "tcz_meta": 1296,
+   "tcz_payload": 213773,
+   "pco_float": 168888,
+   "pco_ints": 221997,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "207": {
+   "tcz_meta": 768,
+   "tcz_payload": 101456,
+   "pco_float": 129607,
+   "pco_ints": 122281,
+   "kind": [
+    1,
+    3,
+    1,
+    0
+   ]
+  },
+  "208": {
+   "tcz_meta": 1302,
+   "tcz_payload": 213353,
+   "pco_float": 173911,
+   "pco_ints": 228869,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "209": {
+   "tcz_meta": 1294,
+   "tcz_payload": 221219,
+   "pco_float": 169120,
+   "pco_ints": 230635,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "210": {
+   "tcz_meta": 1290,
+   "tcz_payload": 202051,
+   "pco_float": 122790,
+   "pco_ints": 242555,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "211": {
+   "tcz_meta": 1924,
+   "tcz_payload": 182428,
+   "pco_float": 164491,
+   "pco_ints": 189565,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "212": {
+   "tcz_meta": 768,
+   "tcz_payload": 122049,
+   "pco_float": 122049,
+   "pco_ints": 259318,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "213": {
+   "tcz_meta": 1290,
+   "tcz_payload": 243770,
+   "pco_float": 174648,
+   "pco_ints": 252464,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "214": {
+   "tcz_meta": 1354,
+   "tcz_payload": 212312,
+   "pco_float": 172489,
+   "pco_ints": 219383,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "215": {
+   "tcz_meta": 1316,
+   "tcz_payload": 214448,
+   "pco_float": 156971,
+   "pco_ints": 221800,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "216": {
+   "tcz_meta": 1286,
+   "tcz_payload": 147570,
+   "pco_float": 105246,
+   "pco_ints": 182333,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "217": {
+   "tcz_meta": 1288,
+   "tcz_payload": 221389,
+   "pco_float": 173299,
+   "pco_ints": 229117,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "218": {
+   "tcz_meta": 1307,
+   "tcz_payload": 207563,
+   "pco_float": 162876,
+   "pco_ints": 215318,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "219": {
+   "tcz_meta": 1286,
+   "tcz_payload": 206038,
+   "pco_float": 171880,
+   "pco_ints": 213923,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "220": {
+   "tcz_meta": 1286,
+   "tcz_payload": 223371,
+   "pco_float": 168828,
+   "pco_ints": 230559,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "221": {
+   "tcz_meta": 1401,
+   "tcz_payload": 207618,
+   "pco_float": 171148,
+   "pco_ints": 215296,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "222": {
+   "tcz_meta": 1296,
+   "tcz_payload": 237371,
+   "pco_float": 170062,
+   "pco_ints": 251736,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "223": {
+   "tcz_meta": 1317,
+   "tcz_payload": 231529,
+   "pco_float": 173471,
+   "pco_ints": 238812,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "224": {
+   "tcz_meta": 1294,
+   "tcz_payload": 210522,
+   "pco_float": 161784,
+   "pco_ints": 218728,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "225": {
+   "tcz_meta": 1288,
+   "tcz_payload": 229950,
+   "pco_float": 173167,
+   "pco_ints": 237643,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "226": {
+   "tcz_meta": 1288,
+   "tcz_payload": 247648,
+   "pco_float": 177128,
+   "pco_ints": 255052,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "227": {
+   "tcz_meta": 1306,
+   "tcz_payload": 211934,
+   "pco_float": 170015,
+   "pco_ints": 225861,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "228": {
+   "tcz_meta": 1460,
+   "tcz_payload": 155113,
+   "pco_float": 164767,
+   "pco_ints": 164241,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "229": {
+   "tcz_meta": 1288,
+   "tcz_payload": 235137,
+   "pco_float": 174230,
+   "pco_ints": 246733,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "230": {
+   "tcz_meta": 768,
+   "tcz_payload": 158380,
+   "pco_float": 158380,
+   "pco_ints": 213667,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "231": {
+   "tcz_meta": 1551,
+   "tcz_payload": 194018,
+   "pco_float": 169235,
+   "pco_ints": 202281,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "232": {
+   "tcz_meta": 1308,
+   "tcz_payload": 229644,
+   "pco_float": 171943,
+   "pco_ints": 243382,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "233": {
+   "tcz_meta": 1308,
+   "tcz_payload": 249916,
+   "pco_float": 176147,
+   "pco_ints": 257835,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "234": {
+   "tcz_meta": 1340,
+   "tcz_payload": 215917,
+   "pco_float": 170234,
+   "pco_ints": 225915,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "235": {
+   "tcz_meta": 1813,
+   "tcz_payload": 195433,
+   "pco_float": 163614,
+   "pco_ints": 204749,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "236": {
+   "tcz_meta": 768,
+   "tcz_payload": 103648,
+   "pco_float": 103648,
+   "pco_ints": 208906,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "237": {
+   "tcz_meta": 1914,
+   "tcz_payload": 179682,
+   "pco_float": 168610,
+   "pco_ints": 187744,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "238": {
+   "tcz_meta": 1296,
+   "tcz_payload": 200628,
+   "pco_float": 164272,
+   "pco_ints": 207950,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "239": {
+   "tcz_meta": 1288,
+   "tcz_payload": 198329,
+   "pco_float": 160957,
+   "pco_ints": 205525,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "240": {
+   "tcz_meta": 1290,
+   "tcz_payload": 233083,
+   "pco_float": 173682,
+   "pco_ints": 246047,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "241": {
+   "tcz_meta": 1350,
+   "tcz_payload": 175738,
+   "pco_float": 120364,
+   "pco_ints": 230385,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "242": {
+   "tcz_meta": 768,
+   "tcz_payload": 138122,
+   "pco_float": 94904,
+   "pco_ints": 165181,
+   "kind": [
+    1,
+    12,
+    1,
+    0
+   ]
+  },
+  "243": {
+   "tcz_meta": 1284,
+   "tcz_payload": 155697,
+   "pco_float": 111546,
+   "pco_ints": 190561,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "244": {
+   "tcz_meta": 1286,
+   "tcz_payload": 232522,
+   "pco_float": 174010,
+   "pco_ints": 246868,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "245": {
+   "tcz_meta": 1336,
+   "tcz_payload": 240243,
+   "pco_float": 253313,
+   "pco_ints": 249475,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "246": {
+   "tcz_meta": 1286,
+   "tcz_payload": 222335,
+   "pco_float": 169237,
+   "pco_ints": 235091,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "247": {
+   "tcz_meta": 1295,
+   "tcz_payload": 192698,
+   "pco_float": 161905,
+   "pco_ints": 201232,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "248": {
+   "tcz_meta": 1298,
+   "tcz_payload": 212576,
+   "pco_float": 162649,
+   "pco_ints": 219774,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "249": {
+   "tcz_meta": 1536,
+   "tcz_payload": 182719,
+   "pco_float": 170993,
+   "pco_ints": 198814,
+   "kind": [
+    4,
+    0,
+    36,
+    2
+   ]
+  },
+  "250": {
+   "tcz_meta": 1297,
+   "tcz_payload": 232311,
+   "pco_float": 178028,
+   "pco_ints": 242771,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "251": {
+   "tcz_meta": 1288,
+   "tcz_payload": 217430,
+   "pco_float": 172759,
+   "pco_ints": 234529,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "252": {
+   "tcz_meta": 1292,
+   "tcz_payload": 207271,
+   "pco_float": 166871,
+   "pco_ints": 216676,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "253": {
+   "tcz_meta": 1290,
+   "tcz_payload": 206850,
+   "pco_float": 159858,
+   "pco_ints": 215029,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "254": {
+   "tcz_meta": 1288,
+   "tcz_payload": 232646,
+   "pco_float": 176458,
+   "pco_ints": 242116,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "255": {
+   "tcz_meta": 1287,
+   "tcz_payload": 253789,
+   "pco_float": 172288,
+   "pco_ints": 263820,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "256": {
+   "tcz_meta": 1294,
+   "tcz_payload": 213826,
+   "pco_float": 173297,
+   "pco_ints": 221217,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "257": {
+   "tcz_meta": 1405,
+   "tcz_payload": 189793,
+   "pco_float": 156003,
+   "pco_ints": 207789,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "258": {
+   "tcz_meta": 1286,
+   "tcz_payload": 213122,
+   "pco_float": 162461,
+   "pco_ints": 221306,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "259": {
+   "tcz_meta": 768,
+   "tcz_payload": 113601,
+   "pco_float": 113798,
+   "pco_ints": 239677,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "260": {
+   "tcz_meta": 1292,
+   "tcz_payload": 186009,
+   "pco_float": 165942,
+   "pco_ints": 193136,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "261": {
+   "tcz_meta": 1292,
+   "tcz_payload": 240272,
+   "pco_float": 175288,
+   "pco_ints": 251485,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "262": {
+   "tcz_meta": 1292,
+   "tcz_payload": 243524,
+   "pco_float": 164999,
+   "pco_ints": 250906,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "263": {
+   "tcz_meta": 1296,
+   "tcz_payload": 168826,
+   "pco_float": 159688,
+   "pco_ints": 175944,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "264": {
+   "tcz_meta": 1294,
+   "tcz_payload": 212261,
+   "pco_float": 174837,
+   "pco_ints": 219388,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "265": {
+   "tcz_meta": 1290,
+   "tcz_payload": 240152,
+   "pco_float": 172818,
+   "pco_ints": 251167,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "266": {
+   "tcz_meta": 1362,
+   "tcz_payload": 236924,
+   "pco_float": 169662,
+   "pco_ints": 256708,
+   "kind": [
+    4,
+    11,
+    1,
+    2
+   ]
+  },
+  "267": {
+   "tcz_meta": 1288,
+   "tcz_payload": 199868,
+   "pco_float": 161905,
+   "pco_ints": 207191,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "268": {
+   "tcz_meta": 1288,
+   "tcz_payload": 203046,
+   "pco_float": 170608,
+   "pco_ints": 219209,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "269": {
+   "tcz_meta": 1291,
+   "tcz_payload": 223537,
+   "pco_float": 173452,
+   "pco_ints": 235009,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "270": {
+   "tcz_meta": 1286,
+   "tcz_payload": 209131,
+   "pco_float": 171847,
+   "pco_ints": 217133,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "271": {
+   "tcz_meta": 1288,
+   "tcz_payload": 211499,
+   "pco_float": 168420,
+   "pco_ints": 224032,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "272": {
+   "tcz_meta": 1289,
+   "tcz_payload": 195676,
+   "pco_float": 156284,
+   "pco_ints": 203242,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "273": {
+   "tcz_meta": 1294,
+   "tcz_payload": 220049,
+   "pco_float": 165379,
+   "pco_ints": 228434,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "274": {
+   "tcz_meta": 1293,
+   "tcz_payload": 204592,
+   "pco_float": 162945,
+   "pco_ints": 212437,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "275": {
+   "tcz_meta": 1281,
+   "tcz_payload": 238184,
+   "pco_float": 173350,
+   "pco_ints": 254794,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "276": {
+   "tcz_meta": 1406,
+   "tcz_payload": 203012,
+   "pco_float": 170453,
+   "pco_ints": 209958,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "277": {
+   "tcz_meta": 1294,
+   "tcz_payload": 210544,
+   "pco_float": 159184,
+   "pco_ints": 218726,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "278": {
+   "tcz_meta": 1313,
+   "tcz_payload": 210690,
+   "pco_float": 168251,
+   "pco_ints": 219843,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "279": {
+   "tcz_meta": 2550,
+   "tcz_payload": 124099,
+   "pco_float": 155201,
+   "pco_ints": 158846,
+   "kind": [
+    4,
+    3,
+    24,
+    2
+   ]
+  },
+  "280": {
+   "tcz_meta": 1803,
+   "tcz_payload": 224897,
+   "pco_float": 174912,
+   "pco_ints": 237884,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "281": {
+   "tcz_meta": 1280,
+   "tcz_payload": 152953,
+   "pco_float": 112692,
+   "pco_ints": 187833,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "282": {
+   "tcz_meta": 1325,
+   "tcz_payload": 210348,
+   "pco_float": 164640,
+   "pco_ints": 218941,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "283": {
+   "tcz_meta": 1303,
+   "tcz_payload": 234447,
+   "pco_float": 165195,
+   "pco_ints": 245766,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "284": {
+   "tcz_meta": 1311,
+   "tcz_payload": 225459,
+   "pco_float": 164693,
+   "pco_ints": 236533,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "285": {
+   "tcz_meta": 1300,
+   "tcz_payload": 225346,
+   "pco_float": 172610,
+   "pco_ints": 234638,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "286": {
+   "tcz_meta": 1289,
+   "tcz_payload": 215083,
+   "pco_float": 171387,
+   "pco_ints": 226446,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "287": {
+   "tcz_meta": 1300,
+   "tcz_payload": 276029,
+   "pco_float": 178804,
+   "pco_ints": 294632,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "288": {
+   "tcz_meta": 1280,
+   "tcz_payload": 228263,
+   "pco_float": 174888,
+   "pco_ints": 245309,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "289": {
+   "tcz_meta": 1292,
+   "tcz_payload": 220605,
+   "pco_float": 175144,
+   "pco_ints": 228785,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "290": {
+   "tcz_meta": 1288,
+   "tcz_payload": 222782,
+   "pco_float": 169846,
+   "pco_ints": 231482,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "291": {
+   "tcz_meta": 1286,
+   "tcz_payload": 184441,
+   "pco_float": 116450,
+   "pco_ints": 237936,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "292": {
+   "tcz_meta": 1845,
+   "tcz_payload": 245536,
+   "pco_float": 175044,
+   "pco_ints": 253881,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "293": {
+   "tcz_meta": 1290,
+   "tcz_payload": 220109,
+   "pco_float": 162534,
+   "pco_ints": 231664,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "294": {
+   "tcz_meta": 768,
+   "tcz_payload": 116779,
+   "pco_float": 117113,
+   "pco_ints": 231049,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "295": {
+   "tcz_meta": 1763,
+   "tcz_payload": 191300,
+   "pco_float": 166204,
+   "pco_ints": 203139,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "296": {
+   "tcz_meta": 768,
+   "tcz_payload": 104024,
+   "pco_float": 132327,
+   "pco_ints": 125231,
+   "kind": [
+    1,
+    5,
+    1,
+    0
+   ]
+  },
+  "297": {
+   "tcz_meta": 768,
+   "tcz_payload": 119682,
+   "pco_float": 119747,
+   "pco_ints": 243842,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "298": {
+   "tcz_meta": 2821,
+   "tcz_payload": 112696,
+   "pco_float": 113351,
+   "pco_ints": 143937,
+   "kind": [
+    4,
+    10,
+    2,
+    2
+   ]
+  },
+  "299": {
+   "tcz_meta": 1290,
+   "tcz_payload": 182741,
+   "pco_float": 120179,
+   "pco_ints": 207258,
+   "kind": [
+    4,
+    13,
+    1,
+    2
+   ]
+  },
+  "300": {
+   "tcz_meta": 768,
+   "tcz_payload": 117705,
+   "pco_float": 117929,
+   "pco_ints": 239089,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "301": {
+   "tcz_meta": 768,
+   "tcz_payload": 113954,
+   "pco_float": 114114,
+   "pco_ints": 217327,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "302": {
+   "tcz_meta": 1338,
+   "tcz_payload": 168403,
+   "pco_float": 213893,
+   "pco_ints": 211357,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "303": {
+   "tcz_meta": 768,
+   "tcz_payload": 94758,
+   "pco_float": 94781,
+   "pco_ints": 138698,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "304": {
+   "tcz_meta": 768,
+   "tcz_payload": 141217,
+   "pco_float": 142355,
+   "pco_ints": 409550,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "305": {
+   "tcz_meta": 768,
+   "tcz_payload": 117641,
+   "pco_float": 117990,
+   "pco_ints": 252318,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "306": {
+   "tcz_meta": 768,
+   "tcz_payload": 135782,
+   "pco_float": 136388,
+   "pco_ints": 360616,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "307": {
+   "tcz_meta": 768,
+   "tcz_payload": 123459,
+   "pco_float": 123741,
+   "pco_ints": 311911,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "308": {
+   "tcz_meta": 768,
+   "tcz_payload": 128940,
+   "pco_float": 129455,
+   "pco_ints": 287140,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "309": {
+   "tcz_meta": 768,
+   "tcz_payload": 122077,
+   "pco_float": 122258,
+   "pco_ints": 298077,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "310": {
+   "tcz_meta": 768,
+   "tcz_payload": 121411,
+   "pco_float": 121779,
+   "pco_ints": 295656,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "311": {
+   "tcz_meta": 1334,
+   "tcz_payload": 193733,
+   "pco_float": 256685,
+   "pco_ints": 252277,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "312": {
+   "tcz_meta": 2208,
+   "tcz_payload": 13410,
+   "pco_float": 20453,
+   "pco_ints": 20887,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "313": {
+   "tcz_meta": 1304,
+   "tcz_payload": 244691,
+   "pco_float": 304736,
+   "pco_ints": 297768,
+   "kind": [
+    4,
+    12,
+    1,
+    2
+   ]
+  },
+  "314": {
+   "tcz_meta": 768,
+   "tcz_payload": 94811,
+   "pco_float": 94811,
+   "pco_ints": 119296,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "315": {
+   "tcz_meta": 1536,
+   "tcz_payload": 101429,
+   "pco_float": 124344,
+   "pco_ints": 134169,
+   "kind": [
+    4,
+    0,
+    9,
+    2
+   ]
+  },
+  "316": {
+   "tcz_meta": 768,
+   "tcz_payload": 111518,
+   "pco_float": 111518,
+   "pco_ints": 189521,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "317": {
+   "tcz_meta": 768,
+   "tcz_payload": 124130,
+   "pco_float": 124190,
+   "pco_ints": 337550,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "318": {
+   "tcz_meta": 1533,
+   "tcz_payload": 212158,
+   "pco_float": 193881,
+   "pco_ints": 225125,
+   "kind": [
+    4,
+    0,
+    1,
+    2
+   ]
+  },
+  "319": {
+   "tcz_meta": 768,
+   "tcz_payload": 122681,
+   "pco_float": 123105,
+   "pco_ints": 288222,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "320": {
+   "tcz_meta": 1284,
+   "tcz_payload": 151294,
+   "pco_float": 106957,
+   "pco_ints": 180787,
+   "kind": [
+    4,
+    12,
+    2,
+    2
+   ]
+  },
+  "321": {
+   "tcz_meta": 768,
+   "tcz_payload": 115307,
+   "pco_float": 115878,
+   "pco_ints": 249805,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "322": {
+   "tcz_meta": 768,
+   "tcz_payload": 136043,
+   "pco_float": 136618,
+   "pco_ints": 351330,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "323": {
+   "tcz_meta": 768,
+   "tcz_payload": 101950,
+   "pco_float": 102483,
+   "pco_ints": 155736,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "324": {
+   "tcz_meta": 768,
+   "tcz_payload": 127809,
+   "pco_float": 128787,
+   "pco_ints": 329911,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "325": {
+   "tcz_meta": 768,
+   "tcz_payload": 126885,
+   "pco_float": 126885,
+   "pco_ints": 300960,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "326": {
+   "tcz_meta": 768,
+   "tcz_payload": 65689,
+   "pco_float": 95419,
+   "pco_ints": 88339,
+   "kind": [
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  "327": {
+   "tcz_meta": 768,
+   "tcz_payload": 126926,
+   "pco_float": 127083,
+   "pco_ints": 352984,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "328": {
+   "tcz_meta": 768,
+   "tcz_payload": 111727,
+   "pco_float": 111727,
+   "pco_ints": 223823,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "329": {
+   "tcz_meta": 768,
+   "tcz_payload": 101050,
+   "pco_float": 94509,
+   "pco_ints": 106034,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "330": {
+   "tcz_meta": 2558,
+   "tcz_payload": 133077,
+   "pco_float": 104295,
+   "pco_ints": 164373,
+   "kind": [
+    4,
+    4,
+    8,
+    2
+   ]
+  },
+  "331": {
+   "tcz_meta": 768,
+   "tcz_payload": 125497,
+   "pco_float": 125654,
+   "pco_ints": 359601,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "332": {
+   "tcz_meta": 768,
+   "tcz_payload": 135963,
+   "pco_float": 108751,
+   "pco_ints": 157044,
+   "kind": [
+    1,
+    13,
+    1,
+    0
+   ]
+  },
+  "333": {
+   "tcz_meta": 768,
+   "tcz_payload": 118776,
+   "pco_float": 119622,
+   "pco_ints": 351688,
+   "kind": [
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "334": {
+   "tcz_meta": 1309,
+   "tcz_payload": 156869,
+   "pco_float": 188577,
+   "pco_ints": 183094,
+   "kind": [
+    4,
+    10,
+    1,
+    2
+   ]
+  }
+ }
+}

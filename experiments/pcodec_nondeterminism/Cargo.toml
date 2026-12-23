@@ -1,0 +1,11 @@
+[package]
+name = "pmre"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pco = "=1.1.0"
+sha2 = "0.10"
+
+[profile.release]
+debug = false

@@ -1,0 +1,18 @@
+{"stream": null, "stored_as": null, "checksum": false, "bytes": 6982, "new_python": "exact", "rust": "exact", "old_python": "exact"}
+{"stream": "int", "stored_as": "float64 values", "checksum": false, "bytes": 8022, "new_python": "error", "rust": "error", "old_python": "exact"}
+{"stream": "int", "stored_as": "float64 bits", "checksum": false, "bytes": 7234, "new_python": "error", "rust": "error", "old_python": "different"}
+{"stream": "int", "stored_as": "uint64 bits", "checksum": false, "bytes": 6982, "new_python": "error", "rust": "error", "old_python": "exact"}
+{"stream": "int", "stored_as": "int32 values", "checksum": false, "bytes": 6836, "new_python": "error", "rust": "error", "old_python": "exact"}
+{"stream": "int", "stored_as": "float32 values", "checksum": false, "bytes": 7755, "new_python": "error", "rust": "error", "old_python": "exact"}
+{"stream": "float", "stored_as": "int64 bits", "checksum": false, "bytes": 9398, "new_python": "error", "rust": "error", "old_python": "different"}
+{"stream": "float", "stored_as": "uint64 bits", "checksum": false, "bytes": 9398, "new_python": "error", "rust": "error", "old_python": "different"}
+{"stream": "float", "stored_as": "float32 values", "checksum": false, "bytes": 6779, "new_python": "error", "rust": "error", "old_python": "different"}
+{"stream": null, "stored_as": null, "checksum": true, "bytes": 7010, "new_python": "exact", "rust": "exact", "old_python": "exact"}
+{"stream": "int", "stored_as": "float64 values", "checksum": true, "bytes": 8050, "new_python": "error", "rust": "error", "old_python": "exact"}
+{"stream": "int", "stored_as": "float64 bits", "checksum": true, "bytes": 7262, "new_python": "error", "rust": "error", "old_python": "different"}
+{"stream": "int", "stored_as": "uint64 bits", "checksum": true, "bytes": 7010, "new_python": "error", "rust": "error", "old_python": "exact"}
+{"stream": "int", "stored_as": "int32 values", "checksum": true, "bytes": 6864, "new_python": "error", "rust": "error", "old_python": "exact"}
+{"stream": "int", "stored_as": "float32 values", "checksum": true, "bytes": 7783, "new_python": "error", "rust": "error", "old_python": "exact"}
+{"stream": "float", "stored_as": "int64 bits", "checksum": true, "bytes": 9426, "new_python": "error", "rust": "error", "old_python": "different"}
+{"stream": "float", "stored_as": "uint64 bits", "checksum": true, "bytes": 9426, "new_python": "error", "rust": "error", "old_python": "different"}
+{"stream": "float", "stored_as": "float32 values", "checksum": true, "bytes": 6807, "new_python": "error", "rust": "error", "old_python": "different"}

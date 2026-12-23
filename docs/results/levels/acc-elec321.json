@@ -1,0 +1,675 @@
+{
+ "window": "elec321",
+ "d_file": 43570281,
+ "d_header": 1353,
+ "b_file": 42856317,
+ "b_header": 1487,
+ "special_kinds": {
+  "nan_canonical": 0,
+  "nan_other_payload": 0,
+  "pos_inf": 0,
+  "neg_inf": 0,
+  "neg_zero": 0,
+  "subnormal": 0
+ },
+ "coverage": {
+  "other/prefix": [
+   3968,
+   1700537
+  ],
+  "other/clean": [
+   27776,
+   11998951
+  ],
+  "pairs32/prefix": [
+   1024,
+   605494
+  ],
+  "pairs32/clean": [
+   7168,
+   4369174
+  ],
+  "rejected178/prefix": [
+   5696,
+   3115296
+  ],
+  "rejected178/clean": [
+   39872,
+   21763604
+  ]
+ },
+ "columns_with_F": 227,
+ "columns_with_Fstar": 226,
+ "float_columns": 334,
+ "per_block": {
+  "F_pack": {
+   "delta": -8819036,
+   "columns_changed": 227,
+   "records_replaced": 48290,
+   "families_used": {
+    "f_pack": 227
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 3976582,
+    "pairs32": 1625467,
+    "rejected178": 3217019
+   },
+   "file": 34751245,
+   "vs_rivals_pct": {
+    "D": 20.241,
+    "B": 18.912,
+    "pco": 20.401,
+    "pco_grid": 36.889,
+    "tczp": 30.059,
+    "zstd": 40.483
+   }
+  },
+  "F_pco": {
+   "delta": -9613560,
+   "columns_changed": 227,
+   "records_replaced": 48842,
+   "families_used": {
+    "f_pco": 227
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 4497250,
+    "pairs32": 1716051,
+    "rejected178": 3400291
+   },
+   "file": 33956721,
+   "vs_rivals_pct": {
+    "D": 22.064,
+    "B": 20.766,
+    "pco": 22.221,
+    "pco_grid": 38.332,
+    "tczp": 31.658,
+    "zstd": 41.844
+   }
+  },
+  "F": {
+   "delta": -9736484,
+   "columns_changed": 227,
+   "records_replaced": 48876,
+   "families_used": {
+    "f": 227
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 4554686,
+    "pairs32": 1725753,
+    "rejected178": 3456077
+   },
+   "file": 33833797,
+   "vs_rivals_pct": {
+    "D": 22.347,
+    "B": 21.053,
+    "pco": 22.502,
+    "pco_grid": 38.555,
+    "tczp": 31.906,
+    "zstd": 42.054
+   }
+  },
+  "Fstar": {
+   "delta": -9828372,
+   "columns_changed": 226,
+   "records_replaced": 48946,
+   "families_used": {
+    "fstar": 226
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 4554686,
+    "pairs32": 1819514,
+    "rejected178": 3454204
+   },
+   "file": 33741909,
+   "vs_rivals_pct": {
+    "D": 22.558,
+    "B": 21.267,
+    "pco": 22.713,
+    "pco_grid": 38.722,
+    "tczp": 32.091,
+    "zstd": 42.212
+   }
+  },
+  "S": {
+   "delta": -21627971,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "dict": 334
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5719912,
+    "pairs32": 2884503,
+    "rejected178": 13023588
+   },
+   "file": 21942310,
+   "vs_rivals_pct": {
+    "D": 49.639,
+    "B": 48.8,
+    "pco": 49.74,
+    "pco_grid": 60.151,
+    "tczp": 55.839,
+    "zstd": 62.42
+   }
+  },
+  "R2": {
+   "delta": -21578440,
+   "columns_changed": 334,
+   "records_replaced": 74792,
+   "families_used": {
+    "r2": 334
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5690006,
+    "pairs32": 2881192,
+    "rejected178": 13007274
+   },
+   "file": 21991841,
+   "vs_rivals_pct": {
+    "D": 49.526,
+    "B": 48.685,
+    "pco": 49.627,
+    "pco_grid": 60.061,
+    "tczp": 55.739,
+    "zstd": 62.336
+   }
+  },
+  "R4": {
+   "delta": -21466371,
+   "columns_changed": 334,
+   "records_replaced": 74664,
+   "families_used": {
+    "r4": 334
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5626512,
+    "pairs32": 2870509,
+    "rejected178": 12969382
+   },
+   "file": 22103910,
+   "vs_rivals_pct": {
+    "D": 49.268,
+    "B": 48.423,
+    "pco": 49.37,
+    "pco_grid": 59.858,
+    "tczp": 55.513,
+    "zstd": 62.144
+   }
+  },
+  "R8": {
+   "delta": -21197192,
+   "columns_changed": 334,
+   "records_replaced": 74295,
+   "families_used": {
+    "r8": 334
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5474464,
+    "pairs32": 2843735,
+    "rejected178": 12879025
+   },
+   "file": 22373089,
+   "vs_rivals_pct": {
+    "D": 48.651,
+    "B": 47.795,
+    "pco": 48.753,
+    "pco_grid": 59.369,
+    "tczp": 54.972,
+    "zstd": 61.683
+   }
+  },
+  "H_noF": {
+   "delta": -21628773,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "r2": 9,
+    "dict": 325
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5719968,
+    "pairs32": 2885146,
+    "rejected178": 13023691
+   },
+   "file": 21941508,
+   "vs_rivals_pct": {
+    "D": 49.641,
+    "B": 48.802,
+    "pco": 49.742,
+    "pco_grid": 60.152,
+    "tczp": 55.84,
+    "zstd": 62.422
+   }
+  },
+  "H": {
+   "delta": -21654223,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "f": 80,
+    "dict": 252,
+    "r2": 7,
+    "r8": 1
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5731143,
+    "pairs32": 2894191,
+    "rejected178": 13028921
+   },
+   "file": 21916058,
+   "vs_rivals_pct": {
+    "D": 49.7,
+    "B": 48.862,
+    "pco": 49.8,
+    "pco_grid": 60.199,
+    "tczp": 55.891,
+    "zstd": 62.465
+   }
+  },
+  "Hstar": {
+   "delta": -21654400,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "f": 80,
+    "dict": 252,
+    "r2": 7,
+    "r8": 1,
+    "fstar": 1
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5731143,
+    "pairs32": 2894368,
+    "rejected178": 13028921
+   },
+   "file": 21915881,
+   "vs_rivals_pct": {
+    "D": 49.7,
+    "B": 48.862,
+    "pco": 49.801,
+    "pco_grid": 60.199,
+    "tczp": 55.892,
+    "zstd": 62.466
+   }
+  },
+  "Hstar_B": {
+   "delta": -21655051,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "f": 80,
+    "dict": 252,
+    "r2": 7,
+    "B": 2,
+    "r8": 1,
+    "fstar": 1
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5731143,
+    "pairs32": 2895153,
+    "rejected178": 13028921
+   },
+   "file": 21915230,
+   "vs_rivals_pct": {
+    "D": 49.701,
+    "B": 48.863,
+    "pco": 49.802,
+    "pco_grid": 60.2,
+    "tczp": 55.893,
+    "zstd": 62.467
+   }
+  },
+  "B_only": {
+   "delta": -705281,
+   "columns_changed": 32,
+   "records_replaced": 5753,
+   "families_used": {
+    "B": 32
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 0,
+    "pairs32": 705447,
+    "rejected178": 0
+   },
+   "file": 42865000,
+   "vs_rivals_pct": {
+    "D": 1.619,
+    "B": -0.02,
+    "pco": 1.816,
+    "pco_grid": 22.154,
+    "tczp": 13.729,
+    "zstd": 26.587
+   }
+  }
+ },
+ "per_column": {
+  "F_pack": {
+   "delta": -8699230,
+   "columns_changed": 219,
+   "records_replaced": 49021,
+   "families_used": {
+    "f_pack": 219
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 3927573,
+    "pairs32": 1582564,
+    "rejected178": 3189125
+   },
+   "file": 34871051,
+   "vs_rivals_pct": {
+    "D": 19.966,
+    "B": 18.633,
+    "pco": 20.126,
+    "pco_grid": 36.671,
+    "tczp": 29.818,
+    "zstd": 40.278
+   }
+  },
+  "F_pco": {
+   "delta": -9512738,
+   "columns_changed": 219,
+   "records_replaced": 49046,
+   "families_used": {
+    "f_pco": 219
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 4460823,
+    "pairs32": 1675699,
+    "rejected178": 3376248
+   },
+   "file": 34057543,
+   "vs_rivals_pct": {
+    "D": 21.833,
+    "B": 20.531,
+    "pco": 21.99,
+    "pco_grid": 38.149,
+    "tczp": 31.455,
+    "zstd": 41.671
+   }
+  },
+  "F": {
+   "delta": -9635262,
+   "columns_changed": 219,
+   "records_replaced": 49047,
+   "families_used": {
+    "f": 219
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 4518781,
+    "pairs32": 1684710,
+    "rejected178": 3431803
+   },
+   "file": 33935019,
+   "vs_rivals_pct": {
+    "D": 22.114,
+    "B": 20.817,
+    "pco": 22.27,
+    "pco_grid": 38.371,
+    "tczp": 31.702,
+    "zstd": 41.881
+   }
+  },
+  "Fstar": {
+   "delta": -9754224,
+   "columns_changed": 220,
+   "records_replaced": 49271,
+   "families_used": {
+    "fstar": 220
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 4518781,
+    "pairs32": 1803672,
+    "rejected178": 3431803
+   },
+   "file": 33816057,
+   "vs_rivals_pct": {
+    "D": 22.387,
+    "B": 21.094,
+    "pco": 22.543,
+    "pco_grid": 38.587,
+    "tczp": 31.941,
+    "zstd": 42.085
+   }
+  },
+  "S": {
+   "delta": -21627971,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "dict": 334
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5719912,
+    "pairs32": 2884503,
+    "rejected178": 13023588
+   },
+   "file": 21942310,
+   "vs_rivals_pct": {
+    "D": 49.639,
+    "B": 48.8,
+    "pco": 49.74,
+    "pco_grid": 60.151,
+    "tczp": 55.839,
+    "zstd": 62.42
+   }
+  },
+  "R2": {
+   "delta": -21576653,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "r2": 334
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5688391,
+    "pairs32": 2881185,
+    "rejected178": 13007109
+   },
+   "file": 21993628,
+   "vs_rivals_pct": {
+    "D": 49.521,
+    "B": 48.681,
+    "pco": 49.623,
+    "pco_grid": 60.058,
+    "tczp": 55.735,
+    "zstd": 62.333
+   }
+  },
+  "R4": {
+   "delta": -21445730,
+   "columns_changed": 334,
+   "records_replaced": 74815,
+   "families_used": {
+    "r4": 334
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5607993,
+    "pairs32": 2870125,
+    "rejected178": 12967644
+   },
+   "file": 22124551,
+   "vs_rivals_pct": {
+    "D": 49.221,
+    "B": 48.375,
+    "pco": 49.323,
+    "pco_grid": 59.82,
+    "tczp": 55.472,
+    "zstd": 62.108
+   }
+  },
+  "R8": {
+   "delta": -21097610,
+   "columns_changed": 333,
+   "records_replaced": 74591,
+   "families_used": {
+    "r8": 333
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5388892,
+    "pairs32": 2841041,
+    "rejected178": 12867709
+   },
+   "file": 22472671,
+   "vs_rivals_pct": {
+    "D": 48.422,
+    "B": 47.563,
+    "pco": 48.525,
+    "pco_grid": 59.188,
+    "tczp": 54.771,
+    "zstd": 61.512
+   }
+  },
+  "H_noF": {
+   "delta": -21628773,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "r2": 9,
+    "dict": 325
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5719968,
+    "pairs32": 2885146,
+    "rejected178": 13023691
+   },
+   "file": 21941508,
+   "vs_rivals_pct": {
+    "D": 49.641,
+    "B": 48.802,
+    "pco": 49.742,
+    "pco_grid": 60.152,
+    "tczp": 55.84,
+    "zstd": 62.422
+   }
+  },
+  "H": {
+   "delta": -21648138,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "f": 74,
+    "dict": 255,
+    "r2": 5
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5731123,
+    "pairs32": 2888163,
+    "rejected178": 13028884
+   },
+   "file": 21922143,
+   "vs_rivals_pct": {
+    "D": 49.686,
+    "B": 48.847,
+    "pco": 49.786,
+    "pco_grid": 60.188,
+    "tczp": 55.879,
+    "zstd": 62.455
+   }
+  },
+  "Hstar": {
+   "delta": -21650270,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "f": 74,
+    "dict": 255,
+    "r2": 4,
+    "fstar": 1
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5731123,
+    "pairs32": 2890295,
+    "rejected178": 13028884
+   },
+   "file": 21920011,
+   "vs_rivals_pct": {
+    "D": 49.69,
+    "B": 48.852,
+    "pco": 49.791,
+    "pco_grid": 60.191,
+    "tczp": 55.884,
+    "zstd": 62.459
+   }
+  },
+  "Hstar_B": {
+   "delta": -21650270,
+   "columns_changed": 334,
+   "records_replaced": 74816,
+   "families_used": {
+    "f": 74,
+    "dict": 255,
+    "r2": 4,
+    "fstar": 1
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 5731123,
+    "pairs32": 2890295,
+    "rejected178": 13028884
+   },
+   "file": 21920011,
+   "vs_rivals_pct": {
+    "D": 49.69,
+    "B": 48.852,
+    "pco": 49.791,
+    "pco_grid": 60.191,
+    "tczp": 55.884,
+    "zstd": 62.459
+   }
+  },
+  "B_only": {
+   "delta": -686516,
+   "columns_changed": 26,
+   "records_replaced": 5801,
+   "families_used": {
+    "B": 26
+   },
+   "prefix_delta": 0,
+   "saving_by_group": {
+    "other": 0,
+    "pairs32": 686682,
+    "rejected178": 0
+   },
+   "file": 42883765,
+   "vs_rivals_pct": {
+    "D": 1.576,
+    "B": -0.064,
+    "pco": 1.773,
+    "pco_grid": 22.12,
+    "tczp": 13.692,
+    "zstd": 26.555
+   }
+  }
+ },
+ "gate": {
+  "rival": "B",
+  "rival_bytes": 42856317,
+  "ceiling_file": 21915230,
+  "ceiling_saving_pct": 48.863,
+  "pass_10pct": true
+ }
+}

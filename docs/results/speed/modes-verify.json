@@ -1,0 +1,129 @@
+{
+ "hashes": {
+  "tczd": true,
+  "selection.json": true,
+  "ALL-DIRECT.tcz": true,
+  "MIX38.tcz": true,
+  "RECEIPT-ALL-DIRECT.json": true,
+  "RECEIPT-MIX38.json": true,
+  "keep38.json": true
+ },
+ "python_decode_equal": {
+  "d": true,
+  "mix38": true,
+  "mix32": true
+ },
+ "cpu_after_python_decode": 4.925,
+ "bytes": {
+  "d": 43570281,
+  "mix38": 42964882,
+  "mix32": 42852870
+ },
+ "sha256": {
+  "d": "8261395eec6cf32dfc70223f138dc591ecc30fca730fa731ac784c3ff2624d4a",
+  "mix38": "52e210ecb525ccee8621a748ab30da90c32bbba2f4bef4711742a1e21ddb23a8",
+  "mix32": "d55adfde6c2eb5c5279cc26c820dabf6d891d011f10c485c987b6e3f78bc0312"
+ },
+ "minus_orientation": {
+  "d": 0,
+  "mix38": 0,
+  "mix32": 0
+ },
+ "d_vs_all_direct": {
+  "identical": true,
+  "keyed": {
+   "records": 85760,
+   "equal": 85760,
+   "pco_same_values": [],
+   "other": [],
+   "types_differ": [],
+   "grids_differ": [],
+   "missing_in_new": 0,
+   "header_fields_equal": {
+    "rows": true,
+    "block_rows": true,
+    "ncols": true,
+    "options": true,
+    "plan": true
+   },
+   "ok": true,
+   "pco_same_values_count": 0
+  }
+ },
+ "mix38_vs_mix38": {
+  "identical": true,
+  "keyed": {
+   "records": 95488,
+   "equal": 95488,
+   "pco_same_values": [],
+   "other": [],
+   "types_differ": [],
+   "grids_differ": [],
+   "missing_in_new": 0,
+   "header_fields_equal": {
+    "rows": true,
+    "block_rows": true,
+    "ncols": true,
+    "options": true,
+    "plan": true
+   },
+   "ok": true,
+   "pco_same_values_count": 0
+  }
+ },
+ "mix32_by_key": {
+  "records": 93952,
+  "equal": 93952,
+  "pco_same_values": [],
+  "other": [],
+  "types_differ": [],
+  "grids_differ": [],
+  "missing_in_new": 0,
+  "header_fields_equal": {
+   "rows": true,
+   "block_rows": true,
+   "ncols": true,
+   "options": true,
+   "plan": true
+  },
+  "ok": true,
+  "pco_same_values_count": 0
+ },
+ "cpu_after_compare": 6.103,
+ "decisions": {
+  "pairs": {
+   "d": 0,
+   "mix38": 38,
+   "mix32": 32
+  },
+  "mix38_equals_keep38": true,
+  "mix32_equals_keep38_minus_marginal": true,
+  "mix32_dropped": [
+   11,
+   74,
+   150,
+   231,
+   263,
+   295
+  ],
+  "candidates_equal_blockprobe_210": {
+   "mix38": true,
+   "mix32": true
+  },
+  "header_pairs": {
+   "d": true,
+   "mix38": true,
+   "mix32": true
+  }
+ },
+ "probes_vs_blockprobe": {
+  "b_equal": 420,
+  "b_differ": [],
+  "refine_equal": 22,
+  "refine_differ": [],
+  "zero_r_refined": 22
+ },
+ "exact": true,
+ "explained": true,
+ "cpu_s": 6.105
+}

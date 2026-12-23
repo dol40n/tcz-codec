@@ -1,0 +1,17 @@
+[package]
+name = "tczp"
+version = "0.0.1"
+edition = "2021"
+description = "Experimental TCZP container (residual pooling); not TCZ2 and not read by TCZ2 decoders"
+publish = false
+
+[dependencies]
+tcz = { path = "../../../rust" }
+pco = "=1.1.0"
+zstd = "0.13"
+libc = "0.2"
+crc32fast = "=1.5.6"
+
+[profile.release]
+lto = true
+codegen-units = 1

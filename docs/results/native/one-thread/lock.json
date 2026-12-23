@@ -1,0 +1,9 @@
+{
+ "base": "tcz-bench/goal3/code8/rust/target/release/tcz",
+ "base_sha256": "34b83cdbbd8407349d0cf9049f0499a9387ed89b9115e229ad6c299c474632dc",
+ "cand": "tcz-bench/goal3/snapcode/rust/target/release/tcz",
+ "cand_sha256": "34b83cdbbd8407349d0cf9049f0499a9387ed89b9115e229ad6c299c474632dc",
+ "cand_args": [],
+ "repeat": 5,
+ "metric": "cpu_s"
+}

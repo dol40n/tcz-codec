@@ -1,0 +1,16 @@
+[package]
+name = "tcz"
+version = "0.1.0"
+edition = "2021"
+description = "TCZ2 telemetry codec: native decoder and encoder"
+publish = false
+
+[dependencies]
+pco = "=1.1.0"
+zstd = "0.13"
+crc32fast = "1.5"
+libc = "0.2"
+
+[profile.release]
+lto = true
+codegen-units = 1

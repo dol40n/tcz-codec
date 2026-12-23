@@ -1,0 +1,59 @@
+{
+  "gas322": {
+    "url": "https://archive.ics.uci.edu/static/public/322/gas+sensor+array+under+dynamic+gas+mixtures.zip",
+    "license": "CC BY 4.0",
+    "bytes": 369001314,
+    "sha256": "8b6323b801363e11343ba1a5a7718e76666b715e753b3a40dbdfd1838d953fe7"
+  },
+  "elec321": {
+    "url": "https://archive.ics.uci.edu/static/public/321/electricityloaddiagrams20112014.zip",
+    "license": "CC BY 4.0",
+    "bytes": 261335609,
+    "sha256": "f6c4d0e0df12ecdb9ea008dd6eef3518adb52c559d04a9bac2e1b81dcfc8d4e1"
+  },
+  "elder799": {
+    "url": "https://archive.ics.uci.edu/static/public/799/single+elder+home+monitoring+gas+and+position.zip",
+    "license": "CC BY 4.0",
+    "bytes": 6401518,
+    "sha256": "9f28c90ee7ea129d7748f4bb3dc73ecbd0bce0c3366b43baa9c927155e41a6d3"
+  },
+  "mhealth": {
+    "url": "https://archive.ics.uci.edu/static/public/319/mhealth+dataset.zip",
+    "license": "CC BY 4.0",
+    "bytes": 75567983,
+    "sha256": "16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0"
+  },
+  "pamap2": {
+    "url": "https://archive.ics.uci.edu/static/public/231/pamap2+physical+activity+monitoring.zip",
+    "license": "CC BY 4.0",
+    "bytes": 688226940,
+    "sha256": "76b3580bd5a804121f507717cb498c66a312ef5c774f4a78ac470e6558add352"
+  },
+  "opportunity": {
+    "url": "https://archive.ics.uci.edu/static/public/226/opportunity+activity+recognition.zip",
+    "license": "CC BY 4.0",
+    "bytes": 306636009,
+    "sha256": "3df913b5e5a987d309596350385087737784c9d4b811389536eb3a9bcaf6f1d0"
+  },
+  "kelmarsh": {
+    "url": "https://zenodo.org/records/16807551/files/Kelmarsh_SCADA_2022_4457.zip",
+    "license": "CC BY 4.0",
+    "bytes": 485620228,
+    "sha256": "c897b1178f1a12e18b1b718c9eada52b58775a1345945265014817be3b2be79b",
+    "md5_published": "b695d2b21cd5a236b2e690e0a43df5ab"
+  },
+  "gpuz": {
+    "url": "https://zenodo.org/records/23474994/files/data_package_v2.0.zip",
+    "license": "CC BY 4.0",
+    "bytes": 19227129,
+    "sha256": "08912b25cf281539910210123a991b8587d695a30858642ce5ecf31b6a8a1646",
+    "md5_published": "7f550972ee26c44a4e504643fc4b56f1"
+  },
+  "bitbrains": {
+    "url": "https://web.archive.org/web/20220401073231id_/http://gwa.ewi.tudelft.nl/fileadmin/pds/trace-archives/grid-workloads-archive/datasets/gwa-t-12/fastStorage.zip",
+    "license": "GWA terms: acknowledge the source in publications",
+    "bytes": 134047207,
+    "sha256": "11313f528a0cbcbe57e63162f8ae5a41a9c7e7c1a79872e294ff3c5bbaa2e671",
+    "note": "original host gwa.ewi.tudelft.nl no longer resolves (15.12.2026); Internet Archive copy of 2022-04-01"
+  }
+}

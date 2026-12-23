@@ -1,0 +1,118 @@
+# PSM, Pooled Server Metrics (eBay, public benchmark), N1 test.csv, timestamps in minutes.
+[csv]
+encoding = "utf-8"
+delimiter = ","
+skip_lines = 0
+trim = false
+trailing_delimiter = false
+
+[time]
+format = "epoch_s"
+
+[missing]
+tokens = [""]
+
+[[columns]]
+name = "timestamp_(min)"
+type = "timestamp"
+
+[[columns]]
+name = "feature_0"
+type = "float64"
+
+[[columns]]
+name = "feature_1"
+type = "float64"
+
+[[columns]]
+name = "feature_2"
+type = "float64"
+
+[[columns]]
+name = "feature_3"
+type = "float64"
+
+[[columns]]
+name = "feature_4"
+type = "float64"
+
+[[columns]]
+name = "feature_5"
+type = "float64"
+
+[[columns]]
+name = "feature_6"
+type = "float64"
+
+[[columns]]
+name = "feature_7"
+type = "float64"
+
+[[columns]]
+name = "feature_8"
+type = "float64"
+
+[[columns]]
+name = "feature_9"
+type = "float64"
+
+[[columns]]
+name = "feature_10"
+type = "float64"
+
+[[columns]]
+name = "feature_11"
+type = "float64"
+
+[[columns]]
+name = "feature_12"
+type = "float64"
+
+[[columns]]
+name = "feature_13"
+type = "float64"
+
+[[columns]]
+name = "feature_14"
+type = "float64"
+
+[[columns]]
+name = "feature_15"
+type = "float64"
+
+[[columns]]
+name = "feature_16"
+type = "float64"
+
+[[columns]]
+name = "feature_17"
+type = "float64"
+
+[[columns]]
+name = "feature_18"
+type = "float64"
+
+[[columns]]
+name = "feature_19"
+type = "float64"
+
+[[columns]]
+name = "feature_20"
+type = "float64"
+
+[[columns]]
+name = "feature_21"
+type = "float64"
+
+[[columns]]
+name = "feature_22"
+type = "float64"
+
+[[columns]]
+name = "feature_23"
+type = "float64"
+
+[[columns]]
+name = "feature_24"
+type = "float64"
+

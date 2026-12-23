@@ -1,0 +1,89 @@
+{
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "numpy": "2.3.4",
+ "block": 256,
+ "stage": "done",
+ "decode_u": {
+  "stdout": "",
+  "cpu_s": 0.456
+ },
+ "encode": {
+  "stdout": "{\"bytes\": 51306381, \"wall_s\": 54.1604, \"cpu_s\": 54.1259, \"values\": 21954560, \"plan_dropped\": 0}",
+  "cpu_s": 54.281
+ },
+ "decode_c256": {
+  "stdout": "",
+  "cpu_s": 0.525
+ },
+ "c256": {
+  "file": "C256.tcz",
+  "bytes": 51306381,
+  "sha256": "203b2303b193046026ec27f36b23e6da589ac6ecaa866918c8214c8e5bc65ccd",
+  "binary_sha256": "34b83cdbbd8407349d0cf9049f0499a9387ed89b9115e229ad6c299c474632dc",
+  "source": "U.tcz 69957c86163252bfe54c523f552d7c97c99a4d38a08c2147dd108b9c1b92a653",
+  "test_tczd_sha256": "62c426081b1d4552a394322509f29803000bdce3c5cdb13192ef6b611a13aad7",
+  "command": "tcz encode test.tczd C256.tcz --block-rows 256 --level 19",
+  "rust_roundtrip": true
+ },
+ "header_bytes": 2225,
+ "grids_differ_from_u": 14,
+ "parse_cpu_s": 8.13,
+ "blocks": 256,
+ "records": 139520,
+ "winners": {
+  "Zstd": 42654,
+  "Pcodec": 30384,
+  "Rice": 6059,
+  "FLOAT_VIEW": 20605,
+  "CONST": 39818
+ },
+ "small_records_le_39": 3090,
+ "selfcheck_c256": {
+  "rice_records_checked": 6059
+ },
+ "selfcheck_u": {
+  "rice_records_checked": 101
+ },
+ "file_bytes": 51306381,
+ "variants": {
+  "L": {
+   "record_gain": 0,
+   "block_length_gain": 0,
+   "total": 0,
+   "pct": 0.0,
+   "records_changed": 0
+  },
+  "S": {
+   "record_gain": 0,
+   "block_length_gain": 0,
+   "total": 0,
+   "pct": 0.0,
+   "records_changed": 0
+  },
+  "P": {
+   "record_gain": 0,
+   "block_length_gain": 0,
+   "total": 0,
+   "pct": 0.0,
+   "records_changed": 0
+  }
+ },
+ "near_power_of_two_groups": 531622,
+ "transitions": {},
+ "equal_size_switches_under_old_priority": {},
+ "small_gains": {
+  "records_1_2B": 0,
+  "bytes_1_2B": 0
+ },
+ "gain_quantiles": [],
+ "columns_with_gain": 0,
+ "top_columns": [],
+ "gain_by_channel_kind": {},
+ "top_records": [],
+ "analyse_cpu_s": 7.04,
+ "ok": true,
+ "cpu_s": 76.67,
+ "wall_s": 76.64,
+ "peak_rss_self_bytes": 1027661824,
+ "peak_rss_children_bytes": 857157632
+}

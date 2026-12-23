@@ -1,0 +1,72 @@
+{
+ "regression_395": {
+  "changed_bytes": [
+   8817,
+   11707,
+   14925
+  ],
+  "flipped_trial": 395,
+  "cases_before": 1052,
+  "file_bytes": 43207,
+  "frozen_pool_decode": "different",
+  "rust_tczp": "error",
+  "python_tczp": "error",
+  "tczp2_with_recomputed_checksums": {
+   "rust": "error",
+   "python": "error"
+  }
+ },
+ "with block checksums": {
+  "file_bytes": 43264,
+  "cases": 1553,
+  "outcomes": {
+   "block checksum or last byte: rust error; python error": 12,
+   "block length: rust error; python error": 24,
+   "block of another file: rust error; python error": 12,
+   "channel flags+crc: rust different; python different": 2,
+   "channel flags+crc: rust error; python error": 142,
+   "checksum flag flipped+crc: rust exact; python exact": 1,
+   "checksum flag flipped: rust error; python error": 1,
+   "class table+crc: rust error; python error": 5,
+   "class table+crc: rust exact; python exact": 10,
+   "class table: rust error; python error": 15,
+   "dropped block: rust error; python error": 12,
+   "extra block at the end: rust error; python error": 12,
+   "flipped: rust error; python error": 500,
+   "header byte: rust error; python error": 83,
+   "options+crc: rust error; python error": 15,
+   "pool flag+crc: rust error; python error": 96,
+   "repeated block: rust error; python error": 12,
+   "swapped neighbours: rust error; python error": 11,
+   "trailing byte: rust error; python error": 1,
+   "truncated: rust error; python error": 587
+  }
+ },
+ "without block checksums": {
+  "file_bytes": 43216,
+  "cases": 1553,
+  "outcomes": {
+   "block checksum or last byte: rust error; python error": 12,
+   "block length: rust error; python error": 24,
+   "block of another file: rust different; python different": 12,
+   "channel flags+crc: rust error; python error": 144,
+   "checksum flag flipped+crc: rust exact; python exact": 1,
+   "checksum flag flipped: rust error; python error": 1,
+   "class table+crc: rust error; python error": 5,
+   "class table+crc: rust exact; python exact": 10,
+   "class table: rust error; python error": 15,
+   "dropped block: rust error; python error": 12,
+   "extra block at the end: rust error; python error": 12,
+   "flipped: rust different; python different": 379,
+   "flipped: rust error; python error": 121,
+   "header byte: rust error; python error": 83,
+   "options+crc: rust error; python error": 15,
+   "pool flag+crc: rust error; python error": 96,
+   "repeated block: rust error; python error": 12,
+   "swapped neighbours: rust different; python different": 10,
+   "swapped neighbours: rust error; python error": 1,
+   "trailing byte: rust error; python error": 1,
+   "truncated: rust error; python error": 587
+  }
+ }
+}

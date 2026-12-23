@@ -1,0 +1,35 @@
+{
+ "input_sha256": "62c426081b1d4552a394322509f29803000bdce3c5cdb13192ef6b611a13aad7",
+ "archives": [
+  {
+   "who": "tcz",
+   "sha256": "97e12577b06e7a7d4a6ddb0a5b6f311d5bd1d77edffabf510de7fb4b88e74b6d",
+   "bytes": 36161501,
+   "runs": 5,
+   "decoded_equal": true
+  },
+  {
+   "who": "tcz",
+   "sha256": "bc7b16454340952f583908b1ce51b63492018df627907c865fada676c896f0ca",
+   "bytes": 36161402,
+   "runs": 7,
+   "decoded_equal": true
+  },
+  {
+   "who": "tczp",
+   "sha256": "f159dd2421361cc6236d25f11bbff519210d194d4e67c813d81b5bb46fa1d1b9",
+   "bytes": 35628657,
+   "runs": 4,
+   "decoded_equal": true
+  },
+  {
+   "who": "tczp",
+   "sha256": "bb6bf89838d2da2c173b85cc3bcbeb3767df79a2b0ad360b6cb03055330c846b",
+   "bytes": 35628558,
+   "runs": 8,
+   "decoded_equal": true
+  }
+ ]
+}
+
+[exited with code 0]

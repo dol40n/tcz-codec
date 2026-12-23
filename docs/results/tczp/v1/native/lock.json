@@ -1,0 +1,20 @@
+{
+ "base": "tcz-bench/goal3/code11/rust/target/release/tcz",
+ "base_sha256": "34b83cdbbd8407349d0cf9049f0499a9387ed89b9115e229ad6c299c474632dc",
+ "cand": "tcz-bench/goal3/code11/tczp/target/release/tczp",
+ "cand_sha256": "f1e5007c5f7044ad11e5b0a1c24cf50c4feb91405d4fdf27e319d51299896430",
+ "cand_args": [],
+ "repeat": 5,
+ "metric": "cpu_s",
+ "blocks": [
+  64,
+  256,
+  1024,
+  4096
+ ],
+ "levels": [
+  3,
+  19
+ ],
+ "own_decoder": true
+}

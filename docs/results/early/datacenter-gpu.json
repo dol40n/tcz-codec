@@ -1,0 +1,3471 @@
+{
+ "sources": {
+  "dc_frontier": "Frontier HPC & Facility Data (figshare 24391240), https://ndownloader.figshare.com/files/47812750",
+  "dc_aau_kpi": "AAU small data centre, https://zenodo.org/records/22797095 (AAU.tar.xz)",
+  "dc_ocp_servers": "HEATWISE OCP servers, https://zenodo.org/records/23237930",
+  "dc_marconi_rack": "Marconi A2 node power, first 64 nodes, https://zenodo.org/records/10050368",
+  "dc_aau_room": "AAU temperature and power use, first 300k rows, https://zenodo.org/records/19398358",
+  "gpu_h100_llm": "8xH100 node, LLM training: https://ndownloader.figshare.com/files/62953543 (High-resolution AI Data Center Training Workloads, figshare 31654879)",
+  "gpu_h100_diffusion": "8xH100 node, diffusion training: https://ndownloader.figshare.com/files/62953543 (High-resolution AI Data Center Training Workloads, figshare 31654879)",
+  "gpu_b200_llm": "8xB200 node, LLM training: https://ndownloader.figshare.com/files/62953543 (High-resolution AI Data Center Training Workloads, figshare 31654879)",
+  "gpu_b200_diffusion": "8xB200 node, diffusion training: https://ndownloader.figshare.com/files/62953543 (High-resolution AI Data Center Training Workloads, figshare 31654879)",
+  "gpu_rtx3060_workstation": "Single machine with RTX 3060, 296 sensors: https://ndownloader.figshare.com/files/62953543 (High-resolution AI Data Center Training Workloads, figshare 31654879)",
+  "srv_cloud_hosts": "Cloud hosts, 16 hosts, https://zenodo.org/records/10069402 (dataset2_combined.csv)"
+ },
+ "results": {
+  "dc_frontier": {
+   "columns": [
+    "SubLoop1-Coolant Return Temp",
+    "SubLoop1-Coolant FLow",
+    "SubLoop2-Coolant Return Temp",
+    "SubLoop2-Coolant FLow",
+    "SubLoop3-Coolant Return Temp",
+    "SubLoop3-Coolant FLow",
+    "Overall-average Coolant Return Temp",
+    "Overall Coolant Supply Temp",
+    "Overall Coolant FLow",
+    "SubLoop1_WasteHeat",
+    "SubLoop2_WasteHeat",
+    "SubLoop3_WasteHeat",
+    "Overall_WasteHeat",
+    "Frontier Compute Power",
+    "Frontier Facility accessory Power",
+    "Frontier Total Power",
+    "Power Usage Effectiveness"
+   ],
+   "train_rows": 2048,
+   "test_rows": 47699,
+   "nan_values": 0,
+   "plan": {
+    "Overall_WasteHeat": [
+     "linear",
+     [
+      "SubLoop2_WasteHeat",
+      "SubLoop1_WasteHeat",
+      "SubLoop3_WasteHeat"
+     ]
+    ],
+    "Power Usage Effectiveness": [
+     "a/b",
+     [
+      "Frontier Total Power",
+      "Frontier Compute Power"
+     ]
+    ],
+    "Frontier Total Power": [
+     "linear",
+     [
+      "Frontier Compute Power",
+      "Frontier Facility accessory Power"
+     ]
+    ],
+    "Overall Coolant FLow": [
+     "linear",
+     [
+      "SubLoop3-Coolant FLow",
+      "SubLoop1-Coolant FLow",
+      "SubLoop2-Coolant FLow"
+     ]
+    ],
+    "Overall-average Coolant Return Temp": [
+     "linear",
+     [
+      "SubLoop2-Coolant Return Temp",
+      "SubLoop3-Coolant Return Temp",
+      "SubLoop1-Coolant Return Temp",
+      "Overall Coolant Supply Temp"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 2997328,
+     "pcodec_raw_float64": 2614924,
+     "zstd19_normalised": 2389555,
+     "zstd19_normalised_step": 2371666,
+     "zstd19_linear": 2068042,
+     "zstd19_formulas": 2068034,
+     "pcodec_normalised": 1848136,
+     "pcodec_normalised_step": 1831830,
+     "pcodec_linear": 1636544,
+     "pcodec_formulas": 1636536,
+     "mixed_backends_normalised_step": 1807359,
+     "mixed_backends_linear": 1612213,
+     "tcz_full": 1612205,
+     "best_without_prediction": 1807359,
+     "tcz_vs_best_without_prediction_pct": -10.8,
+     "test_rows": 47699
+    },
+    "256": {
+     "zstd19_raw_float64": 3645310,
+     "pcodec_raw_float64": 2774632,
+     "zstd19_normalised": 2727216,
+     "zstd19_normalised_step": 2691907,
+     "zstd19_linear": 2371303,
+     "zstd19_formulas": 2371295,
+     "pcodec_normalised": 2341350,
+     "pcodec_normalised_step": 2313624,
+     "pcodec_linear": 2092474,
+     "pcodec_formulas": 2092466,
+     "mixed_backends_normalised_step": 2188018,
+     "mixed_backends_linear": 1962738,
+     "tcz_full": 1962730,
+     "best_without_prediction": 2188018,
+     "tcz_vs_best_without_prediction_pct": -10.3,
+     "test_rows": 47699
+    }
+   },
+   "overfit": {
+    "train_plan": 1612205,
+    "plan_learned_mid_test": 1678817,
+    "no_plan": 1807359,
+    "train_plan_vs_mid_plan_pct": -3.97
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 147,
+     "plan": 95,
+     "checksum": 0,
+     "payload": 1610691,
+     "block_framing": 1272,
+     "total": 1612205
+    },
+    "with_crc32": {
+     "header": 147,
+     "plan": 95,
+     "checksum": 52,
+     "payload": 1610691,
+     "block_framing": 1272,
+     "total": 1612257
+    }
+   },
+   "seconds": 81.3
+  },
+  "dc_aau_kpi": {
+   "columns": [
+    "Inlet Temp Avg",
+    "Outlet Avg Temp",
+    "Cooling Supply Average",
+    "Cooling Return Average",
+    "P_IT",
+    "P_DC",
+    "RCI_HI",
+    "RCI_LO",
+    "RTI",
+    "RHI",
+    "RI",
+    "PUE",
+    "CoP"
+   ],
+   "train_rows": 2048,
+   "test_rows": 9472,
+   "nan_values": 0,
+   "plan": {
+    "RCI_LO": [
+     "linear",
+     [
+      "Inlet Temp Avg"
+     ]
+    ],
+    "Cooling Supply Average": [
+     "sqrt(a2+b2)",
+     [
+      "Inlet Temp Avg",
+      "P_IT"
+     ]
+    ],
+    "Cooling Return Average": [
+     "sqrt(a2+b2)",
+     [
+      "Outlet Avg Temp",
+      "Cooling Supply Average"
+     ]
+    ],
+    "PUE": [
+     "linear",
+     [
+      "P_IT",
+      "P_DC"
+     ]
+    ],
+    "CoP": [
+     "linear",
+     [
+      "P_IT",
+      "P_DC"
+     ]
+    ],
+    "RCI_HI": [
+     "linear",
+     [
+      "RCI_LO"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 473605,
+     "pcodec_raw_float64": 413588,
+     "zstd19_normalised": 385291,
+     "zstd19_normalised_step": 374436,
+     "zstd19_linear": 372002,
+     "zstd19_formulas": 372002,
+     "pcodec_normalised": 377698,
+     "pcodec_normalised_step": 369180,
+     "pcodec_linear": 367135,
+     "pcodec_formulas": 367135,
+     "mixed_backends_normalised_step": 347431,
+     "mixed_backends_linear": 344747,
+     "tcz_full": 344747,
+     "best_without_prediction": 347431,
+     "tcz_vs_best_without_prediction_pct": -0.77,
+     "test_rows": 9472
+    },
+    "256": {
+     "zstd19_raw_float64": 566931,
+     "pcodec_raw_float64": 395223,
+     "zstd19_normalised": 480736,
+     "zstd19_normalised_step": 419734,
+     "zstd19_linear": 416628,
+     "zstd19_formulas": 416628,
+     "pcodec_normalised": 392805,
+     "pcodec_normalised_step": 383928,
+     "pcodec_linear": 381232,
+     "pcodec_formulas": 381232,
+     "mixed_backends_normalised_step": 367619,
+     "mixed_backends_linear": 364701,
+     "tcz_full": 364701,
+     "best_without_prediction": 367619,
+     "tcz_vs_best_without_prediction_pct": -0.79,
+     "test_rows": 9472
+    }
+   },
+   "overfit": {
+    "train_plan": 344747,
+    "plan_learned_mid_test": 341851,
+    "no_plan": 347431,
+    "train_plan_vs_mid_plan_pct": 0.85
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 70,
+     "plan": 101,
+     "checksum": 0,
+     "payload": 344380,
+     "block_framing": 196,
+     "total": 344747
+    },
+    "with_crc32": {
+     "header": 70,
+     "plan": 101,
+     "checksum": 16,
+     "payload": 344380,
+     "block_framing": 196,
+     "total": 344763
+    }
+   },
+   "seconds": 19.5
+  },
+  "dc_ocp_servers": {
+   "columns": [
+    "case_id",
+    "total_server_power_W",
+    "total_cpu_power_W",
+    "cpu_power_W__srv1_cpu1",
+    "cpu_power_W__srv1_cpu2",
+    "cpu_power_W__srv2_cpu1",
+    "cpu_power_W__srv2_cpu2",
+    "cpu_power_W__srv3_cpu1",
+    "cpu_power_W__srv3_cpu2",
+    "cpu_power_W__srv4_cpu1",
+    "cpu_power_W__srv4_cpu2",
+    "cpu_power_W__srv5_cpu1",
+    "cpu_power_W__srv5_cpu2",
+    "cpu_power_W__srv6_cpu1",
+    "cpu_power_W__srv6_cpu2",
+    "cpu_power_W__srv7_cpu1",
+    "cpu_power_W__srv7_cpu2",
+    "cpu_power_W__srv8_cpu1",
+    "cpu_power_W__srv8_cpu2",
+    "cpu_power_W__srv9_cpu1",
+    "cpu_power_W__srv9_cpu2",
+    "cpu_utilisation_pct__srv1",
+    "cpu_utilisation_pct__srv2",
+    "cpu_utilisation_pct__srv3",
+    "cpu_utilisation_pct__srv4",
+    "cpu_utilisation_pct__srv5",
+    "cpu_utilisation_pct__srv6",
+    "cpu_utilisation_pct__srv7",
+    "cpu_utilisation_pct__srv8",
+    "cpu_utilisation_pct__srv9",
+    "cpu_utilisation_pct__mean",
+    "tunnel_temp_before_fan_C",
+    "tunnel_temp_after_cooler_C",
+    "server_inlet_air_temp_tunnel_C",
+    "inlet_temp_setpoint_C",
+    "onewire_temp_after_servers__mean",
+    "onewire_temp_after_servers__probe1",
+    "onewire_temp_after_servers__probe2",
+    "onewire_temp_after_servers__probe3",
+    "onewire_temp_after_servers__probe4",
+    "onewire_temp_after_servers__probe5",
+    "onewire_temp_after_servers__probe6",
+    "onewire_temp_after_servers__probe7",
+    "onewire_temp_after_servers__probe8",
+    "cpu_temp_C__mean",
+    "cpu_temp_C__srv1_cpu1",
+    "cpu_temp_C__srv2_cpu1",
+    "cpu_temp_C__srv3_cpu1",
+    "cpu_temp_C__srv4_cpu1",
+    "cpu_temp_C__srv5_cpu1",
+    "cpu_temp_C__srv6_cpu1",
+    "cpu_temp_C__srv7_cpu1",
+    "cpu_temp_C__srv8_cpu1",
+    "cpu_temp_C__srv9_cpu1",
+    "cpu_temp_C__srv1_cpu2",
+    "cpu_temp_C__srv2_cpu2",
+    "cpu_temp_C__srv3_cpu2",
+    "cpu_temp_C__srv4_cpu2",
+    "cpu_temp_C__srv5_cpu2",
+    "cpu_temp_C__srv6_cpu2",
+    "cpu_temp_C__srv7_cpu2",
+    "cpu_temp_C__srv8_cpu2",
+    "cpu_temp_C__srv9_cpu2",
+    "server_inlet_temp_C__mean",
+    "server_inlet_temp_C__srv1",
+    "server_inlet_temp_C__srv2",
+    "server_inlet_temp_C__srv3",
+    "server_inlet_temp_C__srv4",
+    "server_inlet_temp_C__srv5",
+    "server_inlet_temp_C__srv6",
+    "server_inlet_temp_C__srv7",
+    "server_inlet_temp_C__srv8",
+    "server_inlet_temp_C__srv9",
+    "server_outlet_temp_C__mean",
+    "server_outlet_temp_C__srv1",
+    "server_outlet_temp_C__srv2",
+    "server_outlet_temp_C__srv3",
+    "server_outlet_temp_C__srv4",
+    "server_outlet_temp_C__srv5",
+    "server_outlet_temp_C__srv6",
+    "server_outlet_temp_C__srv7",
+    "server_outlet_temp_C__srv8",
+    "server_outlet_temp_C__srv9",
+    "dimm_temp_C__mean",
+    "dimm_temp_C__srv1_sensor1",
+    "dimm_temp_C__srv1_sensor2",
+    "dimm_temp_C__srv1_sensor3",
+    "dimm_temp_C__srv1_sensor4",
+    "dimm_temp_C__srv2_sensor1",
+    "dimm_temp_C__srv2_sensor2",
+    "dimm_temp_C__srv2_sensor3",
+    "dimm_temp_C__srv2_sensor4",
+    "dimm_temp_C__srv3_sensor1",
+    "dimm_temp_C__srv3_sensor2",
+    "dimm_temp_C__srv3_sensor3",
+    "dimm_temp_C__srv3_sensor4",
+    "dimm_temp_C__srv4_sensor1",
+    "dimm_temp_C__srv4_sensor2",
+    "dimm_temp_C__srv4_sensor3",
+    "dimm_temp_C__srv4_sensor4",
+    "dimm_temp_C__srv5_sensor1",
+    "dimm_temp_C__srv5_sensor2",
+    "dimm_temp_C__srv5_sensor3",
+    "dimm_temp_C__srv5_sensor4",
+    "dimm_temp_C__srv6_sensor1",
+    "dimm_temp_C__srv6_sensor2",
+    "dimm_temp_C__srv6_sensor3",
+    "dimm_temp_C__srv6_sensor4",
+    "dimm_temp_C__srv7_sensor1",
+    "dimm_temp_C__srv7_sensor2",
+    "dimm_temp_C__srv7_sensor3",
+    "dimm_temp_C__srv7_sensor4",
+    "dimm_temp_C__srv8_sensor1",
+    "dimm_temp_C__srv8_sensor2",
+    "dimm_temp_C__srv8_sensor3",
+    "dimm_temp_C__srv8_sensor4",
+    "dimm_temp_C__srv9_sensor1",
+    "dimm_temp_C__srv9_sensor2",
+    "dimm_temp_C__srv9_sensor3",
+    "dimm_temp_C__srv9_sensor4",
+    "pch_temp_C__mean",
+    "pch_temp_C__srv1",
+    "pch_temp_C__srv2",
+    "pch_temp_C__srv3",
+    "pch_temp_C__srv4",
+    "pch_temp_C__srv5",
+    "pch_temp_C__srv6",
+    "pch_temp_C__srv7",
+    "pch_temp_C__srv8",
+    "pch_temp_C__srv9",
+    "server_fan_speed_rpm__mean",
+    "server_fan_speed_rpm__srv1_fan1",
+    "server_fan_speed_rpm__srv1_fan2",
+    "server_fan_speed_rpm__srv2_fan1",
+    "server_fan_speed_rpm__srv2_fan2",
+    "server_fan_speed_rpm__srv3_fan1",
+    "server_fan_speed_rpm__srv3_fan2",
+    "server_fan_speed_rpm__srv4_fan1",
+    "server_fan_speed_rpm__srv4_fan2",
+    "server_fan_speed_rpm__srv5_fan1",
+    "server_fan_speed_rpm__srv5_fan2",
+    "server_fan_speed_rpm__srv6_fan1",
+    "server_fan_speed_rpm__srv6_fan2",
+    "server_fan_speed_rpm__srv7_fan1",
+    "server_fan_speed_rpm__srv7_fan2",
+    "server_fan_speed_rpm__srv8_fan1",
+    "server_fan_speed_rpm__srv8_fan2",
+    "server_fan_speed_rpm__srv9_fan1",
+    "server_fan_speed_rpm__srv9_fan2",
+    "tunnel_diff_pressure_WT3_SA3_Pa",
+    "tunnel_pressure_WT3_SA7_Pa",
+    "tunnel_pressure_WT3_SA8_Pa",
+    "tunnel_airflow_m3_h",
+    "tunnel_relative_humidity_fraction",
+    "tunnel_fan_setpoint_fraction",
+    "tunnel_fan_power_raw",
+    "calc_deltaT_servers_K",
+    "calc_mdot_cp_W_per_K",
+    "calc_air_heat_server_side_W",
+    "calc_temp_before_fan_C",
+    "calc_temp_after_cooler_C",
+    "calc_air_heat_cooling_side_W",
+    "calc_air_heat_difference_W",
+    "cpu_freq_Hz__mean",
+    "cpu_freq_Hz__srv1_cpu1_mean",
+    "cpu_freq_Hz__srv1_cpu1_max",
+    "cpu_freq_Hz__srv1_cpu1_min",
+    "cpu_freq_Hz__srv2_cpu1_mean",
+    "cpu_freq_Hz__srv2_cpu1_max",
+    "cpu_freq_Hz__srv2_cpu1_min",
+    "cpu_freq_Hz__srv3_cpu1_mean",
+    "cpu_freq_Hz__srv3_cpu1_max",
+    "cpu_freq_Hz__srv3_cpu1_min",
+    "cpu_freq_Hz__srv4_cpu1_mean",
+    "cpu_freq_Hz__srv4_cpu1_max",
+    "cpu_freq_Hz__srv4_cpu1_min",
+    "cpu_freq_Hz__srv5_cpu1_mean",
+    "cpu_freq_Hz__srv5_cpu1_max",
+    "cpu_freq_Hz__srv5_cpu1_min",
+    "cpu_freq_Hz__srv6_cpu1_mean",
+    "cpu_freq_Hz__srv6_cpu1_max",
+    "cpu_freq_Hz__srv6_cpu1_min",
+    "cpu_freq_Hz__srv7_cpu1_mean",
+    "cpu_freq_Hz__srv7_cpu1_max",
+    "cpu_freq_Hz__srv7_cpu1_min",
+    "cpu_freq_Hz__srv8_cpu1_mean",
+    "cpu_freq_Hz__srv8_cpu1_max",
+    "cpu_freq_Hz__srv8_cpu1_min",
+    "cpu_freq_Hz__srv9_cpu1_mean",
+    "cpu_freq_Hz__srv9_cpu1_max",
+    "cpu_freq_Hz__srv9_cpu1_min",
+    "cpu_freq_Hz__srv1_cpu2_mean",
+    "cpu_freq_Hz__srv1_cpu2_max",
+    "cpu_freq_Hz__srv1_cpu2_min",
+    "cpu_freq_Hz__srv2_cpu2_mean",
+    "cpu_freq_Hz__srv2_cpu2_max",
+    "cpu_freq_Hz__srv2_cpu2_min",
+    "cpu_freq_Hz__srv3_cpu2_mean",
+    "cpu_freq_Hz__srv3_cpu2_max",
+    "cpu_freq_Hz__srv3_cpu2_min",
+    "cpu_freq_Hz__srv4_cpu2_mean",
+    "cpu_freq_Hz__srv4_cpu2_max",
+    "cpu_freq_Hz__srv4_cpu2_min",
+    "cpu_freq_Hz__srv5_cpu2_mean",
+    "cpu_freq_Hz__srv5_cpu2_max",
+    "cpu_freq_Hz__srv5_cpu2_min",
+    "cpu_freq_Hz__srv6_cpu2_mean",
+    "cpu_freq_Hz__srv6_cpu2_max",
+    "cpu_freq_Hz__srv6_cpu2_min",
+    "cpu_freq_Hz__srv7_cpu2_mean",
+    "cpu_freq_Hz__srv7_cpu2_max",
+    "cpu_freq_Hz__srv7_cpu2_min",
+    "cpu_freq_Hz__srv8_cpu2_mean",
+    "cpu_freq_Hz__srv8_cpu2_max",
+    "cpu_freq_Hz__srv8_cpu2_min",
+    "cpu_freq_Hz__srv9_cpu2_mean",
+    "cpu_freq_Hz__srv9_cpu2_max",
+    "cpu_freq_Hz__srv9_cpu2_min"
+   ],
+   "train_rows": 333,
+   "test_rows": 1000,
+   "nan_values": 325,
+   "plan": {
+    "calc_air_heat_cooling_side_W": [
+     "linear",
+     [
+      "tunnel_temp_before_fan_C",
+      "calc_air_heat_server_side_W",
+      "calc_air_heat_difference_W"
+     ]
+    ],
+    "tunnel_temp_before_fan_C": [
+     "sqrt(a2+b2)",
+     [
+      "calc_temp_before_fan_C",
+      "server_inlet_temp_C__srv5"
+     ]
+    ],
+    "tunnel_temp_after_cooler_C": [
+     "sqrt(a2+b2)",
+     [
+      "calc_temp_after_cooler_C",
+      "inlet_temp_setpoint_C"
+     ]
+    ],
+    "tunnel_airflow_m3_h": [
+     "sqrt(a2+b2)",
+     [
+      "calc_mdot_cp_W_per_K",
+      "tunnel_fan_setpoint_fraction"
+     ]
+    ],
+    "onewire_temp_after_servers__mean": [
+     "linear",
+     [
+      "onewire_temp_after_servers__probe5",
+      "onewire_temp_after_servers__probe2",
+      "onewire_temp_after_servers__probe8"
+     ]
+    ],
+    "calc_deltaT_servers_K": [
+     "linear",
+     [
+      "server_outlet_temp_C__srv8",
+      "tunnel_temp_after_cooler_C",
+      "onewire_temp_after_servers__probe5",
+      "server_inlet_air_temp_tunnel_C"
+     ]
+    ],
+    "server_outlet_temp_C__mean": [
+     "linear",
+     [
+      "server_outlet_temp_C__srv6",
+      "server_outlet_temp_C__srv1",
+      "server_outlet_temp_C__srv9",
+      "server_outlet_temp_C__srv5"
+     ]
+    ],
+    "onewire_temp_after_servers__probe7": [
+     "sqrt(a2+b2)",
+     [
+      "onewire_temp_after_servers__mean",
+      "onewire_temp_after_servers__probe5"
+     ]
+    ],
+    "onewire_temp_after_servers__probe1": [
+     "sqrt(a2+b2)",
+     [
+      "onewire_temp_after_servers__probe3",
+      "onewire_temp_after_servers__mean"
+     ]
+    ],
+    "calc_air_heat_server_side_W": [
+     "linear",
+     [
+      "onewire_temp_after_servers__mean"
+     ]
+    ],
+    "server_inlet_temp_C__srv6": [
+     "linear",
+     [
+      "server_inlet_temp_C__mean",
+      "server_inlet_temp_C__srv8",
+      "server_inlet_temp_C__srv4",
+      "server_inlet_temp_C__srv9"
+     ]
+    ],
+    "onewire_temp_after_servers__probe4": [
+     "linear",
+     [
+      "onewire_temp_after_servers__mean"
+     ]
+    ],
+    "calc_air_heat_difference_W": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv4_cpu1_min",
+      "calc_deltaT_servers_K",
+      "tunnel_temp_before_fan_C",
+      "tunnel_temp_after_cooler_C"
+     ]
+    ],
+    "pch_temp_C__mean": [
+     "linear",
+     [
+      "pch_temp_C__srv4",
+      "pch_temp_C__srv7",
+      "pch_temp_C__srv2",
+      "pch_temp_C__srv6"
+     ]
+    ],
+    "onewire_temp_after_servers__probe6": [
+     "linear",
+     [
+      "onewire_temp_after_servers__probe7",
+      "onewire_temp_after_servers__mean",
+      "onewire_temp_after_servers__probe8"
+     ]
+    ],
+    "server_inlet_temp_C__srv5": [
+     "sqrt(a2+b2)",
+     [
+      "server_inlet_temp_C__mean",
+      "server_inlet_temp_C__srv2"
+     ]
+    ],
+    "cpu_power_W__srv6_cpu2": [
+     "linear",
+     [
+      "total_cpu_power_W",
+      "cpu_power_W__srv4_cpu1",
+      "cpu_utilisation_pct__srv6"
+     ]
+    ],
+    "onewire_temp_after_servers__probe3": [
+     "sqrt(a2+b2)",
+     [
+      "onewire_temp_after_servers__mean",
+      "onewire_temp_after_servers__probe6"
+     ]
+    ],
+    "server_inlet_temp_C__mean": [
+     "linear",
+     [
+      "server_inlet_temp_C__srv3",
+      "server_inlet_temp_C__srv2",
+      "server_inlet_temp_C__srv7"
+     ]
+    ],
+    "cpu_power_W__srv6_cpu1": [
+     "linear",
+     [
+      "cpu_power_W__srv3_cpu1",
+      "cpu_power_W__srv5_cpu1",
+      "cpu_power_W__srv7_cpu1"
+     ]
+    ],
+    "cpu_power_W__srv3_cpu2": [
+     "linear",
+     [
+      "cpu_power_W__srv9_cpu2",
+      "cpu_power_W__srv8_cpu2",
+      "cpu_power_W__srv1_cpu2",
+      "cpu_power_W__srv7_cpu2"
+     ]
+    ],
+    "pch_temp_C__srv5": [
+     "linear",
+     [
+      "pch_temp_C__mean",
+      "pch_temp_C__srv7",
+      "pch_temp_C__srv1",
+      "pch_temp_C__srv8"
+     ]
+    ],
+    "cpu_power_W__srv1_cpu1": [
+     "linear",
+     [
+      "cpu_power_W__srv3_cpu1",
+      "cpu_utilisation_pct__srv9",
+      "cpu_power_W__srv2_cpu2",
+      "cpu_utilisation_pct__srv6"
+     ]
+    ],
+    "cpu_power_W__srv9_cpu2": [
+     "linear",
+     [
+      "total_cpu_power_W",
+      "cpu_freq_Hz__srv8_cpu2_mean",
+      "total_server_power_W"
+     ]
+    ],
+    "cpu_temp_C__srv1_cpu2": [
+     "linear",
+     [
+      "cpu_temp_C__srv4_cpu2",
+      "cpu_temp_C__srv3_cpu2",
+      "cpu_temp_C__srv8_cpu2"
+     ]
+    ],
+    "cpu_power_W__srv4_cpu1": [
+     "linear",
+     [
+      "cpu_power_W__srv3_cpu1",
+      "cpu_power_W__srv5_cpu1",
+      "cpu_power_W__srv8_cpu1"
+     ]
+    ],
+    "dimm_temp_C__srv9_sensor2": [
+     "linear",
+     [
+      "dimm_temp_C__srv9_sensor1",
+      "dimm_temp_C__srv8_sensor1",
+      "dimm_temp_C__srv8_sensor2"
+     ]
+    ],
+    "server_fan_speed_rpm__mean": [
+     "linear",
+     [
+      "pch_temp_C__srv9",
+      "server_fan_speed_rpm__srv6_fan1",
+      "server_fan_speed_rpm__srv7_fan2",
+      "server_fan_speed_rpm__srv1_fan2"
+     ]
+    ],
+    "cpu_power_W__srv5_cpu2": [
+     "linear",
+     [
+      "cpu_temp_C__srv8_cpu2",
+      "dimm_temp_C__srv9_sensor4",
+      "total_cpu_power_W",
+      "cpu_temp_C__srv5_cpu1"
+     ]
+    ],
+    "cpu_freq_Hz__srv1_cpu2_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv5_cpu2_mean",
+      "cpu_freq_Hz__srv7_cpu2_mean",
+      "cpu_freq_Hz__srv8_cpu2_mean",
+      "total_server_power_W"
+     ]
+    ],
+    "total_server_power_W": [
+     "linear",
+     [
+      "total_cpu_power_W",
+      "cpu_temp_C__srv7_cpu2",
+      "tunnel_relative_humidity_fraction",
+      "dimm_temp_C__srv7_sensor1"
+     ]
+    ],
+    "dimm_temp_C__srv7_sensor1": [
+     "linear",
+     [
+      "dimm_temp_C__srv7_sensor2",
+      "dimm_temp_C__mean"
+     ]
+    ],
+    "dimm_temp_C__srv1_sensor2": [
+     "linear",
+     [
+      "dimm_temp_C__srv1_sensor1",
+      "dimm_temp_C__srv4_sensor1",
+      "dimm_temp_C__srv6_sensor1"
+     ]
+    ],
+    "cpu_temp_C__srv8_cpu1": [
+     "linear",
+     [
+      "cpu_temp_C__srv3_cpu1",
+      "cpu_temp_C__mean",
+      "cpu_temp_C__srv7_cpu1",
+      "cpu_freq_Hz__srv8_cpu2_mean"
+     ]
+    ],
+    "dimm_temp_C__srv8_sensor1": [
+     "linear",
+     [
+      "dimm_temp_C__srv8_sensor2",
+      "dimm_temp_C__mean",
+      "dimm_temp_C__srv4_sensor1"
+     ]
+    ],
+    "dimm_temp_C__srv3_sensor2": [
+     "linear",
+     [
+      "dimm_temp_C__srv3_sensor1",
+      "dimm_temp_C__srv6_sensor2",
+      "dimm_temp_C__srv6_sensor1"
+     ]
+    ],
+    "dimm_temp_C__srv4_sensor3": [
+     "linear",
+     [
+      "dimm_temp_C__srv7_sensor3",
+      "dimm_temp_C__srv7_sensor4"
+     ]
+    ],
+    "dimm_temp_C__srv1_sensor4": [
+     "linear",
+     [
+      "dimm_temp_C__srv1_sensor3",
+      "server_outlet_temp_C__srv8",
+      "dimm_temp_C__srv6_sensor4"
+     ]
+    ],
+    "dimm_temp_C__srv9_sensor4": [
+     "sqrt(a2+b2)",
+     [
+      "dimm_temp_C__srv9_sensor3",
+      "dimm_temp_C__srv9_sensor2"
+     ]
+    ],
+    "tunnel_fan_power_raw": [
+     "linear",
+     [
+      "tunnel_fan_setpoint_fraction",
+      "server_inlet_temp_C__srv9",
+      "calc_mdot_cp_W_per_K",
+      "cpu_temp_C__srv8_cpu2"
+     ]
+    ],
+    "cpu_freq_Hz__srv3_cpu2_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv7_cpu2_mean",
+      "cpu_freq_Hz__srv4_cpu2_mean",
+      "cpu_freq_Hz__srv5_cpu2_mean"
+     ]
+    ],
+    "dimm_temp_C__srv4_sensor4": [
+     "linear",
+     [
+      "dimm_temp_C__srv4_sensor3",
+      "dimm_temp_C__srv5_sensor3",
+      "dimm_temp_C__srv6_sensor4"
+     ]
+    ],
+    "cpu_freq_Hz__srv9_cpu1_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv6_cpu1_mean",
+      "cpu_utilisation_pct__srv2"
+     ]
+    ],
+    "cpu_power_W__srv7_cpu1": [
+     "linear",
+     [
+      "cpu_power_W__srv8_cpu1",
+      "cpu_power_W__srv3_cpu1",
+      "cpu_power_W__srv4_cpu1"
+     ]
+    ],
+    "dimm_temp_C__srv5_sensor3": [
+     "linear",
+     [
+      "dimm_temp_C__srv5_sensor4",
+      "dimm_temp_C__srv6_sensor4",
+      "dimm_temp_C__srv7_sensor3"
+     ]
+    ],
+    "cpu_freq_Hz__srv7_cpu1_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv9_cpu1_mean",
+      "cpu_freq_Hz__srv4_cpu1_mean",
+      "cpu_utilisation_pct__srv9"
+     ]
+    ],
+    "dimm_temp_C__srv5_sensor1": [
+     "sqrt(a2+b2)",
+     [
+      "dimm_temp_C__srv5_sensor2",
+      "dimm_temp_C__srv4_sensor1"
+     ]
+    ],
+    "server_inlet_temp_C__srv4": [
+     "linear",
+     [
+      "server_inlet_temp_C__srv2",
+      "server_inlet_temp_C__srv5",
+      "server_inlet_temp_C__srv1"
+     ]
+    ],
+    "dimm_temp_C__srv2_sensor2": [
+     "linear",
+     [
+      "dimm_temp_C__srv2_sensor1",
+      "dimm_temp_C__srv9_sensor1"
+     ]
+    ],
+    "cpu_freq_Hz__srv5_cpu1_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv8_cpu1_mean",
+      "cpu_freq_Hz__srv7_cpu2_mean",
+      "cpu_utilisation_pct__srv7",
+      "cpu_freq_Hz__srv2_cpu2_mean"
+     ]
+    ],
+    "cpu_freq_Hz__srv8_cpu1_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv4_cpu1_mean",
+      "cpu_utilisation_pct__srv9",
+      "cpu_freq_Hz__srv6_cpu1_mean"
+     ]
+    ],
+    "dimm_temp_C__srv6_sensor4": [
+     "linear",
+     [
+      "dimm_temp_C__srv6_sensor3",
+      "dimm_temp_C__srv7_sensor4",
+      "dimm_temp_C__srv3_sensor4"
+     ]
+    ],
+    "dimm_temp_C__srv7_sensor4": [
+     "linear",
+     [
+      "dimm_temp_C__srv7_sensor3",
+      "calc_deltaT_servers_K",
+      "cpu_temp_C__srv3_cpu2"
+     ]
+    ],
+    "cpu_freq_Hz__srv4_cpu1_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv6_cpu1_mean",
+      "cpu_utilisation_pct__srv9",
+      "cpu_utilisation_pct__srv7"
+     ]
+    ],
+    "cpu_freq_Hz__srv2_cpu2_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv7_cpu1_mean",
+      "cpu_freq_Hz__srv6_cpu1_mean",
+      "cpu_freq_Hz__srv4_cpu1_mean"
+     ]
+    ],
+    "cpu_freq_Hz__srv4_cpu2_mean": [
+     "linear",
+     [
+      "cpu_freq_Hz__srv7_cpu2_mean",
+      "total_cpu_power_W"
+     ]
+    ],
+    "server_outlet_temp_C__srv3": [
+     "sqrt(a2+b2)",
+     [
+      "server_outlet_temp_C__mean",
+      "server_outlet_temp_C__srv6"
+     ]
+    ],
+    "server_outlet_temp_C__srv8": [
+     "linear",
+     [
+      "server_outlet_temp_C__srv7"
+     ]
+    ],
+    "cpu_freq_Hz__srv2_cpu1_mean": [
+     "linear",
+     [
+      "cpu_utilisation_pct__srv7",
+      "cpu_utilisation_pct__srv8",
+      "cpu_utilisation_pct__srv2"
+     ]
+    ],
+    "cpu_freq_Hz__srv1_cpu1_mean": [
+     "linear",
+     [
+      "cpu_utilisation_pct__mean",
+      "cpu_utilisation_pct__srv1"
+     ]
+    ],
+    "server_outlet_temp_C__srv4": [
+     "linear",
+     [
+      "server_outlet_temp_C__mean",
+      "server_outlet_temp_C__srv6",
+      "server_outlet_temp_C__srv3"
+     ]
+    ],
+    "dimm_temp_C__srv2_sensor4": [
+     "linear",
+     [
+      "dimm_temp_C__srv2_sensor3",
+      "tunnel_relative_humidity_fraction",
+      "server_outlet_temp_C__mean"
+     ]
+    ],
+    "server_fan_speed_rpm__srv3_fan1": [
+     "linear",
+     [
+      "calc_mdot_cp_W_per_K",
+      "tunnel_diff_pressure_WT3_SA3_Pa",
+      "tunnel_fan_power_raw"
+     ]
+    ],
+    "dimm_temp_C__srv3_sensor4": [
+     "linear",
+     [
+      "dimm_temp_C__srv3_sensor3"
+     ]
+    ],
+    "dimm_temp_C__srv4_sensor1": [
+     "linear",
+     [
+      "dimm_temp_C__srv4_sensor2",
+      "server_outlet_temp_C__srv2",
+      "dimm_temp_C__srv7_sensor1",
+      "dimm_temp_C__srv5_sensor2"
+     ]
+    ],
+    "dimm_temp_C__srv8_sensor4": [
+     "linear",
+     [
+      "dimm_temp_C__srv8_sensor3",
+      "calc_deltaT_servers_K"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 194784,
+     "pcodec_raw_float64": 159921,
+     "zstd19_normalised": 145465,
+     "zstd19_normalised_step": 142250,
+     "zstd19_linear": 138154,
+     "zstd19_formulas": 138228,
+     "pcodec_normalised": 142338,
+     "pcodec_normalised_step": 142203,
+     "pcodec_linear": 137735,
+     "pcodec_formulas": 137922,
+     "mixed_backends_normalised_step": 130442,
+     "mixed_backends_linear": 126038,
+     "tcz_full": 126094,
+     "best_without_prediction": 130442,
+     "tcz_vs_best_without_prediction_pct": -3.33,
+     "test_rows": 1000
+    },
+    "256": {
+     "zstd19_raw_float64": 238219,
+     "pcodec_raw_float64": 212512,
+     "zstd19_normalised": 170057,
+     "zstd19_normalised_step": 165476,
+     "zstd19_linear": 159097,
+     "zstd19_formulas": 159189,
+     "pcodec_normalised": 182861,
+     "pcodec_normalised_step": 181558,
+     "pcodec_linear": 173078,
+     "pcodec_formulas": 173313,
+     "mixed_backends_normalised_step": 148093,
+     "mixed_backends_linear": 141226,
+     "tcz_full": 141278,
+     "best_without_prediction": 148093,
+     "tcz_vs_best_without_prediction_pct": -4.6,
+     "test_rows": 1000
+    }
+   },
+   "overfit": {
+    "train_plan": 126094,
+    "plan_learned_mid_test": 124989,
+    "no_plan": 130442,
+    "train_plan_vs_mid_plan_pct": 0.88
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 1004,
+     "plan": 1291,
+     "checksum": 0,
+     "payload": 123070,
+     "block_framing": 729,
+     "total": 126094
+    },
+    "with_crc32": {
+     "header": 1004,
+     "plan": 1291,
+     "checksum": 8,
+     "payload": 123070,
+     "block_framing": 729,
+     "total": 126102
+    }
+   },
+   "seconds": 41.5
+  },
+  "dc_marconi_rack": {
+   "columns": [
+    "r065c01s01",
+    "r065c01s02",
+    "r065c01s03",
+    "r065c01s04",
+    "r065c02s01",
+    "r065c02s02",
+    "r065c02s03",
+    "r065c02s04",
+    "r065c03s01",
+    "r065c03s02",
+    "r065c03s03",
+    "r065c03s04",
+    "r065c04s01",
+    "r065c04s02",
+    "r065c04s03",
+    "r065c04s04",
+    "r065c05s01",
+    "r065c05s02",
+    "r065c05s03",
+    "r065c05s04",
+    "r065c06s01",
+    "r065c06s02",
+    "r065c06s03",
+    "r065c06s04",
+    "r065c07s01",
+    "r065c07s02",
+    "r065c07s03",
+    "r065c07s04",
+    "r065c08s01",
+    "r065c08s02",
+    "r065c08s03",
+    "r065c08s04",
+    "r065c09s01",
+    "r065c09s02",
+    "r065c09s03",
+    "r065c09s04",
+    "r065c10s01",
+    "r065c10s02",
+    "r065c10s03",
+    "r065c10s04",
+    "r065c11s01",
+    "r065c11s02",
+    "r065c11s03",
+    "r065c11s04",
+    "r065c12s01",
+    "r065c12s02",
+    "r065c12s03",
+    "r065c12s04",
+    "r065c13s01",
+    "r065c13s02",
+    "r065c13s03",
+    "r065c13s04",
+    "r065c14s01",
+    "r065c14s02",
+    "r065c14s03",
+    "r065c14s04",
+    "r065c15s01",
+    "r065c15s02",
+    "r065c15s03",
+    "r065c15s04",
+    "r065c16s01",
+    "r065c16s02",
+    "r065c16s03",
+    "r065c16s04"
+   ],
+   "train_rows": 2048,
+   "test_rows": 48525,
+   "nan_values": 0,
+   "plan": {
+    "r065c13s03": [
+     "linear",
+     [
+      "r065c13s04"
+     ]
+    ],
+    "r065c07s03": [
+     "linear",
+     [
+      "r065c07s04"
+     ]
+    ],
+    "r065c15s03": [
+     "linear",
+     [
+      "r065c15s02"
+     ]
+    ],
+    "r065c15s04": [
+     "linear",
+     [
+      "r065c15s02"
+     ]
+    ],
+    "r065c02s03": [
+     "linear",
+     [
+      "r065c02s02"
+     ]
+    ],
+    "r065c03s04": [
+     "linear",
+     [
+      "r065c03s03"
+     ]
+    ],
+    "r065c05s02": [
+     "linear",
+     [
+      "r065c05s04"
+     ]
+    ],
+    "r065c16s02": [
+     "linear",
+     [
+      "r065c16s04"
+     ]
+    ],
+    "r065c16s04": [
+     "linear",
+     [
+      "r065c16s03"
+     ]
+    ],
+    "r065c14s04": [
+     "linear",
+     [
+      "r065c14s03"
+     ]
+    ],
+    "r065c01s02": [
+     "linear",
+     [
+      "r065c01s03"
+     ]
+    ],
+    "r065c02s04": [
+     "linear",
+     [
+      "r065c02s02"
+     ]
+    ],
+    "r065c01s04": [
+     "linear",
+     [
+      "r065c01s03"
+     ]
+    ],
+    "r065c07s04": [
+     "linear",
+     [
+      "r065c07s02"
+     ]
+    ],
+    "r065c12s04": [
+     "linear",
+     [
+      "r065c12s03"
+     ]
+    ],
+    "r065c08s04": [
+     "linear",
+     [
+      "r065c08s03"
+     ]
+    ],
+    "r065c10s04": [
+     "linear",
+     [
+      "r065c10s03"
+     ]
+    ],
+    "r065c07s01": [
+     "linear",
+     [
+      "r065c07s04",
+      "r065c08s01"
+     ]
+    ],
+    "r065c13s02": [
+     "linear",
+     [
+      "r065c13s03"
+     ]
+    ],
+    "r065c11s04": [
+     "linear",
+     [
+      "r065c11s03"
+     ]
+    ],
+    "r065c14s02": [
+     "linear",
+     [
+      "r065c14s03"
+     ]
+    ],
+    "r065c12s03": [
+     "linear",
+     [
+      "r065c12s02"
+     ]
+    ],
+    "r065c03s02": [
+     "linear",
+     [
+      "r065c03s03"
+     ]
+    ],
+    "r065c05s01": [
+     "linear",
+     [
+      "r065c05s02",
+      "r065c06s03"
+     ]
+    ],
+    "r065c01s01": [
+     "linear",
+     [
+      "r065c01s02",
+      "r065c02s01"
+     ]
+    ],
+    "r065c05s03": [
+     "linear",
+     [
+      "r065c05s04"
+     ]
+    ],
+    "r065c11s02": [
+     "sqrt(a2+b2)",
+     [
+      "r065c11s04",
+      "r065c11s03"
+     ]
+    ],
+    "r065c04s02": [
+     "linear",
+     [
+      "r065c04s04",
+      "r065c05s01",
+      "r065c05s04"
+     ]
+    ],
+    "r065c15s01": [
+     "linear",
+     [
+      "r065c15s03"
+     ]
+    ],
+    "r065c09s04": [
+     "linear",
+     [
+      "r065c09s03"
+     ]
+    ],
+    "r065c12s01": [
+     "linear",
+     [
+      "r065c12s02"
+     ]
+    ],
+    "r065c08s02": [
+     "linear",
+     [
+      "r065c08s03"
+     ]
+    ],
+    "r065c13s01": [
+     "linear",
+     [
+      "r065c13s02"
+     ]
+    ],
+    "r065c16s01": [
+     "linear",
+     [
+      "r065c16s03"
+     ]
+    ],
+    "r065c06s02": [
+     "linear",
+     [
+      "r065c06s04"
+     ]
+    ],
+    "r065c04s03": [
+     "linear",
+     [
+      "r065c04s02"
+     ]
+    ],
+    "r065c02s01": [
+     "linear",
+     [
+      "r065c02s04"
+     ]
+    ],
+    "r065c14s01": [
+     "linear",
+     [
+      "r065c14s02"
+     ]
+    ],
+    "r065c10s02": [
+     "linear",
+     [
+      "r065c10s04"
+     ]
+    ],
+    "r065c06s01": [
+     "linear",
+     [
+      "r065c06s04"
+     ]
+    ],
+    "r065c06s03": [
+     "linear",
+     [
+      "r065c06s02"
+     ]
+    ],
+    "r065c09s02": [
+     "linear",
+     [
+      "r065c09s04",
+      "r065c10s02"
+     ]
+    ],
+    "r065c11s01": [
+     "linear",
+     [
+      "r065c11s03"
+     ]
+    ],
+    "r065c10s01": [
+     "linear",
+     [
+      "r065c10s02"
+     ]
+    ],
+    "r065c03s01": [
+     "linear",
+     [
+      "r065c03s03"
+     ]
+    ],
+    "r065c08s01": [
+     "linear",
+     [
+      "r065c08s02"
+     ]
+    ],
+    "r065c09s01": [
+     "linear",
+     [
+      "r065c09s02"
+     ]
+    ],
+    "r065c04s01": [
+     "linear",
+     [
+      "r065c04s02",
+      "r065c05s03"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 8354236,
+     "pcodec_raw_float64": 9360786,
+     "zstd19_normalised": 5570747,
+     "zstd19_normalised_step": 5570747,
+     "zstd19_linear": 4539835,
+     "zstd19_formulas": 4545888,
+     "pcodec_normalised": 5570771,
+     "pcodec_normalised_step": 5570771,
+     "pcodec_linear": 5154859,
+     "pcodec_formulas": 5155169,
+     "mixed_backends_normalised_step": 4693826,
+     "mixed_backends_linear": 4231327,
+     "tcz_full": 4235763,
+     "best_without_prediction": 4693826,
+     "tcz_vs_best_without_prediction_pct": -9.76,
+     "test_rows": 48525
+    },
+    "256": {
+     "zstd19_raw_float64": 10373143,
+     "pcodec_raw_float64": 9305619,
+     "zstd19_normalised": 6685027,
+     "zstd19_normalised_step": 5826955,
+     "zstd19_linear": 4592185,
+     "zstd19_formulas": 4597142,
+     "pcodec_normalised": 6152161,
+     "pcodec_normalised_step": 6050262,
+     "pcodec_linear": 5233267,
+     "pcodec_formulas": 5232697,
+     "mixed_backends_normalised_step": 5113944,
+     "mixed_backends_linear": 4133475,
+     "tcz_full": 4132845,
+     "best_without_prediction": 5113944,
+     "tcz_vs_best_without_prediction_pct": -19.18,
+     "test_rows": 48525
+    }
+   },
+   "overfit": {
+    "train_plan": 4235763,
+    "plan_learned_mid_test": 4174794,
+    "no_plan": 4693826,
+    "train_plan_vs_mid_plan_pct": 1.46
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 523,
+     "plan": 556,
+     "checksum": 0,
+     "payload": 4230024,
+     "block_framing": 4660,
+     "total": 4235763
+    },
+    "with_crc32": {
+     "header": 523,
+     "plan": 556,
+     "checksum": 52,
+     "payload": 4230024,
+     "block_framing": 4660,
+     "total": 4235815
+    }
+   },
+   "seconds": 339.3
+  },
+  "dc_aau_room": {
+   "columns": [
+    "Power Ch 1 (W)",
+    "Power Ch 2 (W)",
+    "Power Ch 3 (W)",
+    "Temperature mod 1 ch 1",
+    "Temperature mod 1 ch 2",
+    "Temperature mod 1 ch 3",
+    "Temperature mod 1 ch 4",
+    "Temperature mod 1 ch 5",
+    "Temperature mod 1 ch 6",
+    "Temperature mod 1 ch 7",
+    "Temperature mod 1 ch 8",
+    "Temperature mod 2 ch 1",
+    "Temperature mod 2 ch 2",
+    "Temperature mod 2 ch 3",
+    "Temperature mod 2 ch 4",
+    "Temperature mod 2 ch 5",
+    "Temperature mod 2 ch 6",
+    "Temperature mod 2 ch 7",
+    "Temperature mod 2 ch 8",
+    "Temperature mod 3 ch 1",
+    "Temperature mod 3 ch 2",
+    "Temperature mod 3 ch 3",
+    "Temperature mod 3 ch 4",
+    "Temperature mod 3 ch 5",
+    "Temperature mod 3 ch 6",
+    "Temperature mod 3 ch 7",
+    "Temperature mod 3 ch 8",
+    "Temperature mod 4 ch 1",
+    "Temperature mod 4 ch 2",
+    "Temperature mod 4 ch 3",
+    "Temperature mod 4 ch 4",
+    "Temperature mod 4 ch 5",
+    "Temperature mod 4 ch 6",
+    "Temperature mod 4 ch 7",
+    "Temperature mod 4 ch 8",
+    "Temperature mod 5 ch 1",
+    "Temperature mod 5 ch 2",
+    "Temperature mod 5 ch 3",
+    "Temperature mod 5 ch 4",
+    "Temperature mod 6 ch 1",
+    "Temperature mod 6 ch 2",
+    "Temperature mod 6 ch 3",
+    "Temperature mod 6 ch 4",
+    "Temperature mod 7 ch 1",
+    "Temperature mod 7 ch 2",
+    "Temperature mod 7 ch 3",
+    "Temperature mod 7 ch 4",
+    "Temperature mod 8 ch 1",
+    "Temperature mod 8 ch 2",
+    "Temperature mod 8 ch 3",
+    "Temperature mod 8 ch 4"
+   ],
+   "train_rows": 2048,
+   "test_rows": 262144,
+   "nan_values": 0,
+   "plan": {
+    "Temperature mod 8 ch 2": [
+     "linear",
+     [
+      "Temperature mod 8 ch 1",
+      "Temperature mod 6 ch 3"
+     ]
+    ],
+    "Temperature mod 1 ch 6": [
+     "linear",
+     [
+      "Temperature mod 1 ch 8",
+      "Temperature mod 1 ch 4",
+      "Temperature mod 1 ch 2"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 48247701,
+     "pcodec_raw_float64": 19276359,
+     "zstd19_normalised": 18573960,
+     "zstd19_normalised_step": 18573960,
+     "zstd19_linear": 18574002,
+     "zstd19_formulas": 18574002,
+     "pcodec_normalised": 17641108,
+     "pcodec_normalised_step": 17641108,
+     "pcodec_linear": 17613643,
+     "pcodec_formulas": 17613643,
+     "mixed_backends_normalised_step": 17255429,
+     "mixed_backends_linear": 17242640,
+     "tcz_full": 17242640,
+     "best_without_prediction": 17255429,
+     "tcz_vs_best_without_prediction_pct": -0.07,
+     "test_rows": 262144
+    },
+    "256": {
+     "zstd19_raw_float64": 13731060,
+     "pcodec_raw_float64": 5897265,
+     "zstd19_normalised": 5590017,
+     "zstd19_normalised_step": 5590017,
+     "zstd19_linear": 5587360,
+     "zstd19_formulas": 5587360,
+     "pcodec_normalised": 5249231,
+     "pcodec_normalised_step": 5249231,
+     "pcodec_linear": 5247132,
+     "pcodec_formulas": 5247132,
+     "mixed_backends_normalised_step": 5119316,
+     "mixed_backends_linear": 5111434,
+     "tcz_full": 5111434,
+     "best_without_prediction": 5119316,
+     "tcz_vs_best_without_prediction_pct": -0.15,
+     "test_rows": 65536
+    }
+   },
+   "overfit": {
+    "train_plan": 17242640,
+    "plan_learned_mid_test": 17215393,
+    "no_plan": 17255429,
+    "train_plan_vs_mid_plan_pct": 0.16
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 215,
+     "plan": 43,
+     "checksum": 0,
+     "payload": 17232270,
+     "block_framing": 10112,
+     "total": 17242640
+    },
+    "with_crc32": {
+     "header": 215,
+     "plan": 43,
+     "checksum": 260,
+     "payload": 17232270,
+     "block_framing": 10112,
+     "total": 17242900
+    }
+   },
+   "seconds": 377.1
+  },
+  "gpu_h100_llm": {
+   "columns": [
+    "cpu_utilization_percent",
+    "cpu_freq_MHz",
+    "gpu0_utilization_percent",
+    "gpu0_mem_utilization",
+    "gpu0_Power_TDP",
+    "gpu0_mem_used_MB",
+    "gpu0_mem_total_MB",
+    "gpu0_power_W",
+    "gpu0_temp_C",
+    "gpu1_utilization_percent",
+    "gpu1_mem_utilization",
+    "gpu1_Power_TDP",
+    "gpu1_mem_used_MB",
+    "gpu1_mem_total_MB",
+    "gpu1_power_W",
+    "gpu1_temp_C",
+    "gpu2_utilization_percent",
+    "gpu2_mem_utilization",
+    "gpu2_Power_TDP",
+    "gpu2_mem_used_MB",
+    "gpu2_mem_total_MB",
+    "gpu2_power_W",
+    "gpu2_temp_C",
+    "gpu3_utilization_percent",
+    "gpu3_mem_utilization",
+    "gpu3_Power_TDP",
+    "gpu3_mem_used_MB",
+    "gpu3_mem_total_MB",
+    "gpu3_power_W",
+    "gpu3_temp_C",
+    "gpu4_utilization_percent",
+    "gpu4_mem_utilization",
+    "gpu4_Power_TDP",
+    "gpu4_mem_used_MB",
+    "gpu4_mem_total_MB",
+    "gpu4_power_W",
+    "gpu4_temp_C",
+    "gpu5_utilization_percent",
+    "gpu5_mem_utilization",
+    "gpu5_Power_TDP",
+    "gpu5_mem_used_MB",
+    "gpu5_mem_total_MB",
+    "gpu5_power_W",
+    "gpu5_temp_C",
+    "gpu6_utilization_percent",
+    "gpu6_mem_utilization",
+    "gpu6_Power_TDP",
+    "gpu6_mem_used_MB",
+    "gpu6_mem_total_MB",
+    "gpu6_power_W",
+    "gpu6_temp_C",
+    "gpu7_utilization_percent",
+    "gpu7_mem_utilization",
+    "gpu7_Power_TDP",
+    "gpu7_mem_used_MB",
+    "gpu7_mem_total_MB",
+    "gpu7_power_W",
+    "gpu7_temp_C"
+   ],
+   "train_rows": 2048,
+   "test_rows": 42952,
+   "nan_values": 0,
+   "plan": {
+    "gpu6_power_W": [
+     "linear",
+     [
+      "gpu6_Power_TDP"
+     ]
+    ],
+    "gpu5_power_W": [
+     "linear",
+     [
+      "gpu5_Power_TDP"
+     ]
+    ],
+    "gpu2_power_W": [
+     "linear",
+     [
+      "gpu2_Power_TDP",
+      "gpu6_mem_used_MB"
+     ]
+    ],
+    "gpu1_power_W": [
+     "linear",
+     [
+      "gpu1_Power_TDP"
+     ]
+    ],
+    "gpu0_power_W": [
+     "linear",
+     [
+      "gpu0_Power_TDP"
+     ]
+    ],
+    "gpu3_Power_TDP": [
+     "linear",
+     [
+      "gpu3_power_W"
+     ]
+    ],
+    "gpu4_Power_TDP": [
+     "linear",
+     [
+      "gpu4_power_W"
+     ]
+    ],
+    "gpu7_Power_TDP": [
+     "linear",
+     [
+      "gpu7_power_W"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 944153,
+     "pcodec_raw_float64": 859178,
+     "zstd19_normalised": 542944,
+     "zstd19_normalised_step": 543084,
+     "zstd19_linear": 372220,
+     "zstd19_formulas": 372220,
+     "pcodec_normalised": 553035,
+     "pcodec_normalised_step": 553260,
+     "pcodec_linear": 408671,
+     "pcodec_formulas": 408671,
+     "mixed_backends_normalised_step": 502223,
+     "mixed_backends_linear": 351883,
+     "tcz_full": 351883,
+     "best_without_prediction": 502223,
+     "tcz_vs_best_without_prediction_pct": -29.93,
+     "test_rows": 42952
+    },
+    "256": {
+     "zstd19_raw_float64": 1461315,
+     "pcodec_raw_float64": 1401754,
+     "zstd19_normalised": 879533,
+     "zstd19_normalised_step": 880870,
+     "zstd19_linear": 688952,
+     "zstd19_formulas": 688952,
+     "pcodec_normalised": 1092819,
+     "pcodec_normalised_step": 1095307,
+     "pcodec_linear": 932587,
+     "pcodec_formulas": 932587,
+     "mixed_backends_normalised_step": 864295,
+     "mixed_backends_linear": 669880,
+     "tcz_full": 669880,
+     "best_without_prediction": 864295,
+     "tcz_vs_best_without_prediction_pct": -22.49,
+     "test_rows": 42952
+    }
+   },
+   "overfit": {
+    "train_plan": 351883,
+    "plan_learned_mid_test": 345408,
+    "no_plan": 502223,
+    "train_plan_vs_mid_plan_pct": 1.87
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 275,
+     "plan": 95,
+     "checksum": 0,
+     "payload": 349326,
+     "block_framing": 2187,
+     "total": 351883
+    },
+    "with_crc32": {
+     "header": 275,
+     "plan": 95,
+     "checksum": 48,
+     "payload": 349326,
+     "block_framing": 2187,
+     "total": 351931
+    }
+   },
+   "seconds": 114.5
+  },
+  "gpu_h100_diffusion": {
+   "columns": [
+    "cpu_utilization_percent",
+    "cpu_freq_MHz",
+    "gpu0_utilization_percent",
+    "gpu0_mem_utilization",
+    "gpu0_Power_TDP",
+    "gpu0_mem_used_MB",
+    "gpu0_mem_total_MB",
+    "gpu0_power_W",
+    "gpu0_temp_C",
+    "gpu1_utilization_percent",
+    "gpu1_mem_utilization",
+    "gpu1_Power_TDP",
+    "gpu1_mem_used_MB",
+    "gpu1_mem_total_MB",
+    "gpu1_power_W",
+    "gpu1_temp_C",
+    "gpu2_utilization_percent",
+    "gpu2_mem_utilization",
+    "gpu2_Power_TDP",
+    "gpu2_mem_used_MB",
+    "gpu2_mem_total_MB",
+    "gpu2_power_W",
+    "gpu2_temp_C",
+    "gpu3_utilization_percent",
+    "gpu3_mem_utilization",
+    "gpu3_Power_TDP",
+    "gpu3_mem_used_MB",
+    "gpu3_mem_total_MB",
+    "gpu3_power_W",
+    "gpu3_temp_C",
+    "gpu4_utilization_percent",
+    "gpu4_mem_utilization",
+    "gpu4_Power_TDP",
+    "gpu4_mem_used_MB",
+    "gpu4_mem_total_MB",
+    "gpu4_power_W",
+    "gpu4_temp_C",
+    "gpu5_utilization_percent",
+    "gpu5_mem_utilization",
+    "gpu5_Power_TDP",
+    "gpu5_mem_used_MB",
+    "gpu5_mem_total_MB",
+    "gpu5_power_W",
+    "gpu5_temp_C",
+    "gpu6_utilization_percent",
+    "gpu6_mem_utilization",
+    "gpu6_Power_TDP",
+    "gpu6_mem_used_MB",
+    "gpu6_mem_total_MB",
+    "gpu6_power_W",
+    "gpu6_temp_C",
+    "gpu7_utilization_percent",
+    "gpu7_mem_utilization",
+    "gpu7_Power_TDP",
+    "gpu7_mem_used_MB",
+    "gpu7_mem_total_MB",
+    "gpu7_power_W",
+    "gpu7_temp_C"
+   ],
+   "train_rows": 2048,
+   "test_rows": 42952,
+   "nan_values": 0,
+   "plan": {
+    "gpu1_Power_TDP": [
+     "linear",
+     [
+      "gpu1_power_W"
+     ]
+    ],
+    "gpu5_Power_TDP": [
+     "linear",
+     [
+      "gpu5_power_W"
+     ]
+    ],
+    "gpu7_power_W": [
+     "linear",
+     [
+      "gpu7_Power_TDP"
+     ]
+    ],
+    "gpu3_Power_TDP": [
+     "linear",
+     [
+      "gpu3_power_W"
+     ]
+    ],
+    "gpu2_Power_TDP": [
+     "linear",
+     [
+      "gpu2_power_W"
+     ]
+    ],
+    "gpu6_power_W": [
+     "linear",
+     [
+      "gpu6_Power_TDP"
+     ]
+    ],
+    "gpu4_Power_TDP": [
+     "linear",
+     [
+      "gpu4_power_W"
+     ]
+    ],
+    "gpu0_Power_TDP": [
+     "linear",
+     [
+      "gpu0_power_W"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 827584,
+     "pcodec_raw_float64": 647864,
+     "zstd19_normalised": 415993,
+     "zstd19_normalised_step": 415993,
+     "zstd19_linear": 272381,
+     "zstd19_formulas": 272381,
+     "pcodec_normalised": 583299,
+     "pcodec_normalised_step": 583299,
+     "pcodec_linear": 470296,
+     "pcodec_formulas": 470296,
+     "mixed_backends_normalised_step": 400395,
+     "mixed_backends_linear": 264569,
+     "tcz_full": 264569,
+     "best_without_prediction": 400395,
+     "tcz_vs_best_without_prediction_pct": -33.92,
+     "test_rows": 42952
+    },
+    "256": {
+     "zstd19_raw_float64": 1313383,
+     "pcodec_raw_float64": 1131396,
+     "zstd19_normalised": 718250,
+     "zstd19_normalised_step": 718626,
+     "zstd19_linear": 536128,
+     "zstd19_formulas": 536128,
+     "pcodec_normalised": 946383,
+     "pcodec_normalised_step": 946919,
+     "pcodec_linear": 761236,
+     "pcodec_formulas": 761236,
+     "mixed_backends_normalised_step": 709174,
+     "mixed_backends_linear": 526675,
+     "tcz_full": 526675,
+     "best_without_prediction": 709174,
+     "tcz_vs_best_without_prediction_pct": -25.73,
+     "test_rows": 42952
+    }
+   },
+   "overfit": {
+    "train_plan": 264569,
+    "plan_learned_mid_test": 265009,
+    "no_plan": 400395,
+    "train_plan_vs_mid_plan_pct": -0.17
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 275,
+     "plan": 89,
+     "checksum": 0,
+     "payload": 262235,
+     "block_framing": 1970,
+     "total": 264569
+    },
+    "with_crc32": {
+     "header": 275,
+     "plan": 89,
+     "checksum": 48,
+     "payload": 262235,
+     "block_framing": 1970,
+     "total": 264617
+    }
+   },
+   "seconds": 100.9
+  },
+  "gpu_b200_llm": {
+   "columns": [
+    "cpu_utilization_percent",
+    "cpu_freq_MHz",
+    "gpu0_utilization_percent",
+    "gpu0_mem_utilization",
+    "gpu0_Power_TDP",
+    "gpu0_mem_used_MB",
+    "gpu0_mem_total_MB",
+    "gpu0_power_W",
+    "gpu0_temp_C",
+    "gpu1_utilization_percent",
+    "gpu1_mem_utilization",
+    "gpu1_Power_TDP",
+    "gpu1_mem_used_MB",
+    "gpu1_mem_total_MB",
+    "gpu1_power_W",
+    "gpu1_temp_C",
+    "gpu2_utilization_percent",
+    "gpu2_mem_utilization",
+    "gpu2_Power_TDP",
+    "gpu2_mem_used_MB",
+    "gpu2_mem_total_MB",
+    "gpu2_power_W",
+    "gpu2_temp_C",
+    "gpu3_utilization_percent",
+    "gpu3_mem_utilization",
+    "gpu3_Power_TDP",
+    "gpu3_mem_used_MB",
+    "gpu3_mem_total_MB",
+    "gpu3_power_W",
+    "gpu3_temp_C",
+    "gpu4_utilization_percent",
+    "gpu4_mem_utilization",
+    "gpu4_Power_TDP",
+    "gpu4_mem_used_MB",
+    "gpu4_mem_total_MB",
+    "gpu4_power_W",
+    "gpu4_temp_C",
+    "gpu5_utilization_percent",
+    "gpu5_mem_utilization",
+    "gpu5_Power_TDP",
+    "gpu5_mem_used_MB",
+    "gpu5_mem_total_MB",
+    "gpu5_power_W",
+    "gpu5_temp_C",
+    "gpu6_utilization_percent",
+    "gpu6_mem_utilization",
+    "gpu6_Power_TDP",
+    "gpu6_mem_used_MB",
+    "gpu6_mem_total_MB",
+    "gpu6_power_W",
+    "gpu6_temp_C",
+    "gpu7_utilization_percent",
+    "gpu7_mem_utilization",
+    "gpu7_Power_TDP",
+    "gpu7_mem_used_MB",
+    "gpu7_mem_total_MB",
+    "gpu7_power_W",
+    "gpu7_temp_C"
+   ],
+   "train_rows": 2048,
+   "test_rows": 42952,
+   "nan_values": 0,
+   "plan": {
+    "gpu2_Power_TDP": [
+     "linear",
+     [
+      "gpu2_power_W"
+     ]
+    ],
+    "gpu7_power_W": [
+     "linear",
+     [
+      "gpu7_Power_TDP"
+     ]
+    ],
+    "gpu4_power_W": [
+     "linear",
+     [
+      "gpu4_Power_TDP"
+     ]
+    ],
+    "gpu6_Power_TDP": [
+     "linear",
+     [
+      "gpu6_power_W"
+     ]
+    ],
+    "gpu0_Power_TDP": [
+     "linear",
+     [
+      "gpu0_power_W"
+     ]
+    ],
+    "gpu3_Power_TDP": [
+     "linear",
+     [
+      "gpu3_power_W"
+     ]
+    ],
+    "gpu5_power_W": [
+     "linear",
+     [
+      "gpu5_Power_TDP"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 925991,
+     "pcodec_raw_float64": 611264,
+     "zstd19_normalised": 572013,
+     "zstd19_normalised_step": 572209,
+     "zstd19_linear": 452845,
+     "zstd19_formulas": 452845,
+     "pcodec_normalised": 545651,
+     "pcodec_normalised_step": 545852,
+     "pcodec_linear": 447243,
+     "pcodec_formulas": 447243,
+     "mixed_backends_normalised_step": 511248,
+     "mixed_backends_linear": 408604,
+     "tcz_full": 408604,
+     "best_without_prediction": 511248,
+     "tcz_vs_best_without_prediction_pct": -20.08,
+     "test_rows": 42952
+    },
+    "256": {
+     "zstd19_raw_float64": 1462741,
+     "pcodec_raw_float64": 1245134,
+     "zstd19_normalised": 921524,
+     "zstd19_normalised_step": 924241,
+     "zstd19_linear": 795414,
+     "zstd19_formulas": 795414,
+     "pcodec_normalised": 1089943,
+     "pcodec_normalised_step": 1092671,
+     "pcodec_linear": 983394,
+     "pcodec_formulas": 983394,
+     "mixed_backends_normalised_step": 877308,
+     "mixed_backends_linear": 745212,
+     "tcz_full": 745212,
+     "best_without_prediction": 877308,
+     "tcz_vs_best_without_prediction_pct": -15.06,
+     "test_rows": 42952
+    }
+   },
+   "overfit": {
+    "train_plan": 408604,
+    "plan_learned_mid_test": 366814,
+    "no_plan": 511248,
+    "train_plan_vs_mid_plan_pct": 11.39
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 289,
+     "plan": 80,
+     "checksum": 0,
+     "payload": 406070,
+     "block_framing": 2165,
+     "total": 408604
+    },
+    "with_crc32": {
+     "header": 289,
+     "plan": 80,
+     "checksum": 48,
+     "payload": 406070,
+     "block_framing": 2165,
+     "total": 408652
+    }
+   },
+   "seconds": 115.4
+  },
+  "gpu_b200_diffusion": {
+   "columns": [
+    "cpu_utilization_percent",
+    "cpu_freq_MHz",
+    "gpu0_utilization_percent",
+    "gpu0_mem_utilization",
+    "gpu0_Power_TDP",
+    "gpu0_mem_used_MB",
+    "gpu0_mem_total_MB",
+    "gpu0_power_W",
+    "gpu0_temp_C",
+    "gpu1_utilization_percent",
+    "gpu1_mem_utilization",
+    "gpu1_Power_TDP",
+    "gpu1_mem_used_MB",
+    "gpu1_mem_total_MB",
+    "gpu1_power_W",
+    "gpu1_temp_C",
+    "gpu2_utilization_percent",
+    "gpu2_mem_utilization",
+    "gpu2_Power_TDP",
+    "gpu2_mem_used_MB",
+    "gpu2_mem_total_MB",
+    "gpu2_power_W",
+    "gpu2_temp_C",
+    "gpu3_utilization_percent",
+    "gpu3_mem_utilization",
+    "gpu3_Power_TDP",
+    "gpu3_mem_used_MB",
+    "gpu3_mem_total_MB",
+    "gpu3_power_W",
+    "gpu3_temp_C",
+    "gpu4_utilization_percent",
+    "gpu4_mem_utilization",
+    "gpu4_Power_TDP",
+    "gpu4_mem_used_MB",
+    "gpu4_mem_total_MB",
+    "gpu4_power_W",
+    "gpu4_temp_C",
+    "gpu5_utilization_percent",
+    "gpu5_mem_utilization",
+    "gpu5_Power_TDP",
+    "gpu5_mem_used_MB",
+    "gpu5_mem_total_MB",
+    "gpu5_power_W",
+    "gpu5_temp_C",
+    "gpu6_utilization_percent",
+    "gpu6_mem_utilization",
+    "gpu6_Power_TDP",
+    "gpu6_mem_used_MB",
+    "gpu6_mem_total_MB",
+    "gpu6_power_W",
+    "gpu6_temp_C",
+    "gpu7_utilization_percent",
+    "gpu7_mem_utilization",
+    "gpu7_Power_TDP",
+    "gpu7_mem_used_MB",
+    "gpu7_mem_total_MB",
+    "gpu7_power_W",
+    "gpu7_temp_C"
+   ],
+   "train_rows": 2048,
+   "test_rows": 42952,
+   "nan_values": 0,
+   "plan": {
+    "gpu7_Power_TDP": [
+     "linear",
+     [
+      "gpu7_power_W"
+     ]
+    ],
+    "gpu1_Power_TDP": [
+     "linear",
+     [
+      "gpu1_power_W"
+     ]
+    ],
+    "gpu5_power_W": [
+     "linear",
+     [
+      "gpu5_Power_TDP"
+     ]
+    ],
+    "gpu3_power_W": [
+     "linear",
+     [
+      "gpu3_Power_TDP"
+     ]
+    ],
+    "gpu4_Power_TDP": [
+     "linear",
+     [
+      "gpu4_power_W"
+     ]
+    ],
+    "gpu2_Power_TDP": [
+     "linear",
+     [
+      "gpu2_power_W"
+     ]
+    ],
+    "gpu6_power_W": [
+     "linear",
+     [
+      "gpu6_Power_TDP"
+     ]
+    ],
+    "gpu0_power_W": [
+     "linear",
+     [
+      "gpu0_Power_TDP",
+      "gpu6_power_W"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 836140,
+     "pcodec_raw_float64": 573998,
+     "zstd19_normalised": 457350,
+     "zstd19_normalised_step": 457350,
+     "zstd19_linear": 295392,
+     "zstd19_formulas": 295392,
+     "pcodec_normalised": 512234,
+     "pcodec_normalised_step": 512234,
+     "pcodec_linear": 376511,
+     "pcodec_formulas": 376511,
+     "mixed_backends_normalised_step": 425502,
+     "mixed_backends_linear": 278618,
+     "tcz_full": 278618,
+     "best_without_prediction": 425502,
+     "tcz_vs_best_without_prediction_pct": -34.52,
+     "test_rows": 42952
+    },
+    "256": {
+     "zstd19_raw_float64": 1341869,
+     "pcodec_raw_float64": 1148675,
+     "zstd19_normalised": 772204,
+     "zstd19_normalised_step": 772463,
+     "zstd19_linear": 568500,
+     "zstd19_formulas": 568500,
+     "pcodec_normalised": 1006873,
+     "pcodec_normalised_step": 1007464,
+     "pcodec_linear": 799288,
+     "pcodec_formulas": 799288,
+     "mixed_backends_normalised_step": 757001,
+     "mixed_backends_linear": 553076,
+     "tcz_full": 553076,
+     "best_without_prediction": 757001,
+     "tcz_vs_best_without_prediction_pct": -26.94,
+     "test_rows": 42952
+    }
+   },
+   "overfit": {
+    "train_plan": 278618,
+    "plan_learned_mid_test": 285452,
+    "no_plan": 425502,
+    "train_plan_vs_mid_plan_pct": -2.39
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 275,
+     "plan": 91,
+     "checksum": 0,
+     "payload": 276304,
+     "block_framing": 1948,
+     "total": 278618
+    },
+    "with_crc32": {
+     "header": 275,
+     "plan": 91,
+     "checksum": 48,
+     "payload": 276304,
+     "block_framing": 1948,
+     "total": 278666
+    }
+   },
+   "seconds": 107.7
+  },
+  "srv_cloud_hosts": {
+   "columns": [
+    "CPU_Load",
+    "CPU1_Temperature",
+    "CPU2_Temperature",
+    "Ram",
+    "Ram_Used",
+    "CPU_cores",
+    "CPU_cores_used",
+    "Power",
+    "Network_RX",
+    "Network_TX",
+    "No_Of_Running_vms"
+   ],
+   "train_rows": 2048,
+   "test_rows": 262144,
+   "nan_values": 273427,
+   "plan": {},
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 6062503,
+     "pcodec_raw_float64": 4983199,
+     "zstd19_normalised": 4798438,
+     "zstd19_normalised_step": 4774312,
+     "zstd19_linear": 4774312,
+     "zstd19_formulas": 4774312,
+     "pcodec_normalised": 4940716,
+     "pcodec_normalised_step": 4938510,
+     "pcodec_linear": 4938510,
+     "pcodec_formulas": 4938510,
+     "mixed_backends_normalised_step": 4515988,
+     "mixed_backends_linear": 4515988,
+     "tcz_full": 4515988,
+     "best_without_prediction": 4515988,
+     "tcz_vs_best_without_prediction_pct": 0.0,
+     "test_rows": 262144
+    },
+    "256": {
+     "zstd19_raw_float64": 1721753,
+     "pcodec_raw_float64": 1239086,
+     "zstd19_normalised": 1335979,
+     "zstd19_normalised_step": 1330498,
+     "zstd19_linear": 1330498,
+     "zstd19_formulas": 1330498,
+     "pcodec_normalised": 1299838,
+     "pcodec_normalised_step": 1292945,
+     "pcodec_linear": 1292945,
+     "pcodec_formulas": 1292945,
+     "mixed_backends_normalised_step": 1173330,
+     "mixed_backends_linear": 1173330,
+     "tcz_full": 1173330,
+     "best_without_prediction": 1173330,
+     "tcz_vs_best_without_prediction_pct": 0.0,
+     "test_rows": 65536
+    }
+   },
+   "overfit": {
+    "train_plan": 4515988,
+    "plan_learned_mid_test": 4513468,
+    "no_plan": 4515988,
+    "train_plan_vs_mid_plan_pct": 0.06
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 115,
+     "plan": 1,
+     "checksum": 0,
+     "payload": 4510365,
+     "block_framing": 5507,
+     "total": 4515988
+    },
+    "with_crc32": {
+     "header": 115,
+     "plan": 1,
+     "checksum": 260,
+     "payload": 4510365,
+     "block_framing": 5507,
+     "total": 4516248
+    }
+   },
+   "seconds": 122.9
+  },
+  "gpu_rtx3060_workstation": {
+   "columns": [
+    "Virtual Memory Committed [MB]",
+    "Virtual Memory Available [MB]",
+    "Virtual Memory Load [%]",
+    "Physical Memory Used [MB]",
+    "Physical Memory Available [MB]",
+    "Physical Memory Load [%]",
+    "Page File Usage [%]",
+    "Core VIDs (avg) [V]",
+    "P-core 0 VID [V]",
+    "P-core 1 VID [V]",
+    "P-core 2 VID [V]",
+    "P-core 3 VID [V]",
+    "P-core 4 VID [V]",
+    "P-core 5 VID [V]",
+    "P-core 6 VID [V]",
+    "P-core 7 VID [V]",
+    "E-core 8 VID [V]",
+    "E-core 9 VID [V]",
+    "E-core 10 VID [V]",
+    "E-core 11 VID [V]",
+    "SA VID [V]",
+    "Core Usage (avg) [%]",
+    "P-core 0 T0 Usage [%]",
+    "P-core 0 T1 Usage [%]",
+    "P-core 1 T0 Usage [%]",
+    "P-core 1 T1 Usage [%]",
+    "P-core 2 T0 Usage [%]",
+    "P-core 2 T1 Usage [%]",
+    "P-core 3 T0 Usage [%]",
+    "P-core 3 T1 Usage [%]",
+    "P-core 4 T0 Usage [%]",
+    "P-core 4 T1 Usage [%]",
+    "P-core 5 T0 Usage [%]",
+    "P-core 5 T1 Usage [%]",
+    "P-core 6 T0 Usage [%]",
+    "P-core 6 T1 Usage [%]",
+    "P-core 7 T0 Usage [%]",
+    "P-core 7 T1 Usage [%]",
+    "E-core 8 T0 Usage [%]",
+    "E-core 9 T0 Usage [%]",
+    "E-core 10 T0 Usage [%]",
+    "E-core 11 T0 Usage [%]",
+    "Max CPU/Thread Usage [%]",
+    "Total CPU Usage [%]",
+    "On-Demand Clock Modulation [%]",
+    "Core Utility (avg) [%]",
+    "P-core 0 T0 Utility [%]",
+    "P-core 0 T1 Utility [%]",
+    "P-core 1 T0 Utility [%]",
+    "P-core 1 T1 Utility [%]",
+    "P-core 2 T0 Utility [%]",
+    "P-core 2 T1 Utility [%]",
+    "P-core 3 T0 Utility [%]",
+    "P-core 3 T1 Utility [%]",
+    "P-core 4 T0 Utility [%]",
+    "P-core 4 T1 Utility [%]",
+    "P-core 5 T0 Utility [%]",
+    "P-core 5 T1 Utility [%]",
+    "P-core 6 T0 Utility [%]",
+    "P-core 6 T1 Utility [%]",
+    "P-core 7 T0 Utility [%]",
+    "P-core 7 T1 Utility [%]",
+    "E-core 8 T0 Utility [%]",
+    "E-core 9 T0 Utility [%]",
+    "E-core 10 T0 Utility [%]",
+    "E-core 11 T0 Utility [%]",
+    "Total CPU Utility [%]",
+    "Core Ratios (avg) [x]",
+    "P-core 0 Ratio [x]",
+    "P-core 1 Ratio [x]",
+    "P-core 2 Ratio [x]",
+    "P-core 3 Ratio [x]",
+    "P-core 4 Ratio [x]",
+    "P-core 5 Ratio [x]",
+    "P-core 6 Ratio [x]",
+    "P-core 7 Ratio [x]",
+    "E-core 8 Ratio [x]",
+    "E-core 9 Ratio [x]",
+    "E-core 10 Ratio [x]",
+    "E-core 11 Ratio [x]",
+    "Uncore Ratio [x]",
+    "Core Temperatures (avg) [\u00b0C]",
+    "P-core 0 [\u00b0C]",
+    "P-core 1 [\u00b0C]",
+    "P-core 2 [\u00b0C]",
+    "P-core 3 [\u00b0C]",
+    "P-core 4 [\u00b0C]",
+    "P-core 5 [\u00b0C]",
+    "P-core 6 [\u00b0C]",
+    "P-core 7 [\u00b0C]",
+    "E-core 8 [\u00b0C]",
+    "E-core 9 [\u00b0C]",
+    "E-core 10 [\u00b0C]",
+    "E-core 11 [\u00b0C]",
+    "Core Distance to TjMAX (avg) [\u00b0C]",
+    "P-core 0 Distance to TjMAX [\u00b0C]",
+    "P-core 1 Distance to TjMAX [\u00b0C]",
+    "P-core 2 Distance to TjMAX [\u00b0C]",
+    "P-core 3 Distance to TjMAX [\u00b0C]",
+    "P-core 4 Distance to TjMAX [\u00b0C]",
+    "P-core 5 Distance to TjMAX [\u00b0C]",
+    "P-core 6 Distance to TjMAX [\u00b0C]",
+    "P-core 7 Distance to TjMAX [\u00b0C]",
+    "E-core 8 Distance to TjMAX [\u00b0C]",
+    "E-core 9 Distance to TjMAX [\u00b0C]",
+    "E-core 10 Distance to TjMAX [\u00b0C]",
+    "E-core 11 Distance to TjMAX [\u00b0C]",
+    "CPU Package [\u00b0C]",
+    "Core Max [\u00b0C]",
+    "CPU Package [\u00b0C]",
+    "CPU IA Cores [\u00b0C]",
+    "CPU GT Cores (Graphics) [\u00b0C]",
+    "VR VCC Temperature (SVID) [\u00b0C]",
+    "iGPU VID [V]",
+    "Voltage Offsets (avg) [V]",
+    "IA Voltage Offset [V]",
+    "GT Voltage Offset [V]",
+    "CLR (CBo/LLC/Ring) Voltage Offset [V]",
+    "GT Media Voltage Offset [V]",
+    "SA Voltage Offset [V]",
+    "L2 E-core Voltage Offset [V]",
+    "VDDQ TX Voltage [V]",
+    "VR VCC Current (SVID IOUT) [A]",
+    "CPU Package Power [W]",
+    "IA Cores Power [W]",
+    "GT Cores Power [W]",
+    "System Agent Power [W]",
+    "Rest-of-Chip Power [W]",
+    "PL1 Power Limit (Static) [W]",
+    "PL1 Power Limit (Dynamic) [W]",
+    "PL2 Power Limit (Static) [W]",
+    "PL2 Power Limit (Dynamic) [W]",
+    "VR VCC Power (SVID POUT) [W]",
+    "GPU D3D Usage [%]",
+    "GPU D3D Utilizations (avg) [%]",
+    "GPU Video Decode 0 Usage [%]",
+    "GPU Video Decode 1 Usage [%]",
+    "GPU Video Processing 0 Usage [%]",
+    "GPU D3D Memory Dynamic [MB]",
+    "Package C2 Residency [%]",
+    "Package C3 Residency [%]",
+    "Package C6 Residency [%]",
+    "Package C8 Residency [%]",
+    "Core C0 Residency (avg) [%]",
+    "P-core 0 T0 C0 Residency [%]",
+    "P-core 0 T1 C0 Residency [%]",
+    "P-core 1 T0 C0 Residency [%]",
+    "P-core 1 T1 C0 Residency [%]",
+    "P-core 2 T0 C0 Residency [%]",
+    "P-core 2 T1 C0 Residency [%]",
+    "P-core 3 T0 C0 Residency [%]",
+    "P-core 3 T1 C0 Residency [%]",
+    "P-core 4 T0 C0 Residency [%]",
+    "P-core 4 T1 C0 Residency [%]",
+    "P-core 5 T0 C0 Residency [%]",
+    "P-core 5 T1 C0 Residency [%]",
+    "P-core 6 T0 C0 Residency [%]",
+    "P-core 6 T1 C0 Residency [%]",
+    "P-core 7 T0 C0 Residency [%]",
+    "P-core 7 T1 C0 Residency [%]",
+    "E-core 8 T0 C0 Residency [%]",
+    "E-core 9 T0 C0 Residency [%]",
+    "E-core 10 T0 C0 Residency [%]",
+    "E-core 11 T0 C0 Residency [%]",
+    "Core C1 Residency (avg) [%]",
+    "P-core 0 C1 Residency [%]",
+    "P-core 1 C1 Residency [%]",
+    "P-core 2 C1 Residency [%]",
+    "P-core 3 C1 Residency [%]",
+    "P-core 4 C1 Residency [%]",
+    "P-core 5 C1 Residency [%]",
+    "P-core 6 C1 Residency [%]",
+    "P-core 7 C1 Residency [%]",
+    "E-core 8 C1 Residency [%]",
+    "E-core 9 C1 Residency [%]",
+    "E-core 10 C1 Residency [%]",
+    "E-core 11 C1 Residency [%]",
+    "Core C6 Residency (avg) [%]",
+    "P-core 0 C6 Residency [%]",
+    "P-core 1 C6 Residency [%]",
+    "P-core 2 C6 Residency [%]",
+    "P-core 3 C6 Residency [%]",
+    "P-core 4 C6 Residency [%]",
+    "P-core 5 C6 Residency [%]",
+    "P-core 6 C6 Residency [%]",
+    "P-core 7 C6 Residency [%]",
+    "E-core 8 C6 Residency [%]",
+    "E-core 9 C6 Residency [%]",
+    "E-core 10 C6 Residency [%]",
+    "E-core 11 C6 Residency [%]",
+    "Core C7 Residency (avg) [%]",
+    "P-core 0 C7 Residency [%]",
+    "P-core 1 C7 Residency [%]",
+    "P-core 2 C7 Residency [%]",
+    "P-core 3 C7 Residency [%]",
+    "P-core 4 C7 Residency [%]",
+    "P-core 5 C7 Residency [%]",
+    "P-core 6 C7 Residency [%]",
+    "P-core 7 C7 Residency [%]",
+    "Memory Clock Ratio [x]",
+    "Tcas [T]",
+    "Trcd [T]",
+    "Trp [T]",
+    "Tras [T]",
+    "Trc [T]",
+    "Trfc [T]",
+    "Command Rate [T]",
+    "Gear Mode []",
+    "PCH Temperature [\u00b0C]",
+    "SPD Hub Temperature [\u00b0C]",
+    "VDD (SWA) Voltage [V]",
+    "VDDQ (SWB) Voltage [V]",
+    "VPP (SWC) Voltage [V]",
+    "1.8V VOUT Voltage [V]",
+    "1.0V VOUT Voltage [V]",
+    "VIN Voltage [V]",
+    "SPD Hub Temperature [\u00b0C]",
+    "VDD (SWA) Voltage [V]",
+    "VDDQ (SWB) Voltage [V]",
+    "VPP (SWC) Voltage [V]",
+    "1.8V VOUT Voltage [V]",
+    "1.0V VOUT Voltage [V]",
+    "VIN Voltage [V]",
+    "Drive Temperature [\u00b0C]",
+    "Drive Temperature 2 [\u00b0C]",
+    "Drive Remaining Life [%]",
+    "Drive Available Spare [%]",
+    "Total Host Writes [GB]",
+    "Total Host Reads [GB]",
+    "Read Activity [%]",
+    "Write Activity [%]",
+    "Total Activity [%]",
+    "Read Rate [MB/s]",
+    "Write Rate [MB/s]",
+    "Read Total [MB]",
+    "Write Total [MB]",
+    "GPU Temperature [\u00b0C]",
+    "GPU Hot Spot Temperature [\u00b0C]",
+    "GPU Thermal Limit [\u00b0C]",
+    "GPU Core Voltage [V]",
+    "GPU Rail Voltages (avg) [V]",
+    "GPU PCIe +12V Input Voltage [V]",
+    "GPU 8-pin #1 Input Voltage [V]",
+    "GPU Misc0 Input Voltage [V]",
+    "GPU Fan1 [RPM]",
+    "GPU Fan2 [RPM]",
+    "GPU Power [W]",
+    "GPU Rail Powers (avg) [W]",
+    "GPU Core (NVVDD) Input Power (sum) [W]",
+    "GPU PCIe +12V Input Power [W]",
+    "GPU 8-pin #1 Input Power [W]",
+    "GPU Misc0 Input Power [W]",
+    "GPU Core (NVVDD2) Input Power (sum) [W]",
+    "GPU Input PP Source Power (sum) [W]",
+    "GPU Core (NVVDD) Output Power [W]",
+    "GPU Core (NVVDD) Output Power [W]",
+    "GPU Core Load [%]",
+    "GPU Memory Controller Load [%]",
+    "GPU Video Engine Load [%]",
+    "GPU Bus Load [%]",
+    "GPU Memory Usage [%]",
+    "GPU D3D Usages (avg) [%]",
+    "GPU D3D Usage [%]",
+    "GPU Video Decode 0 Usage [%]",
+    "GPU Video Encode 0 Usage [%]",
+    "GPU Video Encode 1 Usage [%]",
+    "GPU Computing (Compute_0) Usage [%]",
+    "GPU Computing (Cuda) Usage [%]",
+    "GPU Computing (Compute_1) Usage [%]",
+    "GPU VR Usage [%]",
+    "GPU Graphics Usage [%]",
+    "GPU Fan1 [%]",
+    "GPU Fan2 [%]",
+    "Total GPU Power [% of TDP] [%]",
+    "Total GPU Power (normalized) [% of TDP] [%]",
+    "GPU Memory Available [MB]",
+    "GPU Memory Allocated [MB]",
+    "GPU D3D Memory Dedicated [MB]",
+    "GPU D3D Memory Dynamic [MB]",
+    "PCIe Link Speed [GT/s]",
+    "Framerate Presented (avg) [FPS]",
+    "Framerate Presented (99%) [FPS]",
+    "Framerate Presented (1%) [FPS]",
+    "Framerate Displayed (avg) [FPS]",
+    "Frame Time Presented (avg) [ms]",
+    "Frame Time Presented (99%) [ms]",
+    "Frame Time Presented (1%) [ms]",
+    "GPU Busy (avg) [ms]",
+    "GPU Wait (avg) [ms]",
+    "CPU Busy (avg) [ms]",
+    "CPU Wait (avg) [ms]",
+    "Total DL [MB]",
+    "Total UP [MB]",
+    "Current DL rate [KB/s]",
+    "Current UP rate [KB/s]",
+    "Total Errors []"
+   ],
+   "train_rows": 2048,
+   "test_rows": 8139,
+   "nan_values": 0,
+   "plan": {
+    "GPU Core (NVVDD) Input Power (sum) [W]": [
+     "sqrt(a2+b2)",
+     [
+      "GPU Core (NVVDD2) Input Power (sum) [W]",
+      "Total GPU Power [% of TDP] [%]"
+     ]
+    ],
+    "GPU 8-pin #1 Input Power [W]": [
+     "linear",
+     [
+      "GPU Core (NVVDD2) Input Power (sum) [W]",
+      "GPU Misc0 Input Power [W]",
+      "GPU Core (NVVDD) Input Power (sum) [W]",
+      "GPU Core Voltage [V]"
+     ]
+    ],
+    "GPU Input PP Source Power (sum) [W]": [
+     "linear",
+     [
+      "GPU Misc0 Input Power [W]",
+      "GPU PCIe +12V Input Power [W]",
+      "GPU Core (NVVDD2) Input Power (sum) [W]",
+      "GPU 8-pin #1 Input Power [W]"
+     ]
+    ],
+    "E-core 8 C1 Residency [%]": [
+     "linear",
+     [
+      "E-core 8 T0 C0 Residency [%]",
+      "E-core 8 T0 Utility [%]",
+      "E-core 8 C6 Residency [%]"
+     ]
+    ],
+    "E-core 10 C1 Residency [%]": [
+     "linear",
+     [
+      "E-core 10 C6 Residency [%]",
+      "E-core 10 T0 C0 Residency [%]"
+     ]
+    ],
+    "E-core 11 T0 C0 Residency [%]": [
+     "linear",
+     [
+      "E-core 11 T0 Utility [%]",
+      "E-core 11 C1 Residency [%]",
+      "E-core 11 C6 Residency [%]"
+     ]
+    ],
+    "E-core 9 C6 Residency [%]": [
+     "linear",
+     [
+      "E-core 9 C1 Residency [%]",
+      "E-core 9 T0 C0 Residency [%]"
+     ]
+    ],
+    "CPU Package Power [W]": [
+     "linear",
+     [
+      "IA Cores Power [W]",
+      "System Agent Power [W]",
+      "GT Cores Power [W]",
+      "Rest-of-Chip Power [W]"
+     ]
+    ],
+    "P-core 5 C1 Residency [%]": [
+     "linear",
+     [
+      "P-core 5 T0 C0 Residency [%]",
+      "P-core 5 C7 Residency [%]",
+      "P-core 5 C6 Residency [%]",
+      "P-core 5 T1 C0 Residency [%]"
+     ]
+    ],
+    "P-core 4 C1 Residency [%]": [
+     "linear",
+     [
+      "P-core 4 T0 C0 Residency [%]",
+      "P-core 4 C7 Residency [%]",
+      "P-core 4 C6 Residency [%]",
+      "P-core 4 T1 C0 Residency [%]"
+     ]
+    ],
+    "Core Utility (avg) [%]": [
+     "linear",
+     [
+      "Total CPU Utility [%]"
+     ]
+    ],
+    "P-core 1 C1 Residency [%]": [
+     "linear",
+     [
+      "P-core 1 C7 Residency [%]",
+      "P-core 1 T0 C0 Residency [%]",
+      "P-core 1 T1 C0 Residency [%]"
+     ]
+    ],
+    "P-core 0 C1 Residency [%]": [
+     "linear",
+     [
+      "P-core 0 T0 C0 Residency [%]",
+      "P-core 0 C7 Residency [%]",
+      "P-core 0 T1 Utility [%]",
+      "P-core 0 C6 Residency [%]"
+     ]
+    ],
+    "Total CPU Usage [%]": [
+     "linear",
+     [
+      "Core Usage (avg) [%]",
+      "Core Utility (avg) [%]"
+     ]
+    ],
+    "Core C1 Residency (avg) [%]": [
+     "linear",
+     [
+      "Core C7 Residency (avg) [%]",
+      "Core C0 Residency (avg) [%]",
+      "Core C6 Residency (avg) [%]",
+      "P-core 7 C1 Residency [%]"
+     ]
+    ],
+    "P-core 5 [\u00b0C]": [
+     "linear",
+     [
+      "P-core 5 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "P-core 4 [\u00b0C]": [
+     "linear",
+     [
+      "P-core 4 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "P-core 2 C7 Residency [%]": [
+     "linear",
+     [
+      "P-core 2 C1 Residency [%]",
+      "P-core 2 T0 C0 Residency [%]",
+      "P-core 2 T1 C0 Residency [%]",
+      "P-core 2 C6 Residency [%]"
+     ]
+    ],
+    "Core C6 Residency (avg) [%]": [
+     "linear",
+     [
+      "E-core 9 C6 Residency [%]",
+      "E-core 10 C6 Residency [%]",
+      "E-core 11 C6 Residency [%]",
+      "E-core 8 C6 Residency [%]"
+     ]
+    ],
+    "P-core 1 [\u00b0C]": [
+     "linear",
+     [
+      "P-core 1 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "GPU PCIe +12V Input Power [W]": [
+     "linear",
+     [
+      "GPU Core (NVVDD) Input Power (sum) [W]",
+      "GPU 8-pin #1 Input Power [W]"
+     ]
+    ],
+    "P-core 0 [\u00b0C]": [
+     "linear",
+     [
+      "P-core 0 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "P-core 2 [\u00b0C]": [
+     "linear",
+     [
+      "P-core 2 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "P-core 3 C7 Residency [%]": [
+     "linear",
+     [
+      "P-core 3 C1 Residency [%]",
+      "P-core 3 T0 C0 Residency [%]",
+      "P-core 3 T1 C0 Residency [%]",
+      "P-core 3 C6 Residency [%]"
+     ]
+    ],
+    "GPU Computing (Cuda) Usage [%]": [
+     "a*b",
+     [
+      "GPU D3D Usages (avg) [%]",
+      "GPU Misc0 Input Voltage [V]"
+     ]
+    ],
+    "P-core 6 [\u00b0C]": [
+     "linear",
+     [
+      "P-core 6 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "CPU IA Cores [\u00b0C]": [
+     "linear",
+     [
+      "CPU Package [\u00b0C]"
+     ]
+    ],
+    "P-core 3 [\u00b0C]": [
+     "linear",
+     [
+      "P-core 3 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "Core C7 Residency (avg) [%]": [
+     "linear",
+     [
+      "P-core 2 C7 Residency [%]",
+      "P-core 1 C7 Residency [%]",
+      "P-core 3 C7 Residency [%]",
+      "P-core 7 C7 Residency [%]"
+     ]
+    ],
+    "P-core 0 T0 Utility [%]": [
+     "linear",
+     [
+      "P-core 0 T0 C0 Residency [%]",
+      "Total CPU Utility [%]",
+      "Core C0 Residency (avg) [%]",
+      "Core Utility (avg) [%]"
+     ]
+    ],
+    "Physical Memory Used [MB]": [
+     "linear",
+     [
+      "Physical Memory Available [MB]",
+      "Virtual Memory Committed [MB]"
+     ]
+    ],
+    "E-core 10 T0 Utility [%]": [
+     "a*b",
+     [
+      "E-core 10 T0 C0 Residency [%]",
+      "PL1 Power Limit (Dynamic) [W]"
+     ]
+    ],
+    "P-core 1 T0 Utility [%]": [
+     "linear",
+     [
+      "P-core 1 T0 C0 Residency [%]"
+     ]
+    ],
+    "E-core 9 T0 Utility [%]": [
+     "linear",
+     [
+      "E-core 9 T0 C0 Residency [%]",
+      "E-core 11 T0 Utility [%]",
+      "E-core 11 T0 C0 Residency [%]"
+     ]
+    ],
+    "E-core 8 T0 Utility [%]": [
+     "sqrt(a2+b2)",
+     [
+      "E-core 8 T0 C0 Residency [%]",
+      "E-core 8 C6 Residency [%]"
+     ]
+    ],
+    "E-core 10 [\u00b0C]": [
+     "linear",
+     [
+      "E-core 10 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "E-core 11 [\u00b0C]": [
+     "linear",
+     [
+      "E-core 11 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "E-core 9 Distance to TjMAX [\u00b0C]": [
+     "linear",
+     [
+      "E-core 9 [\u00b0C]"
+     ]
+    ],
+    "E-core 8 [\u00b0C]": [
+     "linear",
+     [
+      "E-core 8 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "P-core 6 C7 Residency [%]": [
+     "linear",
+     [
+      "P-core 6 C1 Residency [%]",
+      "P-core 6 T1 C0 Residency [%]",
+      "P-core 6 T0 C0 Residency [%]",
+      "P-core 6 C6 Residency [%]"
+     ]
+    ],
+    "P-core 7 [\u00b0C]": [
+     "linear",
+     [
+      "P-core 7 Distance to TjMAX [\u00b0C]"
+     ]
+    ],
+    "E-core 10 VID [V]": [
+     "sqrt(a2+b2)",
+     [
+      "E-core 9 VID [V]",
+      "E-core 11 VID [V]"
+     ]
+    ],
+    "Core Distance to TjMAX (avg) [\u00b0C]": [
+     "linear",
+     [
+      "Core Temperatures (avg) [\u00b0C]"
+     ]
+    ],
+    "GPU Misc0 Input Voltage [V]": [
+     "linear",
+     [
+      "GPU PCIe +12V Input Voltage [V]",
+      "GPU Misc0 Input Power [W]",
+      "GPU 8-pin #1 Input Voltage [V]"
+     ]
+    ],
+    "P-core 6 VID [V]": [
+     "sqrt(a2+b2)",
+     [
+      "P-core 7 VID [V]",
+      "P-core 6 Ratio [x]"
+     ]
+    ],
+    "P-core 7 C7 Residency [%]": [
+     "linear",
+     [
+      "P-core 7 C1 Residency [%]",
+      "P-core 7 T1 C0 Residency [%]",
+      "P-core 7 T0 C0 Residency [%]"
+     ]
+    ],
+    "P-core 4 T0 Utility [%]": [
+     "linear",
+     [
+      "P-core 4 T0 C0 Residency [%]",
+      "P-core 4 T0 Usage [%]",
+      "Total CPU Utility [%]",
+      "Core C0 Residency (avg) [%]"
+     ]
+    ],
+    "P-core 3 VID [V]": [
+     "sqrt(a2+b2)",
+     [
+      "P-core 2 VID [V]",
+      "P-core 3 Ratio [x]"
+     ]
+    ],
+    "GPU PCIe +12V Input Voltage [V]": [
+     "linear",
+     [
+      "GPU 8-pin #1 Input Voltage [V]",
+      "GPU Rail Voltages (avg) [V]",
+      "GPU Core (NVVDD2) Input Power (sum) [W]"
+     ]
+    ],
+    "P-core 5 T0 Utility [%]": [
+     "linear",
+     [
+      "P-core 5 T0 C0 Residency [%]",
+      "P-core 5 T0 Usage [%]",
+      "Total CPU Utility [%]",
+      "Core C0 Residency (avg) [%]"
+     ]
+    ],
+    "Virtual Memory Available [MB]": [
+     "linear",
+     [
+      "Virtual Memory Committed [MB]"
+     ]
+    ],
+    "Core Ratios (avg) [x]": [
+     "linear",
+     [
+      "P-core 2 Ratio [x]",
+      "P-core 1 Ratio [x]",
+      "P-core 3 Ratio [x]",
+      "P-core 6 Ratio [x]"
+     ]
+    ],
+    "Total Activity [%]": [
+     "linear",
+     [
+      "Write Activity [%]",
+      "Read Activity [%]"
+     ]
+    ],
+    "Core C0 Residency (avg) [%]": [
+     "linear",
+     [
+      "Core Utility (avg) [%]",
+      "Total CPU Utility [%]",
+      "P-core 0 T0 C0 Residency [%]"
+     ]
+    ],
+    "Core VIDs (avg) [V]": [
+     "linear",
+     [
+      "E-core 10 VID [V]",
+      "P-core 2 VID [V]",
+      "P-core 6 VID [V]",
+      "P-core 0 VID [V]"
+     ]
+    ],
+    "E-core 8 VID [V]": [
+     "sqrt(a2+b2)",
+     [
+      "E-core 10 VID [V]",
+      "E-core 11 VID [V]"
+     ]
+    ],
+    "GPU Rail Voltages (avg) [V]": [
+     "linear",
+     [
+      "GPU 8-pin #1 Input Voltage [V]",
+      "Total GPU Power [% of TDP] [%]",
+      "GPU Core (NVVDD) Input Power (sum) [W]"
+     ]
+    ],
+    "P-core 2 T0 Utility [%]": [
+     "linear",
+     [
+      "P-core 2 T0 C0 Residency [%]",
+      "P-core 2 C7 Residency [%]"
+     ]
+    ],
+    "Rest-of-Chip Power [W]": [
+     "linear",
+     [
+      "System Agent Power [W]",
+      "GT Cores Power [W]",
+      "Total CPU Utility [%]"
+     ]
+    ],
+    "GPU Hot Spot Temperature [\u00b0C]": [
+     "linear",
+     [
+      "GPU Temperature [\u00b0C]",
+      "GPU Power [W]",
+      "GPU Core Voltage [V]",
+      "GPU D3D Usage [%]"
+     ]
+    ],
+    "GPU Core Load [%]": [
+     "linear",
+     [
+      "GPU Memory Controller Load [%]",
+      "GPU D3D Usages (avg) [%]"
+     ]
+    ],
+    "P-core 2 T1 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 2 T1 Utility [%]"
+     ]
+    ],
+    "Physical Memory Load [%]": [
+     "sqrt(a2+b2)",
+     [
+      "Physical Memory Used [MB]",
+      "Virtual Memory Load [%]"
+     ]
+    ],
+    "GPU D3D Usage [%]": [
+     "sqrt(a2+b2)/c",
+     [
+      "PCH Temperature [\u00b0C]",
+      "Drive Temperature 2 [\u00b0C]",
+      "Total UP [MB]"
+     ]
+    ],
+    "VR VCC Power (SVID POUT) [W]": [
+     "linear",
+     [
+      "VR VCC Current (SVID IOUT) [A]",
+      "Core Temperatures (avg) [\u00b0C]",
+      "P-core 0 T0 C0 Residency [%]"
+     ]
+    ],
+    "P-core 5 VID [V]": [
+     "linear",
+     [
+      "Core VIDs (avg) [V]",
+      "P-core 3 VID [V]",
+      "P-core 5 Ratio [x]",
+      "E-core 8 Ratio [x]"
+     ]
+    ],
+    "GT Cores Power [W]": [
+     "a/b",
+     [
+      "PCH Temperature [\u00b0C]",
+      "Total UP [MB]"
+     ]
+    ],
+    "P-core 1 T1 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 1 T1 Utility [%]"
+     ]
+    ],
+    "P-core 1 VID [V]": [
+     "linear",
+     [
+      "P-core 2 VID [V]",
+      "Core VIDs (avg) [V]",
+      "P-core 7 VID [V]",
+      "P-core 1 Ratio [x]"
+     ]
+    ],
+    "P-core 4 VID [V]": [
+     "linear",
+     [
+      "Core VIDs (avg) [V]",
+      "E-core 8 VID [V]",
+      "P-core 0 VID [V]",
+      "P-core 7 VID [V]"
+     ]
+    ],
+    "P-core 3 T0 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 3 T0 Utility [%]"
+     ]
+    ],
+    "Core Max [\u00b0C]": [
+     "sqrt(a2+b2)",
+     [
+      "P-core 4 [\u00b0C]",
+      "P-core 5 [\u00b0C]"
+     ]
+    ],
+    "GPU Rail Powers (avg) [W]": [
+     "linear",
+     [
+      "GPU Rail Voltages (avg) [V]"
+     ]
+    ],
+    "P-core 3 T1 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 3 T1 Utility [%]"
+     ]
+    ],
+    "P-core 4 T1 C0 Residency [%]": [
+     "a*b",
+     [
+      "P-core 4 T1 Utility [%]",
+      "GPU Memory Usage [%]"
+     ]
+    ],
+    "P-core 0 T1 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 0 T1 Utility [%]"
+     ]
+    ],
+    "VPP (SWC) Voltage [V]": [
+     "a*b",
+     [
+      "VPP (SWC) Voltage [V]",
+      "GPU 8-pin #1 Input Voltage [V]"
+     ]
+    ],
+    "P-core 5 T1 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 5 T1 Utility [%]",
+      "P-core 7 C7 Residency [%]",
+      "P-core 7 C6 Residency [%]"
+     ]
+    ],
+    "VDD (SWA) Voltage [V]": [
+     "linear",
+     [
+      "VDD (SWA) Voltage [V]",
+      "P-core 6 C6 Residency [%]"
+     ]
+    ],
+    "P-core 6 T1 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 6 T1 Utility [%]"
+     ]
+    ],
+    "P-core 7 T1 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 7 T1 Utility [%]"
+     ]
+    ],
+    "1.0V VOUT Voltage [V]": [
+     "sqrt(a2+b2)",
+     [
+      "1.0V VOUT Voltage [V]",
+      "PL1 Power Limit (Dynamic) [W]"
+     ]
+    ],
+    "VIN Voltage [V]": [
+     "sqrt(a2+b2)",
+     [
+      "VIN Voltage [V]",
+      "VR VCC Temperature (SVID) [\u00b0C]"
+     ]
+    ],
+    "VDDQ (SWB) Voltage [V]": [
+     "a*b",
+     [
+      "VDDQ (SWB) Voltage [V]",
+      "Virtual Memory Committed [MB]"
+     ]
+    ],
+    "1.8V VOUT Voltage [V]": [
+     "sqrt(a2+b2)",
+     [
+      "1.8V VOUT Voltage [V]",
+      "Drive Temperature 2 [\u00b0C]"
+     ]
+    ],
+    "P-core 6 T0 C0 Residency [%]": [
+     "linear",
+     [
+      "P-core 6 T0 Utility [%]"
+     ]
+    ],
+    "iGPU VID [V]": [
+     "linear",
+     [
+      "P-core 3 C6 Residency [%]"
+     ]
+    ],
+    "E-core 8 Ratio [x]": [
+     "linear",
+     [
+      "E-core 9 Ratio [x]",
+      "E-core 9 C6 Residency [%]"
+     ]
+    ],
+    "P-core 7 T0 Utility [%]": [
+     "a*b",
+     [
+      "P-core 7 T0 C0 Residency [%]",
+      "P-core 6 T0 C0 Residency [%]"
+     ]
+    ],
+    "P-core 1 T1 Utility [%]": [
+     "a*b",
+     [
+      "P-core 6 T1 C0 Residency [%]",
+      "P-core 1 T1 Usage [%]"
+     ]
+    ],
+    "E-core 11 Ratio [x]": [
+     "linear",
+     [
+      "E-core 10 Ratio [x]"
+     ]
+    ]
+   },
+   "ablation": {
+    "4096": {
+     "zstd19_raw_float64": 1608011,
+     "pcodec_raw_float64": 1136977,
+     "zstd19_normalised": 1106898,
+     "zstd19_normalised_step": 1106678,
+     "zstd19_linear": 860696,
+     "zstd19_formulas": 854947,
+     "pcodec_normalised": 1024273,
+     "pcodec_normalised_step": 1024429,
+     "pcodec_linear": 819982,
+     "pcodec_formulas": 815025,
+     "mixed_backends_normalised_step": 995695,
+     "mixed_backends_linear": 793375,
+     "tcz_full": 787888,
+     "best_without_prediction": 995695,
+     "tcz_vs_best_without_prediction_pct": -20.87,
+     "test_rows": 8139
+    },
+    "256": {
+     "zstd19_raw_float64": 2581805,
+     "pcodec_raw_float64": 1780935,
+     "zstd19_normalised": 1426099,
+     "zstd19_normalised_step": 1425995,
+     "zstd19_linear": 1136412,
+     "zstd19_formulas": 1131107,
+     "pcodec_normalised": 1419516,
+     "pcodec_normalised_step": 1414088,
+     "pcodec_linear": 1196210,
+     "pcodec_formulas": 1193203,
+     "mixed_backends_normalised_step": 1237968,
+     "mixed_backends_linear": 994338,
+     "tcz_full": 993789,
+     "best_without_prediction": 1237968,
+     "tcz_vs_best_without_prediction_pct": -19.72,
+     "test_rows": 8139
+    }
+   },
+   "overfit": {
+    "train_plan": 787888,
+    "plan_learned_mid_test": 791284,
+    "no_plan": 995695,
+    "train_plan_vs_mid_plan_pct": -0.43
+   },
+   "overhead": {
+    "no_checksum": {
+     "header": 1195,
+     "plan": 1638,
+     "checksum": 0,
+     "payload": 783461,
+     "block_framing": 1594,
+     "total": 787888
+    },
+    "with_crc32": {
+     "header": 1195,
+     "plan": 1638,
+     "checksum": 12,
+     "payload": 783461,
+     "block_framing": 1594,
+     "total": 787900
+    }
+   },
+   "seconds": 165.5
+  }
+ }
+}

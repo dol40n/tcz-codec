@@ -1,0 +1,234 @@
+{
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "numpy": "2.3.4",
+ "pcodec": "1.1.0",
+ "stage": "done",
+ "cost_json_sha256": "e9d7abd98d9b22bf9133bd2a4d32405d8bdbbd5dfb766d961e5399df1da1f7d1",
+ "decode_c256": {
+  "stdout": "",
+  "cpu_s": 0.644
+ },
+ "library_check_blocks_0_15": {
+  "FLOAT_VIEW: same bytes": 1281,
+  "Pcodec int: same bytes": 1858
+ },
+ "selection_sha256": "50b4d3a3fb46d1a7dcf8ef6b29ab8fa113e6a92089e64b08cd22203638db2d7b",
+ "B_columns": 34,
+ "B16_columns": 58,
+ "raw_before_guards": {
+  "A0": 0,
+  "B": 172,
+  "B16": 174
+ },
+ "refusals": {
+  "B": {
+   "zero_corr": 138
+  },
+  "B16": {
+   "zero_corr": 116
+  }
+ },
+ "refused_columns": {
+  "B": 138,
+  "B16": 116
+ },
+ "bytes_differ_on_repeat": {
+  "A0": 0,
+  "B": 0,
+  "B16": 0
+ },
+ "B_and_B16": 32,
+ "B_only": 2,
+ "B16_only": 26,
+ "template": {
+  "bytes": 1351,
+  "sha256": "711bf743024b24355bab7e537f0683ad23827058bd3f7487f476d69f79f3066a"
+ },
+ "encode_f210": {
+  "stdout": "{\"bytes\": 43907427, \"wall_s\": 63.0220, \"cpu_s\": 63.0026, \"values\": 21954560, \"plan_dropped\": 0}",
+  "cpu_s": 63.15
+ },
+ "decode_f210_rust": {
+  "stdout": "",
+  "cpu_s": 0.458
+ },
+ "f210": {
+  "bytes": 43907427,
+  "sha256": "1e273a62d7e43dd3a31e8905c4367f5f8c5ffca649ead55384323748d6724e72",
+  "rust_roundtrip": true,
+  "python_roundtrip": true
+ },
+ "others_125": {
+  "columns": 125,
+  "types": 0,
+  "grids": 0,
+  "records": 0
+ },
+ "decode_b_rust": {
+  "stdout": "",
+  "cpu_s": 0.592
+ },
+ "decode_b16_rust": {
+  "stdout": "",
+  "cpu_s": 0.55
+ },
+ "parts": {
+  "C256": {
+   "header": 2225,
+   "block0": 203308,
+   "blocks1_255": 51100848,
+   "blocks0_15": 3206214,
+   "blocks16_255": 48097942,
+   "framing": 768,
+   "total": 51306381
+  },
+  "F210": {
+   "header": 1362,
+   "block0": 172499,
+   "blocks1_255": 43733566,
+   "blocks0_15": 2738948,
+   "blocks16_255": 41167117,
+   "framing": 768,
+   "total": 43907427
+  },
+  "B": {
+   "header": 2074,
+   "block0": 197283,
+   "blocks1_255": 49610222,
+   "blocks0_15": 3114504,
+   "blocks16_255": 46693001,
+   "framing": 768,
+   "total": 49809579
+  },
+  "B16": {
+   "header": 1976,
+   "block0": 192576,
+   "blocks1_255": 48470417,
+   "blocks0_15": 3040215,
+   "blocks16_255": 45622778,
+   "framing": 768,
+   "total": 48664969
+  }
+ },
+ "pairs": {
+  "sum_c_minus_f": 7398954,
+  "records": 7398091,
+  "types": 420,
+  "header_grids": 443,
+  "columns_f210_smaller": 186,
+  "columns_f210_larger": 24,
+  "bytes_f210_smaller": 7889369,
+  "bytes_f210_larger": -490415,
+  "f210_main_winners": {
+   "FLOAT_VIEW": 48981,
+   "Pcodec": 2001,
+   "Zstd": 2777,
+   "CONST": 1
+  },
+  "f210_main_winner_bytes": {
+   "FLOAT_VIEW": 26632743,
+   "Pcodec": 895701,
+   "Zstd": 1986410,
+   "CONST": 2
+  },
+  "choice_vs_pairs": {
+   "B": {
+    "kept, F210 larger columns": 24,
+    "kept, F210 larger bytes": -490415,
+    "switched, F210 smaller columns": 34,
+    "switched, F210 smaller bytes": 1496802,
+    "kept, F210 smaller columns": 152,
+    "kept, F210 smaller bytes": 6392567
+   },
+   "B16": {
+    "kept, F210 larger columns": 24,
+    "kept, F210 larger bytes": -490415,
+    "switched, F210 smaller columns": 58,
+    "switched, F210 smaller bytes": 2641412,
+    "kept, F210 smaller columns": 128,
+    "kept, F210 smaller bytes": 5247957
+   }
+  }
+ },
+ "direct_pcodec": {
+  "local_210": 29907760,
+  "cost_json_210": 29907760,
+  "columns_equal_to_cost_json": 210,
+  "n2_all_335_cost_json": 43654615,
+  "all_335_with_local_210": 43654615,
+  "f210_float_view_records": 48981,
+  "float_view_payload_equal_direct": 48981,
+  "f210_210_records": 29514856,
+  "c256_210_records": 36912947
+ },
+ "ok": true,
+ "stage_cpu_s": {
+  "0 inputs, decode, x/K/corr": 8.044,
+  "0 A0 types (choose_scale + Pcodec)": 9.303,
+  "0 library check": 0.23,
+  "1 probes": 1.122,
+  "2 F210 encode (Rust child)": 63.164,
+  "2 F210 checks": 3.217,
+  "3 layouts and checks": 7.79,
+  "4 pairs": 0.051,
+  "5 direct Pcodec": 2.844
+ },
+ "pcodec_calls": {
+  "A0 1x4096": {
+   "calls": 630,
+   "cpu_s": 0.096
+  },
+  "A0 1x4096 decode check": {
+   "calls": 630,
+   "cpu_s": 0.01
+  },
+  "A0 1x4096 repeat": {
+   "calls": 630,
+   "cpu_s": 0.092
+  },
+  "A0 type rule (Python to_ints)": {
+   "calls": 885,
+   "cpu_s": 0.152
+  },
+  "B 1x256": {
+   "calls": 630,
+   "cpu_s": 0.028
+  },
+  "B 1x256 decode check": {
+   "calls": 630,
+   "cpu_s": 0.003
+  },
+  "B 1x256 repeat": {
+   "calls": 630,
+   "cpu_s": 0.023
+  },
+  "B16 16x256": {
+   "calls": 10080,
+   "cpu_s": 0.399
+  },
+  "B16 16x256 decode check": {
+   "calls": 10080,
+   "cpu_s": 0.039
+  },
+  "B16 16x256 repeat": {
+   "calls": 10080,
+   "cpu_s": 0.353
+  },
+  "direct Pcodec 210x256 blocks": {
+   "calls": 53760,
+   "cpu_s": 2.766
+  },
+  "library check FLOAT_VIEW": {
+   "calls": 1281,
+   "cpu_s": 0.066
+  },
+  "library check Pcodec int": {
+   "calls": 1858,
+   "cpu_s": 0.103
+  }
+ },
+ "cpu_s": 95.85,
+ "wall_s": 95.84,
+ "peak_rss_self_bytes": 1682771968,
+ "peak_rss_children_bytes": 1682771968
+}

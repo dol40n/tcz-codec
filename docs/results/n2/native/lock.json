@@ -1,0 +1,23 @@
+{
+ "binaries": {
+  "tcz": {
+   "path": "tcz-bench/n2/code/rust/target/release/tcz",
+   "sha256": "34b83cdbbd8407349d0cf9049f0499a9387ed89b9115e229ad6c299c474632dc"
+  },
+  "tczp": {
+   "path": "tcz-bench/n2/code/tczp/target/release/tczp",
+   "sha256": "15aa56f3d70e8b07ba1ba8cdec52ebe977c73f5a3d3b45da9c2db5150b6b6e36"
+  }
+ },
+ "repeat": 5,
+ "blocks": [
+  256,
+  4096,
+  64,
+  1024
+ ],
+ "level": 19,
+ "mode": "full",
+ "cpus": 20,
+ "started": 1797360804.8529365
+}

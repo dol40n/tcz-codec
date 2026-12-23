@@ -1,0 +1,34 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+  "zip_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "python": "3.13.0",
+  "zstd": "1.5.7",
+  "zstd_level": 3,
+  "blocks": 32,
+  "block_rows": 4096,
+  "rows": 131072,
+  "numeric_channels": {
+    "Global_active_power": 1000,
+    "Global_reactive_power": 1000,
+    "Voltage": 1000,
+    "Global_intensity": 1000,
+    "Sub_metering_1": 1,
+    "Sub_metering_2": 1,
+    "Sub_metering_3": 1
+  },
+  "block_metadata_bytes_estimated": 39,
+  "bytes": {
+    "int32_zstd": 768331,
+    "delta_varint_zstd": 524112,
+    "best_independent": 522678,
+    "best_with_predictor": 510579,
+    "bytes_saved": 12099
+  },
+  "predictor_wins": {
+    "independent": 3,
+    "voltage_times_current": 29,
+    "sum_submeters": 0
+  },
+  "percent_saved_vs_best_independent": 2.3148095003042024,
+  "numeric_round_trip_verified": true
+}

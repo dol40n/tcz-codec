@@ -1,0 +1,149 @@
+{
+ "elec321/rule": {
+  "other": {
+   "cols": 125,
+   "direct": 13714330,
+   "mode": 8690339,
+   "changed": 124,
+   "worse": 0,
+   "saving": 5023991,
+   "saving_pct_of_group": 36.63
+  },
+  "pairs32": {
+   "cols": 32,
+   "direct": 4974732,
+   "mode": 2272274,
+   "changed": 32,
+   "worse": 0,
+   "saving": 2702458,
+   "saving_pct_of_group": 54.32
+  },
+  "rejected178": {
+   "cols": 178,
+   "direct": 24879256,
+   "mode": 12277570,
+   "changed": 178,
+   "worse": 0,
+   "saving": 12601686,
+   "saving_pct_of_group": 50.65
+  }
+ },
+ "elec321/rule_nof": {
+  "other": {
+   "cols": 125,
+   "direct": 13714330,
+   "mode": 7994573,
+   "changed": 124,
+   "worse": 0,
+   "saving": 5719757,
+   "saving_pct_of_group": 41.71
+  },
+  "pairs32": {
+   "cols": 32,
+   "direct": 4974732,
+   "mode": 2090439,
+   "changed": 32,
+   "worse": 0,
+   "saving": 2884293,
+   "saving_pct_of_group": 57.98
+  },
+  "rejected178": {
+   "cols": 178,
+   "direct": 24879256,
+   "mode": 11855490,
+   "changed": 178,
+   "worse": 0,
+   "saving": 13023766,
+   "saving_pct_of_group": 52.35
+  }
+ },
+ "elec321/hindsight": {
+  "other": {
+   "cols": 125,
+   "direct": 13714330,
+   "mode": 7983083,
+   "changed": 124,
+   "worse": 0,
+   "saving": 5731247,
+   "saving_pct_of_group": 41.79
+  },
+  "pairs32": {
+   "cols": 32,
+   "direct": 4974732,
+   "mode": 2086874,
+   "changed": 32,
+   "worse": 0,
+   "saving": 2887858,
+   "saving_pct_of_group": 58.05
+  },
+  "rejected178": {
+   "cols": 178,
+   "direct": 24879256,
+   "mode": 11850194,
+   "changed": 178,
+   "worse": 0,
+   "saving": 13029062,
+   "saving_pct_of_group": 52.37
+  }
+ },
+ "kelmarsh/rule": {
+  "other": {
+   "cols": 54,
+   "direct": 6393332,
+   "mode": 5625586,
+   "changed": 31,
+   "worse": 0,
+   "saving": 767746,
+   "saving_pct_of_group": 12.01
+  },
+  "b3g209": {
+   "cols": 209,
+   "direct": 52805998,
+   "mode": 49849362,
+   "changed": 50,
+   "worse": 0,
+   "saving": 2956636,
+   "saving_pct_of_group": 5.6
+  }
+ },
+ "kelmarsh/rule_nof": {
+  "other": {
+   "cols": 54,
+   "direct": 6393332,
+   "mode": 5580130,
+   "changed": 31,
+   "worse": 0,
+   "saving": 813202,
+   "saving_pct_of_group": 12.72
+  },
+  "b3g209": {
+   "cols": 209,
+   "direct": 52805998,
+   "mode": 49791991,
+   "changed": 50,
+   "worse": 0,
+   "saving": 3014007,
+   "saving_pct_of_group": 5.71
+  }
+ },
+ "kelmarsh/hindsight": {
+  "other": {
+   "cols": 54,
+   "direct": 6393332,
+   "mode": 4238837,
+   "changed": 48,
+   "worse": 0,
+   "saving": 2154495,
+   "saving_pct_of_group": 33.7
+  },
+  "b3g209": {
+   "cols": 209,
+   "direct": 52805998,
+   "mode": 43065457,
+   "changed": 157,
+   "worse": 0,
+   "saving": 9740541,
+   "saving_pct_of_group": 18.45
+  }
+ }
+}
